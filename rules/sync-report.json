@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-11-28 06:04 UTC",
+  "date": "2026-11-28 19:29 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-11-28 06:04 UTC",
-    "next_index": 566,
+    "checked_at": "2026-11-28 19:29 UTC",
+    "next_index": 590,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -164804,141 +164804,131 @@
         "ownership_evidence": []
       },
       "TelegramSG/TelegramSG.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TelegramSG",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://maps.google.com/",
-          "https://maps.google.com/help/maps/directions/",
-          "https://www.google.com/maps/search/?hl=en-US",
-          "https://www.mapquest.com/directions",
-          "https://www.google.com/maps/search/",
-          "https://www.waze.com/live-map/directions%E2%80%A6",
-          "https://www.waze.com/live-map/directions",
-          "https://maps.apple.com/directions",
-          "https://www.theaa.com/route-planner/route.html",
-          "https://www.mapdevelopers.com/directions_from_to.php"
+          "https://www.google.com/",
+          "https://search.google/",
+          "https://en.wikipedia.org/wiki/Google",
+          "https://about.google/company-info/",
+          "https://about.google/",
+          "https://ai.google/",
+          "https://blog.google/",
+          "https://www.google.com.nf/webhp?gl=nf&hl=en&gws_rd=cr&pws=0",
+          "https://www.google.com/chrome/",
+          "https://accounts.google.com/"
         ],
         "candidates": [
-          "maps.apple.com",
-          "maps.google.com",
+          "about.google",
+          "accounts.google.com",
+          "ai.google",
+          "blog.google",
+          "en.wikipedia.org",
+          "google.com",
+          "search.google",
           "www.google.com",
-          "www.mapdevelopers.com",
-          "www.mapquest.com",
-          "www.theaa.com",
-          "www.waze.com"
+          "www.google.com.nf"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TelegramUS/TelegramUS.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TelegramUS",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://survivorsrights.com/how-insurance-companies-influence-institutional-sexual-abuse-settlements/",
-          "https://www.andersonkill.com/wp-content/uploads/2023/09/PublicationID_3124_23-05-PHA-Alert-v03-r04.pdf",
-          "https://www.churchlawandtax.com/keep-safe/insurance/does-your-church-have-sexual-abuse-liability-coverage/",
-          "https://www.churchlawandtax.com/legal-developments/the-limitations-of-church-insurance/",
-          "https://policyfind.com/sexual-abuse-and-molestation-litigation-how-historical-insurance-coverage-may-fund-defense-and-settlements/",
-          "https://www.halestreetinsurance.com/church-insurance-101/church-sexual-abuse-molestation-insurance",
-          "https://www.injurylawyerteam.com/clergy-abuse-lawyer/do-churches-have-sexual-assault-insurance/",
-          "https://churchexecutive.com/archives/child-sexual-abuse-and-insurance-coverage",
-          "https://en.wikipedia.org/wiki/Settlements_and_bankruptcies_in_Catholic_sex_abuse_cases",
-          "https://churchinsurance.ai/coverages/sexual-misconduct-liability"
+          "https://www.ctvnews.ca/business/article/what-canadians-should-know-about-their-air-passenger-rights-amid-us-travel-chaos/",
+          "https://www.ctvnews.ca/montreal/article/mysterious-barrel-marked-us-army-found-in-quebec-could-contain-dangerous-neurotoxin/",
+          "https://vancouverisland.ctvnews.ca/latest/",
+          "https://www.ctvnews.ca/",
+          "https://www.ctvnews.ca/regina/article/bell-ai-data-centre-project-near-regina-to-quadruple-in-size/",
+          "https://www.ctvnews.ca/politics/article/6-takeaways-from-carneys-tour-of-asia-ireland/",
+          "https://www.ctvnews.ca/sci-tech/article/apple-nsa-us-banks-hit-with-outages-trump-says-everything-is-fine/",
+          "https://www.ctvnews.ca/vancouver/article/rabid-skunk-captured-in-vancouver-bit-small-number-of-people-officials-say/",
+          "https://www.ctvnews.ca/atlantic/new-brunswick/",
+          "https://www.ctvnews.ca/calgary/weather/"
         ],
         "candidates": [
-          "churchexecutive.com",
-          "churchinsurance.ai",
-          "en.wikipedia.org",
-          "policyfind.com",
-          "survivorsrights.com",
-          "www.andersonkill.com",
-          "www.churchlawandtax.com",
-          "www.halestreetinsurance.com",
-          "www.injurylawyerteam.com"
+          "vancouverisland.ctvnews.ca",
+          "www.ctvnews.ca"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Tencent/Tencent.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "Tencent",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.tencent.com/",
-          "https://en.m.wikipedia.org/wiki/Tencent",
-          "https://www.tencent.com/en-us/about.html.html",
-          "https://careers.tencent.com/en-us/home.html",
+          "https://en.wikipedia.org/wiki/Tencent",
+          "https://wetv.vip/",
           "https://www.tencent.com.cn/zh-hk/",
-          "https://v.qq.com/",
-          "https://en.exmail.qq.com/login",
-          "https://finance.yahoo.com/quote/TCEHY/",
-          "https://www.tencentcloud.com/",
-          "https://cloud.tencent.com/"
+          "https://www.fool.com/investing/how-to-invest/stocks/what-does-tencent-own/",
+          "https://hy3d.tencent.ai/",
+          "https://careers.tencent.com/en-us/home.html",
+          "https://www.qq.com/",
+          "https://meeting.tencent.com/",
+          "https://meeting.tencent.com/download/"
         ],
         "candidates": [
           "careers.tencent.com",
-          "cloud.tencent.com",
-          "en.exmail.qq.com",
-          "en.m.wikipedia.org",
-          "finance.yahoo.com",
-          "v.qq.com",
+          "en.wikipedia.org",
+          "hy3d.tencent.ai",
+          "meeting.tencent.com",
+          "wetv.vip",
+          "www.fool.com",
+          "www.qq.com",
           "www.tencent.com",
-          "www.tencent.com.cn",
-          "www.tencentcloud.com"
+          "www.tencent.com.cn"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TencentVideo/TencentVideo.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TencentVideo",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://phet.colorado.edu/en/simulations/collision-lab",
-          "https://phet-dev.colorado.edu/html/collision-lab/1.1.0-dev.1/phet/collision-lab_en_phet.html",
-          "https://phet.colorado.edu/sims/collision-lab/collision-lab_en.html",
-          "https://phet.colorado.edu/en/activities/3998",
-          "https://phet.colorado.edu/",
-          "https://phet.colorado.edu/in/simulations/collision-lab",
-          "https://phetsims.colorado.edu/en/simulations/browse",
-          "https://www.physicsclassroom.com/interactive/momentum-collisions-and-explosions/collision-carts",
-          "https://ideal.accelerate-ed.com/pub/adefhj/hs/-/lo/f9c9daed-958e-4b84-b373-ea8d5cbdb0bd/p/ad4e4413-f738-438b-a7c2-59924f794989",
-          "https://flashmuseum.net/game/collision-lab-7nh/"
+          "https://www.timeanddate.com/worldclock/?sort=1.",
+          "https://www.timeanddate.com/stopwatch/",
+          "https://www.timeanddate.com/clocks/freecountdown.html",
+          "https://www.timeanddate.com/stopwatch/help.html",
+          "https://www.timeanddate.com/stopwatch/about.html",
+          "https://www.timeanddate.com/worldclock/usa/santa-ana",
+          "https://www.timeanddate.com/counters/",
+          "https://www.timeanddate.com/ios/countdown/",
+          "https://www.timeanddate.com/countdown/halloween",
+          "https://www.timeanddate.com/android/"
         ],
         "candidates": [
-          "flashmuseum.net",
-          "ideal.accelerate-ed.com",
-          "phet-dev.colorado.edu",
-          "phet.colorado.edu",
-          "phetsims.colorado.edu",
-          "www.physicsclassroom.com"
+          "timeanddate.com",
+          "www.timeanddate.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TeraBox/TeraBox.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TeraBox",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.terabox.com/",
           "https://www.terabox.com/login/",
-          "https://apps.microsoft.com/detail/xp8bz39v4j50xj",
+          "https://apps.microsoft.com/detail/xp8bz39v4j50xj?hl=en-US&gl=US",
           "https://play.google.com/store/apps/details?id=com.dubox.drive&hl=en-US",
           "https://www.terabox.app/help-center",
-          "https://blog.terabox.com/",
-          "https://www.facebook.com/TeraBoxofficial/",
-          "https://www.terabox.com/ai/index",
           "https://www.terabox.com/wap/outlogin/login",
-          "https://www.terabox.com/cloud-storage-pricing-plans?curTab=premium"
+          "https://www.terabox.com/ai/index",
+          "https://www.terabox.com/terabox-cloud-storage-for-pc-free-download",
+          "https://www.terabox.com/about-us",
+          "https://github.com/teraboxdrive/terabox-drive"
         ],
         "candidates": [
           "apps.microsoft.com",
-          "blog.terabox.com",
+          "github.com",
           "play.google.com",
-          "www.facebook.com",
           "www.terabox.app",
           "www.terabox.com"
         ],
@@ -164946,35 +164936,37 @@
         "ownership_evidence": []
       },
       "Tesla/Tesla.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "Tesla",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.tesla.com/",
           "https://www.tesla.com/inventory/new",
           "https://shop.tesla.com/",
-          "https://en.m.wikipedia.org/wiki/Tesla,_Inc.",
-          "https://en.m.wikipedia.org/wiki/Tesla",
-          "https://ir.tesla.com/",
+          "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+          "https://finance.yahoo.com/quote/TSLA/",
+          "https://en.wikipedia.org/wiki/Nikola_Tesla",
           "https://inside.tesla.com/en-US/",
           "https://business.tesla.com/",
-          "https://billing.tesla.com/",
-          "https://www.tesla.com/current-offers"
+          "https://x.com/Tesla",
+          "https://www.bloomberg.com/latest/tesla"
         ],
         "candidates": [
-          "billing.tesla.com",
+          "bloomberg.com",
           "business.tesla.com",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
+          "finance.yahoo.com",
           "inside.tesla.com",
-          "ir.tesla.com",
           "shop.tesla.com",
-          "www.tesla.com"
+          "www.bloomberg.com",
+          "www.tesla.com",
+          "x.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TestFlight/TestFlight.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TestFlight",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -164983,191 +164975,189 @@
           "https://apps.apple.com/us/app/testflight/id899247664",
           "https://en.wikipedia.org/wiki/TestFlight",
           "https://developer.apple.com/cn/testflight/",
-          "https://testflight.apple.com/join/8wx8mbzT",
+          "https://github.com/pluwen/awesome-testflight-link",
           "https://departures.to/",
-          "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview",
-          "https://developer.apple.com/news/releases/?id=11032026h",
-          "https://testflight.apple.com/join/x2NgrBFm"
+          "https://testflight.apple.com/join/Cg7UTrme",
+          "https://findbeta.no/",
+          "https://developer.apple.com/help/app-store-connect/test-a-beta-version/testflight-overview"
         ],
         "candidates": [
           "apps.apple.com",
           "departures.to",
           "developer.apple.com",
           "en.wikipedia.org",
+          "findbeta.no",
+          "github.com",
           "testflight.apple.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ThomsonReuters/ThomsonReuters.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "ThomsonReuters",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.wordunscrambler.net/?word=adksjflkdsjfkldjasl",
-          "https://klnpigeon.com/index.php/2026/09/21/unscramble-adksjflkdsjfkldjasl-unscrambled-104-terminology-of-characters-within-the-adksjflkdsjfkldjasl/",
-          "https://www.wordunscrambler.net/",
-          "https://unscramblex.com/",
-          "https://theunscrambler.com/",
-          "https://www.unscramblerer.com/",
-          "https://unscramble.org/",
-          "https://unscramble.com/",
-          "https://unscrambler.io/",
-          "https://www.unscramble.me/"
+          "https://www.yahoo.com/",
+          "https://mail.yahoo.com/",
+          "https://sports.yahoo.com/",
+          "https://login.yahoo.com/",
+          "https://www.yahooinc.com/",
+          "https://en.wikipedia.org/wiki/Yahoo",
+          "https://finance.yahoo.com/",
+          "https://au.yahoo.com/",
+          "https://scout.yahoo.com/about",
+          "https://search.yahoo.com/"
         ],
         "candidates": [
-          "klnpigeon.com",
-          "theunscrambler.com",
-          "unscramble.com",
-          "unscramble.org",
-          "unscrambler.io",
-          "unscramblex.com",
-          "www.unscramble.me",
-          "www.unscramblerer.com",
-          "www.wordunscrambler.net"
+          "au.yahoo.com",
+          "en.wikipedia.org",
+          "finance.yahoo.com",
+          "login.yahoo.com",
+          "mail.yahoo.com",
+          "scout.yahoo.com",
+          "search.yahoo.com",
+          "sports.yahoo.com",
+          "www.yahoo.com",
+          "www.yahooinc.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Threads/Threads.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "Threads",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.threads.com/",
           "https://www.threads.com/login",
           "https://about.instagram.com/threads",
-          "https://www.threadsmagazine.com/",
           "https://en.wikipedia.org/wiki/Threads_(social_network)",
+          "https://www.threadsmagazine.com/",
+          "https://www.threads.com/@threads",
+          "https://www.threads.com/search",
           "https://en.wikipedia.org/wiki/Threads_(1984_film)",
-          "https://www.threadsmagazine.com/magazine",
-          "https://www.threds.com/",
-          "https://x.com/Threads",
-          "https://www.threads.com/@threads"
+          "https://socialbee.com/blog/what-is-threads/",
+          "https://login.ourthreads.com/"
         ],
         "candidates": [
           "about.instagram.com",
           "en.wikipedia.org",
+          "login.ourthreads.com",
+          "socialbee.com",
           "www.threads.com",
-          "www.threadsmagazine.com",
-          "www.threds.com",
-          "x.com"
+          "www.threadsmagazine.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TianTianKanKan/TianTianKanKan.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TianTianKanKan",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://nypost.com/",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/140921-nys-court-officers/page37",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/137152-nypd-hiring-process-questions",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/136782-rejection-letter",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/144201-joining-the-nypd/page3",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/137819-new-york-state-park-patrol-officer",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/52785-nyc-school-safety-officers/page26",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/159426-suffolk-county-police-exam-june-2011",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/207648-nyc-dep-environmental-police-officer-exam-6300-6316/page26",
-          "https://forum.officer.com/forum/local-discussion-groups/u-s-states/new-york/116893-nypd-no-spotlights/page2"
+          "https://www.northeastshooters.com/xen/threads/pps43.73431/",
+          "https://www.northeastshooters.com/xen/threads/exel-marked-m1-garand.140343/",
+          "https://bushcraftusa.com/threads/marlin-336-loading-issue.75367/",
+          "https://bushcraftusa.com/threads/223-or-44-magnum-rifle.41877/",
+          "https://www.1911talk.com/threads/rock-island-series-70-or-80.4505/",
+          "https://www.1911talk.com/forums/armscor-rock-island-armory.32/",
+          "https://www.northeastshooters.com/xen/forums/new-england-gun-shows.14/",
+          "https://www.northeastshooters.com/xen/threads/garand-bm-59-reshuffle-help-needed.339071/",
+          "https://www.northeastshooters.com/xen/threads/115-gr-xtreme-load-col-data.277181/",
+          "https://www.northeastshooters.com/xen/threads/reichsrevolver-reloading.179677/"
         ],
         "candidates": [
-          "forum.officer.com",
-          "nypost.com",
-          "officer.com"
+          "bushcraftusa.com",
+          "legalities.just",
+          "northeastshooters.com",
+          "www.1911talk.com",
+          "www.northeastshooters.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TianWeiChengXin/TianWeiChengXin.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TianWeiChengXin",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.homedepot.com/b/Outdoors-Outdoor-Power-Equipment-Pressure-Washers/N-5yc1vZbxbe",
-          "https://www.harborfreight.com/lawn-garden/outdoor-power-tools/pressure-washers.html",
-          "https://www.amazon.com/Pressure-Washers/b?node=552856",
-          "https://www.lowes.com/c/Pressure-washers-accessories-Outdoor-tools-equipment-Outdoors",
-          "https://www.dewalt.com/en-us/products/outdoor/pressure-washers",
-          "https://www.homedepot.com/b/Outdoors-Outdoor-Power-Equipment-Pressure-Washers-Electric-Pressure-Washers/N-5yc1vZ2fkooyr",
-          "https://www.tractorsupply.com/tsc/catalog/pressure-washers",
-          "https://www.walmart.com/browse/patio-garden/pressure-washers/5428_1102182_1231240",
-          "https://www.costco.com/tools-pressure-washers.html",
-          "https://www.popularmechanics.com/home/tools/reviews/g120/we-test-the-top-small-pressure-washers/"
+          "https://www.zillow.com/homedetails/2465-S-96th-Rd-Firth-NE-68358/107186525_zpid/",
+          "https://www.realtor.com/realestateandhomes-detail/2465-S-96th-Rd_Firth_NE_68358_M83644-98115",
+          "https://www.redfin.com/NE/Firth/2465-S-96th-Rd-68358/home/91093110",
+          "https://www.trulia.com/home/2465-s-96th-rd-firth-ne-68358-107186525",
+          "https://www.homes.com/property/2465-s-96th-rd-firth-ne/erqn6gw24gb4y/",
+          "https://www.woodsbros.com/realestate/details/3114439/2465-s-96th-road-firth-ne-68358",
+          "https://www.zillow.com/homedetails/28919-S-96th-St-Firth-NE-68358/35975148_zpid/",
+          "https://www.spokeo.com/NE/Firth/2465-S-96th-Rd",
+          "https://www.realtor.com/realestateandhomes-detail/2469-S-96th-Rd_Firth_NE_68358_M89003-81877",
+          "https://www.realtor.com/local/property-records/nebraska/lancaster-county/firth/s-96th-rd"
         ],
         "candidates": [
-          "amazon.com",
-          "walmart.com",
-          "www.amazon.com",
-          "www.costco.com",
-          "www.dewalt.com",
-          "www.harborfreight.com",
-          "www.homedepot.com",
-          "www.lowes.com",
-          "www.popularmechanics.com",
-          "www.tractorsupply.com",
-          "www.walmart.com"
+          "homes.com",
+          "realtor.com",
+          "www.homes.com",
+          "www.realtor.com",
+          "www.redfin.com",
+          "www.spokeo.com",
+          "www.trulia.com",
+          "www.woodsbros.com",
+          "www.zillow.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TianYaForum/TianYaForum.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TianYaForum",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.m.wikipedia.org/wiki/Hybrid_Theory",
-          "https://m.youtube.com/watch?v=D2ts2GWOSv8",
-          "https://genius.com/albums/Linkin-park/Hybrid-theory",
-          "https://www.youtube.com/playlist?list=PLZTwbx7UK2QECvcm4nyvo9gZErkWAJ046",
-          "https://www.discogs.com/master/74519-Linkin-Park-Hybrid-Theory",
-          "https://en.m.wikipedia.org/wiki/Hybrid_Theory_(EP)",
-          "https://archive.org/details/linkin-park-hybrid-theory-20th-anniversary-edition",
-          "https://www.discogs.com/release/690978-Linkin-Park-Hybrid-Theory",
-          "https://www.linkinpedia.com/wiki/Hybrid_Theory",
-          "https://www.songlyrics.com/linkin-park/hybrid-theory/"
+          "https://www.thesaurus.com/browse/going-away",
+          "https://www.thesaurus.com/browse/while",
+          "https://www.thesaurus.com/browse/every-so-often",
+          "https://www.thesaurus.com/browse/while-away-the-time",
+          "https://www.thesaurus.com/browse/for-a-little-while",
+          "https://www.thesaurus.com/browse/pass-time",
+          "https://www.thesaurus.com/browse/simultaneously",
+          "https://www.thesaurus.com/browse/conducted",
+          "https://www.thesaurus.com/browse/despite-the-fact",
+          "https://www.thesaurus.com/browse/put-on-hold"
         ],
         "candidates": [
-          "archive.org",
-          "en.m.wikipedia.org",
-          "genius.com",
-          "m.youtube.com",
-          "www.discogs.com",
-          "www.linkinpedia.com",
-          "www.songlyrics.com",
-          "www.youtube.com"
+          "thesaurus.com",
+          "www.thesaurus.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TigerFintech/TigerFintech.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TigerFintech",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.wildginger.net/",
-          "https://www.wildginger.net/private-events-seattledowntown",
-          "https://www.wildginger.net/seattledowntown",
-          "https://www.wildginger.net/seattlemckenzie",
-          "https://www.wildginger.net/menus-bellevue",
-          "https://www.wildginger.net/locations/",
-          "https://www.wildginger.net/menusdowntown",
-          "https://www.wildginger.net/menutabtest",
-          "https://www.wildginger.net/reservations-downtown",
-          "https://www.wildginger.net/reservations-bellevue/"
+          "https://bitco.in/forum/",
+          "https://bitco.in/en/download",
+          "https://bitco.in/zh_CN/download",
+          "https://bitco.in/en/choose-your-wallet",
+          "https://bitco.in/en/getting-started",
+          "https://bitco.in/en/development",
+          "https://bitco.in/en/full-node",
+          "https://bitco.in/en/developer-reference",
+          "https://bitco.in/en/release/v0-6-0",
+          "https://bitco.in/en/faq"
         ],
         "candidates": [
-          "www.wildginger.net"
+          "bitco.in"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TikTok/TikTok.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TikTok",
         "status": "needs_ownership_evidence",
         "sources": [
+          "https://www.tiktok.com/",
           "https://www.tiktok.com/about",
           "https://en.wikipedia.org/wiki/TikTok",
           "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically&hl=en_US",
@@ -165176,11 +165166,9 @@
           "https://www.tiktok.com/login",
           "https://www.tiktok.com/en%22",
           "https://www.tiktok.com/foryou?lang%3Den",
-          "https://www.facebook.com/tiktok/",
-          "https://apps.microsoft.com/detail/9nh2gph4jzs4?hl=en-US&gl=US"
+          "https://www.facebook.com/tiktok/"
         ],
         "candidates": [
-          "apps.microsoft.com",
           "en.wikipedia.org",
           "m.tiktok.com",
           "play.google.com",
@@ -165192,111 +165180,109 @@
         "ownership_evidence": []
       },
       "Tmdb/Tmdb.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "Tmdb",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.themoviedb.org/",
           "https://www.themoviedb.org/movie",
-          "https://tmdb-pearl.vercel.app/",
-          "https://themoviesdb.org/en/",
-          "https://www.themoviedb.org/login",
           "https://developer.themoviedb.org/docs/getting-started",
+          "https://tmdb-pearl.vercel.app/",
+          "https://www.themoviedb.org/login",
           "https://www.imdb.com/",
-          "https://www.tmdbsearch.com/",
+          "https://themoviesdb.org/en/",
+          "https://thetvdb.com/",
           "https://www.themoviedb.org/about"
         ],
         "candidates": [
           "developer.themoviedb.org",
           "themoviesdb.org",
+          "thetvdb.com",
           "tmdb-pearl.vercel.app",
           "tmdb.com",
           "www.imdb.com",
-          "www.themoviedb.org",
-          "www.tmdbsearch.com"
+          "www.themoviedb.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TongCheng/TongCheng.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TongCheng",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.facebook.com/",
-          "https://www.facebook.com/%E6%AD%",
-          "https://l.facebook.com/r.php/?display=page",
-          "https://secure.facebook.com/login/",
-          "https://l.facebook.com/facebook/",
-          "https://upload.facebook.com/login/identify/",
-          "https://en.wikipedia.org/wiki/Facebook"
+          "https://tools.usps.com/go/TrackConfirmAction!input.action",
+          "https://www.net54baseball.com/index.php/",
+          "https://www.net54baseball.com/showthread.php?t=359669",
+          "https://www.net54baseball.com/showthread.php?t=352846",
+          "https://www.net54baseball.com/faq.php",
+          "https://www.net54baseball.com/forumdisplay.php?f=2",
+          "https://www.net54baseball.com/archive/index.php",
+          "https://www.net54baseball.com/showthread.php?p=2256480",
+          "https://www.net54baseball.com/showthread.php?t=75360",
+          "https://www.net54baseball.com/forumdisplay.php?f=44"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "l.facebook.com",
-          "secure.facebook.com",
-          "upload.facebook.com",
-          "www.facebook.com"
+          "net54baseball.com",
+          "tools.usps.com",
+          "usps.com",
+          "www.net54baseball.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TrustWave/TrustWave.yaml": {
-        "checked_at": "2026-11-14 04:44 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TrustWave",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://smartasset.com/retirement/is-my-spouse-entitled-to-my-pension",
-          "https://www.telegraph.co.uk/money/pensions/private-pensions/can-get-part-husband-pension-in-care-home/",
-          "https://www.elderlawanswers.com/if-my-husband-enters-a-nursing-home-can-i-keep-some-of-his-income-to-meet-my-own-expenses-14989",
-          "https://bikellaw.com/blog/281/will-my-spouse-get-half-my-pension-in-divorce/",
-          "https://legal-info.lawyers.com/family-law/divorce/divorce-pension-faqs.html",
-          "https://dadsdivorce.com/articles/can-she-get-half-of-my-pension-even-if-its-the-only-income-i-have/",
-          "https://livewell.com/finance/what-happens-to-my-husbands-pension-if-he-goes-into-a-nursing-home/",
-          "https://ask-a-lawyer.lawyers.com/family-law/am-i-entitled-to-my-wifes-pension-since-she-is-getting-half-of-mine-1557222.html",
-          "https://www.avvo.com/legal-answers/am-i-entitled-to-half-of-my-husband-s-pension-even-85687.html",
-          "https://forums.moneysavingexpert.com/discussion/6582551/implications-for-spouse-if-pension-pot-needed-for-carehome-fees"
+          "https://mail.yahoo.com/",
+          "https://apps.apple.com/us/app/yahoo-mail-your-email-inbox/id577586159",
+          "https://www.facebook.com/YahooMail/",
+          "https://help.yahoo.com/kb/SLN36709.html",
+          "https://login.yahoo.com/",
+          "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.mail&hl=en_US",
+          "https://www.yahoo.com/",
+          "https://login.yahoo.com/account/create",
+          "https://mobile.yahoo.com/mail",
+          "https://uk.yahoo.com/"
         ],
         "candidates": [
-          "ask-a-lawyer.lawyers.com",
-          "bikellaw.com",
-          "dadsdivorce.com",
-          "forums.moneysavingexpert.com",
-          "legal-info.lawyers.com",
-          "livewell.com",
-          "smartasset.com",
-          "www.avvo.com",
-          "www.elderlawanswers.com",
-          "www.telegraph.co.uk"
+          "apps.apple.com",
+          "help.yahoo.com",
+          "login.yahoo.com",
+          "mail.yahoo.com",
+          "mobile.yahoo.com",
+          "play.google.com",
+          "uk.yahoo.com",
+          "www.facebook.com",
+          "www.yahoo.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "TruthSocial/TruthSocial.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "TruthSocial",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://truthsocial.com/",
-          "https://truthsocial.com/auth/sign_in",
-          "https://www.trumpstruth.org/",
+          "https://truthsocial.com/@realDonaldTrump",
           "https://en.wikipedia.org/wiki/Truth_Social",
+          "https://vstream.truthsocial.com/",
           "https://www.facebook.com/TruthSocialOfficial/",
+          "https://www.trumpstruth.org/",
           "https://x.com/TruthSocial",
           "https://help.truthsocial.com/",
-          "https://truthsocial.co.in/auth/sign_up",
-          "https://player.truthsocial.tv/",
-          "https://www.reddit.com/r/trumptweets/"
+          "https://truthsocial.com/auth/sign_in",
+          "https://truthsocial.com/@realDonaldTrump/114082877976878390"
         ],
         "candidates": [
           "en.wikipedia.org",
-          "givesendgo.com",
           "help.truthsocial.com",
-          "player.truthsocial.tv",
-          "truthsocial.co.in",
           "truthsocial.com",
+          "vstream.truthsocial.com",
           "www.facebook.com",
-          "www.reddit.com",
           "www.trumpstruth.org",
           "x.com"
         ],
@@ -165304,56 +165290,55 @@
         "ownership_evidence": []
       },
       "Tumblr/Tumblr.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "Tumblr",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.tumblr.com/",
-          "https://www.wikihow.com/Use-Tumblr",
-          "https://apps.apple.com/us/app/tumblr-social-media-art/id305343404",
-          "https://www.britannica.com/topic/Tumblr",
           "https://www.tumblr.com/login",
+          "https://en.wikipedia.org/wiki/Tumblr",
+          "https://ww.tumblr.com/",
           "https://dashboard.tumblr.com/",
-          "https://xn--gba.tumblr.com/",
+          "https://about.tumblr.com/",
           "https://----.tumblr.com/",
-          "https://www.instagram.com/tumblr/",
-          "https://letsgo.tumblr.com/welcome-guide"
+          "https://xn--gba.tumblr.com/",
+          "https://www.wikihow.com/Use-Tumblr",
+          "https://x.com/tumblr"
         ],
         "candidates": [
           "----.tumblr.com",
-          "apps.apple.com",
+          "about.tumblr.com",
           "dashboard.tumblr.com",
-          "letsgo.tumblr.com",
+          "en.wikipedia.org",
           "tumblr.com",
-          "www.britannica.com",
-          "www.instagram.com",
+          "ww.tumblr.com",
           "www.tumblr.com",
           "www.wikihow.com",
+          "x.com",
           "xn--gba.tumblr.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Twitch/Twitch.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "Twitch",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.twitch.tv/",
-          "https://www.twitch.com/login",
           "https://www.twitch.tv/twitch",
-          "https://www.twitch.tv/?lang=es",
-          "https://www.twitch.tv/directory",
+          "https://www.twitch.com/login",
           "https://www.youtube.com/Twitch",
-          "https://meetups.twitch.com/",
           "https://en.wikipedia.org/wiki/Twitch_(service)",
-          "https://go.twitch.tv/twitch/about"
+          "https://go.twitch.tv/twitch/about",
+          "https://www.twitch.tv/?lang=es-ES",
+          "https://www.twitch.tv/directory",
+          "https://www.twitch.tv/en-us/"
         ],
         "candidates": [
           "app.twitch.tv",
           "en.wikipedia.org",
           "go.twitch.tv",
-          "meetups.twitch.com",
           "twitch.tv",
           "www.twitch.com",
           "www.twitch.tv",
@@ -165363,20 +165348,20 @@
         "ownership_evidence": []
       },
       "Twitter/Twitter.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "Twitter",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://x.com/",
           "https://pro.twitter.com/login",
           "https://x.com/TWITTER",
+          "https://www.facebook.com/TwitterInc/",
           "https://api.twitter.com/oauth/authenticate",
           "https://en.wikipedia.org/wiki/X_(social_network)",
-          "https://www.facebook.com/TwitterInc/",
-          "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en",
           "https://help.x.com/en/using-x/download-the-x-app",
+          "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en",
           "https://en.wikipedia.org/wiki/Twitter,_Inc.",
-          "https://help.x.com/en/using-x"
+          "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en-IN"
         ],
         "candidates": [
           "api.twitter.com",
@@ -165391,68 +165376,89 @@
         "ownership_evidence": []
       },
       "U17/U17.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "U17",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us/",
-          "https://techcommunity.microsoft.com/blog/microsoft365insiderblog/put-multiple-values-in-one-cell-with-lists-and-arrays-in-excel/4559395",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/verifying-your-identity-when-signing-in",
-          "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-continues-build-the-skills-that-move-business-forward/4494139",
-          "https://support.microsoft.com/en-us/surface/models/surface-pro-6-specs-and-features",
-          "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
-          "https://support.microsoft.com/en-us/sharepoint/platform/what-is-sharepoint"
+          "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026",
+          "https://en.m.wikipedia.org/wiki/2026_FIFA_U-17_World_Cup",
+          "https://en.m.wikipedia.org/wiki/FIFA_U-17_World_Cup",
+          "https://www.espn.com/soccer/scoreboard/_/league/fifa.world.u17",
+          "https://www.fifa.com/en/tournaments/womens/u17womensworldcup/morocco-2026",
+          "https://www.espn.com/soccer/schedule/_/league/fifa.world.u17",
+          "https://www.ussoccer.com/teams/u-17-mens-national-team",
+          "https://www.uefa.com/under17/",
+          "https://www.livesport.com/en/soccer/world/world-cup-u17/",
+          "https://www.ussoccer.com/stories/2026/11/ynt-u17-mnt/us-under-17-mens-national-team-roster-fifa-world-cup-qatar"
         ],
         "candidates": [
-          "support.microsoft.com",
-          "techcommunity.microsoft.com",
-          "www.microsoft.com"
+          "en.m.wikipedia.org",
+          "livesport.com",
+          "uefa.com",
+          "www.espn.com",
+          "www.fifa.com",
+          "www.livesport.com",
+          "www.uefa.com",
+          "www.ussoccer.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "UBI/UBI.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "UBI",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.ubisoft.com/en-us",
-          "https://en.m.wikipedia.org/wiki/Universal_basic_income",
           "https://www.investopedia.com/terms/b/basic-income.asp",
-          "https://www.ubisoft.com/en-us/ubisoft-connect",
+          "https://en.wikipedia.org/wiki/Universal_basic_income",
           "https://www.unionbankonline.bank.in/",
+          "https://govfacts.org/education-family-social-services/social-services-public-assistance/cash-assistance/what-is-universal-basic-income-ubi/",
+          "https://www.ubisoft.com/en-us/ubisoft-connect",
           "https://www.ui.com/",
-          "https://en.m.wikipedia.org/wiki/UBI",
-          "https://dor.wa.gov/open-business/business-licensing-and-renewals-faqs",
           "https://www.britannica.com/money/universal-basic-income-ubi",
-          "https://www.upcounsel.com/what-is-a-ubi-number"
+          "https://www.irs.gov/charities-non-profits/unrelated-business-income-tax",
+          "https://store.ui.com/"
         ],
         "candidates": [
-          "banking.do",
-          "dor.wa.gov",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
+          "govfacts.org",
+          "store.ui.com",
           "www.britannica.com",
           "www.investopedia.com",
+          "www.irs.gov",
           "www.ubisoft.com",
           "www.ui.com",
-          "www.unionbankonline.bank.in",
-          "www.upcounsel.com"
+          "www.unionbankonline.bank.in"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "UC/UC.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-28 19:29 UTC",
         "name": "UC",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.youtube.com/@falconstor/videos"
+          "https://www.uc.edu/",
+          "https://www.admissions.uc.edu/",
+          "https://apply.universityofcalifornia.edu/my-application/login",
+          "https://www.uc.edu/about/parking/transportation/shuttle-services.html",
+          "https://www.online.uc.edu/",
+          "https://www.uchealth.com/",
+          "https://en.wikipedia.org/wiki/University_of_Cincinnati",
+          "https://www.uchealth.com/en/locations/uc-medical-center",
+          "https://admission.universityofcalifornia.edu/apply-now.html",
+          "https://ucblueash.edu/"
         ],
         "candidates": [
-          "www.youtube.com"
+          "admission.universityofcalifornia.edu",
+          "apply.universityofcalifornia.edu",
+          "en.wikipedia.org",
+          "ucblueash.edu",
+          "www.admissions.uc.edu",
+          "www.online.uc.edu",
+          "www.uc.edu",
+          "www.uchealth.com"
         ],
         "accepted": [],
         "ownership_evidence": []
