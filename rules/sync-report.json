@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-11-29 05:22 UTC",
+  "date": "2026-11-29 19:52 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-11-29 05:22 UTC",
-    "next_index": 614,
+    "checked_at": "2026-11-29 19:52 UTC",
+    "next_index": 638,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -166120,33 +166120,34 @@
         "ownership_evidence": []
       },
       "W3schools/W3schools.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "W3schools",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.w3schools.com/",
           "https://www.w3schools.com/html/",
           "https://app.w3schools.com/",
-          "https://nav.w3schools.com/",
+          "https://support.w3schools.com/hc/en-gb",
+          "https://w3schools.dev/html/default.asp",
+          "https://en.wikipedia.org/wiki/W3Schools",
           "https://www.w3schools.com/python/",
           "https://www.w3schools.com/sql/",
           "https://www.w3schools.com/css/",
-          "https://www.w3schools.com/java/default.asp",
-          "https://www.w3schools.in/",
-          "https://en.wikipedia.org/wiki/W3Schools"
+          "https://www.w3schools.com/js/"
         ],
         "candidates": [
           "app.w3schools.com",
           "en.wikipedia.org",
-          "nav.w3schools.com",
-          "www.w3schools.com",
-          "www.w3schools.in"
+          "support.w3schools.com",
+          "w3schools.com",
+          "w3schools.dev",
+          "www.w3schools.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "WIX/WIX.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WIX",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -166155,19 +166156,17 @@
           "https://www.wix.com/\"",
           "https://support.wix.com/en/article/logging-in-to-your-wix-account",
           "https://es.wix.com/",
-          "https://www.wixfilters.com/",
-          "https://support.wix.com/en",
-          "https://pt.wix.com/",
-          "https://vibe.wix.com/",
-          "https://en.wikipedia.org/wiki/Wix.com"
+          "https://www.wixfilters.com/en-us/filter-finder.html",
+          "https://www.wix.com/website-builder",
+          "https://www.wix.com/website/design",
+          "https://www.wix.com/plans",
+          "https://pt.wix.com/"
         ],
         "candidates": [
-          "en.wikipedia.org",
           "es.wix.com",
           "pt.wix.com",
           "support.wix.com",
           "users.wix.com",
-          "vibe.wix.com",
           "wix.com",
           "www.wix.com",
           "www.wixfilters.com"
@@ -166176,321 +166175,108 @@
         "ownership_evidence": []
       },
       "WanKaHuanJu/WanKaHuanJu.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WanKaHuanJu",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.scribbr.com/citation/generator/apa/",
-          "https://www.scribbr.com/citation/generator/cite/newspaper-article/",
-          "https://www.scribbr.com/apa-style/in-text-citation/",
-          "https://www.scribbr.com/apa-examples/ted-talk/",
-          "https://www.scribbr.com/citation/generator/cite/presentation-slides/",
-          "https://www.scribbr.com/citation/generator/cite/data-set/",
-          "https://www.scribbr.com/proofreading-editing/apa-editing-services/",
-          "https://www.scribbr.com/citation/generator/cite/journal-article/",
-          "https://www.scribbr.com/citation/generator/cite/webpage/",
-          "https://www.scribbr.com/apa-style/reference-entry/"
+          "https://help.mixtiles.com/en/articles/4649809-can-i-combine-different-sizes-and-styles-in-one-order",
+          "https://help.mixtiles.com/en/articles/7194041-our-products-collages",
+          "https://mixtiles.com/12-12-canada/",
+          "https://mixtiles.com/",
+          "https://studio.mixtiles.com/funny-faces",
+          "https://kids.mixtiles.com/",
+          "https://studio.mixtiles.com/studio",
+          "https://places.mixtiles.com/",
+          "https://welcome.mixtiles.com/home-and-hobbies",
+          "https://create.mixtiles.com/giftmixtiles"
         ],
         "candidates": [
-          "www.scribbr.com"
+          "create.mixtiles.com",
+          "help.mixtiles.com",
+          "kids.mixtiles.com",
+          "mixtiles.com",
+          "places.mixtiles.com",
+          "studio.mixtiles.com",
+          "welcome.mixtiles.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "WanMeiShiJie/WanMeiShiJie.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WanMeiShiJie",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.youtube.com/",
-          "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/youtube/answer/9288567?hl=en-GB",
-          "https://obsproject.com/forum/tags/youtube/",
-          "https://obsproject.com/tr/downLOAD",
-          "https://support.google.com/youtube/answer/9879686?hl=nl&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/youtubetv/community-guide/294051734/understanding-the-youtube-tv-interface?hl=en",
-          "https://support.google.com/youtubetv/?hl=en",
-          "https://support.google.com/youtube/answer/174084?hl=en&co=GENIE.Platform%3Ddesktop",
-          "https://support.google.com/youtube/?hl=el"
+          "https://www.microsoft.com/en-us/",
+          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+          "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+          "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-%E2%80%93-april/4493135",
+          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+          "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+          "https://support.microsoft.com/en-gb/contactus",
+          "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
         ],
         "candidates": [
-          "obsproject.com",
-          "support.google.com",
-          "www.youtube.com"
+          "support.microsoft.com",
+          "techcommunity.microsoft.com",
+          "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Wanfang/Wanfang.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "Wanfang",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.flylax.com/",
-          "https://www.skyscanner.com/routes/lasa/laxa/las-vegas-to-los-angeles.html",
-          "https://www.kayak.com/flight-routes/Las-Vegas-McCarran-LAS/Los-Angeles-LAX",
-          "https://www.skyscanner.com/routes/las/lax/harry-reid-to-los-angeles-international.html",
-          "https://www.skyscanner.net/routes/las/lax/harry-reid-international-to-los-angeles-international.html",
-          "https://www.travelocity.com/lp/flights/las/lax/harry-reid-intl-to-los-angeles-intl",
-          "https://www.flightroutes.com/LAS-LAX",
-          "https://www.expedia.ca/lp/flights/las/lax/las-vegas-to-los-angeles",
-          "https://www.google.com/travel/flights/flights-from-los-angeles-to-las-vegas.html",
-          "https://www.jetblue.com/en/flights-from-las-vegas-to-los-angeles"
+          "https://tubepleasure.com/en/301/wife/",
+          "https://her.porn/wife/",
+          "https://www.xvideos.com/tags/wife",
+          "https://www.xnxx.com/search/wife",
+          "https://xhamster.com/categories/wife",
+          "https://www.xvideos.com/tags/amateur-wife-sex",
+          "https://www.tiava.com/category/amateur-wife",
+          "https://onlybestporn.com/wife/",
+          "https://myporntube.com/categories/wife",
+          "https://anysex.com/tags/wife/"
         ],
         "candidates": [
-          "expedia.ca",
-          "www.expedia.ca",
-          "www.flightroutes.com",
-          "www.flylax.com",
-          "www.google.com",
-          "www.jetblue.com",
-          "www.kayak.com",
-          "www.skyscanner.com",
-          "www.skyscanner.net",
-          "www.travelocity.com"
+          "anysex.com",
+          "her.porn",
+          "myporntube.com",
+          "onlybestporn.com",
+          "tubepleasure.com",
+          "www.tiava.com",
+          "www.xnxx.com",
+          "www.xvideos.com",
+          "xhamster.com",
+          "xnxx.com",
+          "xvideos.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "WangSuKeJi/WangSuKeJi.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WangSuKeJi",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.reddit.com/r/VintageStory/comments/1bro9pw/cheesy_madness/",
-          "https://www.reddit.com/r/MovieDetails/comments/c0b8oj/in_the_neverending_story_bastians_dad_cracks_an/",
-          "https://support.google.com/accounts/thread/167847866/i-subscribe-to-raw-story-an-online-magazine-i-can-t-login-with-my-google-account?hl=en",
-          "https://support.google.com/youtube/answer/3015415?hl=en-GB",
-          "https://www.reddit.com/r/WWEGames/comments/15hgz3g/which_smackdown_vs_raw_is_your_favorite_and_why/",
-          "https://www.reddit.com/r/Amaburi/comments/6wvwjg/spoilers_final_manga_chapters_raw/",
-          "https://www.reddit.com/r/Wrasslin/comments/10b6i7o/whats_your_favorite_smackdown_vs_raw_game/",
-          "https://www.reddit.com/r/VintageStory/comments/1bx3wwl/why_is_this_not_cooking_its_raw_redmeat_and/",
-          "https://www.reddit.com/r/VintageStory/comments/16dd2bx/why_is_the_bow_so_ass/",
-          "https://www.reddit.com/r/VintageStory/comments/1dfeg53/im_about_to_start_my_first_winter_and_i_have/"
-        ],
-        "candidates": [
-          "fire.as",
-          "support.google.com",
-          "www.reddit.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "WangXinKeJi/WangXinKeJi.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "WangXinKeJi",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.skiptomylou.org/funny-jokes/",
-          "https://parade.com/1287449/marynliles/short-jokes/",
-          "https://jokeorbit.com/actually-funny-jokes/",
-          "https://www.countryliving.com/life/entertainment/a36178514/hilariously-funny-jokes/",
-          "https://www.mentalfloss.com/entertainment/100-funny-jokes-make-friends-laugh-out-loud",
-          "https://www.cosmopolitan.com/uk/lifestyle/a45035485/funny-jokes/",
-          "https://socialself.com/blog/jokes-friends/",
-          "https://www.buzzfeed.com/sarahaspler/best-jokes-people-have-ever-heard-round-up",
-          "https://www.wikihow.com/Long-Jokes",
-          "https://punscorner.com/guaranteed-jokes/"
-        ],
-        "candidates": [
-          "jokeorbit.com",
-          "parade.com",
-          "punscorner.com",
-          "socialself.com",
-          "www.buzzfeed.com",
-          "www.cosmopolitan.com",
-          "www.countryliving.com",
-          "www.mentalfloss.com",
-          "www.skiptomylou.org",
-          "www.wikihow.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "WeChat/WeChat.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "WeChat",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.wechat.com/en/",
-          "https://weixin.qq.com/",
-          "https://web.wechat.com/",
-          "https://web.wechat.com/?lang=zh_TW",
-          "https://www.wechat.com/en/index.html",
-          "https://wx.qq.com/",
-          "https://en.wikipedia.org/wiki/WeChat",
-          "https://pc.weixin.qq.com/?lang=en_US"
-        ],
-        "candidates": [
-          "en.wikipedia.org",
-          "login.web.wechat.com",
-          "pc.weixin.qq.com",
-          "web.wechat.com",
-          "web1.wechat.com",
-          "weixin.qq.com",
-          "www.wechat.com",
-          "wx.qq.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "WeTV/WeTV.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "WeTV",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://wetv.vip/en/profile",
-          "https://www.wetv.com/",
-          "https://tv.wetv.vip/",
-          "https://wetv.vip/en/live/1",
-          "https://www.wetv.com/live",
-          "https://explore.wetv.com/",
-          "https://static.wetv.vip/tv/index.html",
-          "https://www.youtube.com/channel/UCiu3bj4rR8KOYcUA4KNkOAA",
-          "https://en.wikipedia.org/wiki/We_TV",
-          "https://www.wetv.com/shows"
-        ],
-        "candidates": [
-          "en.wikipedia.org",
-          "explore.wetv.com",
-          "static.wetv.vip",
-          "tv.wetv.vip",
-          "wetv.vip",
-          "www.wetv.com",
-          "www.youtube.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "WeType/WeType.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "WeType",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://login.yahoo.com/",
-          "https://forum-en.msi.com/index.php?threads/msi-z790-bluetooth-connection-problem.385097/",
-          "https://forum-en.msi.com/index.php?threads/so-many-problems-with-mag-z890-tomahawk-wifi.407895/",
-          "https://forum-en.msi.com/index.php?threads/how-to-use-dragon-center-if-product-wasnt-registered.397972/",
-          "https://forum-en.msi.com/index.php?threads/hdmi-port-on-laptop-not-working.387148/",
-          "https://forum-en.msi.com/index.php?threads/secure-boot-not-working.374163/",
-          "https://forum-en.msi.com/index.php?threads/msi-center-2-0-19-0-stuck-at-sdk-initialization.386834/",
-          "https://forum-en.msi.com/index.php?threads/gt70-2oc-bios-update.254417/",
-          "https://forum-en.msi.com/index.php?threads/how-to-ensure-that-auto-cut-off-really-works-in-battery.295320/",
-          "https://forum-en.msi.com/index.php?threads/bootable-usb-device-not-recognized-in-bios-h4.386510/"
-        ],
-        "candidates": [
-          "0.0.03.exe",
-          "forum-en.msi.com",
-          "login.yahoo.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "WeiZhiYunDong/WeiZhiYunDong.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "WeiZhiYunDong",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.espn.com/college-football/scoreboard/_/group/90",
-          "https://www.ncaa.com/scoreboard/football/fbs",
-          "https://www.cbssports.com/college-football/scoreboard/",
-          "https://www.espn.com.sg/college-football/scoreboard/_/group/80",
-          "https://www.ncaa.com/scoreboard/football/fcs",
-          "https://sports.yahoo.com/college-football/scoreboard/",
-          "https://www.scoresandodds.com/ncaaf",
-          "https://www.foxsports.com/college-football/scores",
-          "https://sports.yahoo.com/college-football/",
-          "https://sportsdata.usatoday.com/football/ncaaf/scores"
-        ],
-        "candidates": [
-          "foxsports.com",
-          "ncaa.com",
-          "sports.yahoo.com",
-          "sportsdata.usatoday.com",
-          "www.cbssports.com",
-          "www.espn.com",
-          "www.espn.com.sg",
-          "www.foxsports.com",
-          "www.ncaa.com",
-          "www.scoresandodds.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "Weibo/Weibo.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "Weibo",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.weibo.com/",
-          "https://weibo.com/login.php/",
-          "https://m.weibo.cn/?lang=zh-Hans",
-          "https://m.weibo.cn/",
-          "https://video.weibo.com/login/login.html",
-          "https://d.weibo.com/",
-          "https://apps.weibo.com/3158834234/8s2qevYU",
-          "https://vip.weibo.com/home",
-          "https://en.wikipedia.org/wiki/Weibo",
-          "https://s.weibo.com/top/summary?cate=realtimehot"
-        ],
-        "candidates": [
-          "apps.weibo.com",
-          "d.weibo.com",
-          "en.wikipedia.org",
-          "m.weibo.cn",
-          "s.weibo.com",
-          "t.sina.com.cn",
-          "video.weibo.com",
-          "vip.weibo.com",
-          "weibo.com",
-          "www.weibo.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "WenJuanXing/WenJuanXing.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "WenJuanXing",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://support.google.com/a/answer/174124?Hl=en",
-          "https://support.google.com/mail/answer/8494?hl=en&co=genie.platform=desktop",
-          "https://forums.xfinity.com/conversations/email/cant-sign-into-email-using-outlook/67c37a0604f4cf33964b321e",
-          "https://forums.xfinity.com/conversations/email/starting-on-november-21-gmailify-is-not-able-to-connect-to-my-comcast-account-to-retrieve-my-messages-to-gmail/674e94552efed25d1c18354a",
-          "https://support.google.com/mail/answer/8494?hl=sv-se&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/thread/61045166/why-do-some-emails-have-sender%E2%80%99s-initials-in-the-round-circle-and-some-have-an-empty-blue-avatar-i?hl=en",
-          "https://support.google.com/mail/answer/8494?hl=en-IN&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/answer/56256?hl=id",
-          "https://support.google.com/mail/?hl=en",
-          "https://support.google.com/a/answer/33327?hl=en"
-        ],
-        "candidates": [
-          "forums.xfinity.com",
-          "support.google.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "Westerndigital/Westerndigital.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
-        "name": "Westerndigital",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.microsoft.com/en-us/",
           "https://www.microsoft.com/",
           "https://account.microsoft.com/account",
-          "https://myaccount.microsoft.com/",
-          "https://account.microsoft.com/account-checkup",
-          "https://myaccount.microsoft.com/login",
           "https://m365.cloud.microsoft/",
+          "https://myaccount.microsoft.com/",
+          "https://myaccount.microsoft.com/%C2%A0",
           "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-          "https://apps.microsoft.com/",
-          "https://entra.microsoft.com/auth/login/"
+          "https://account.microsoft.com/account-checkup",
+          "https://support.microsoft.com/en-us/",
+          "https://apps.microsoft.com/"
         ],
         "candidates": [
           "account.microsoft.com",
           "apps.microsoft.com",
-          "entra.microsoft.com",
           "m365.cloud.microsoft",
           "myaccount.microsoft.com",
           "support.microsoft.com",
@@ -166499,8 +166285,228 @@
         "accepted": [],
         "ownership_evidence": []
       },
+      "WangXinKeJi/WangXinKeJi.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "WangXinKeJi",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.amazon.com/Morden-Fort-Handmade-Sideboard-Adjustable/dp/B0GVDR497G",
+          "https://www.amazon.com/Morden-Fort-Handmade-Sideboard-Adjustable/dp/B0GVDSKMZR",
+          "https://www.target.com/p/morden-fort-2-door-accent-cabinet-black-fluted-wood-sideboard-cabinet-with-storage-arched-doors-media-console-table-for-dining-room-living-room/-/A-1010642704",
+          "https://www.homedepot.com/p/Morden-Fort-Pearl-Arch-Black-Wood-Buffet-with-4-Doors-Arched-Fluted-Sideboard-Cabinet-D3006CT-A08-2/344926204",
+          "https://www.homedepot.com/p/Morden-Fort-Black-Wood-Buffet-with-4-Doors-Fluted-Glass-Front-Sideboard-D3006CT-B08-2/344926146",
+          "https://www.amazon.com/Morden-Fort-Handmade-Sideboard-Adjustable/dp/B0GVC3MFHB",
+          "https://mordenfort.com/products/",
+          "https://www.youtube.com/watch?v=Ps0FKs_ZJzg",
+          "https://www.target.com/c/sideboards-buffets-kitchen-dining-furniture-home-decor/morden-fort/-/N-5xtmmZq643lerrqdm",
+          "https://www.mordenfort.com/"
+        ],
+        "candidates": [
+          "mordenfort.com",
+          "www.amazon.com",
+          "www.homedepot.com",
+          "www.mordenfort.com",
+          "www.target.com",
+          "www.youtube.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "WeChat/WeChat.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "WeChat",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.wechat.com/en/",
+          "https://weixin.qq.com/",
+          "https://web.wechat.com/",
+          "https://www.wechat.com/en/index.html",
+          "https://wx.qq.com/",
+          "https://en.wikipedia.org/wiki/WeChat",
+          "https://pc.weixin.qq.com/?lang=en_US",
+          "https://web.wechat.com/?lang=en_US",
+          "https://apps.microsoft.com/detail/xpfckbrnfzq62g?hl=en-US&gl=US",
+          "https://play.google.com/store/apps/details?id=com.tencent.mm&hl=en-US"
+        ],
+        "candidates": [
+          "apps.microsoft.com",
+          "en.wikipedia.org",
+          "pc.weixin.qq.com",
+          "play.google.com",
+          "web.wechat.com",
+          "weixin.qq.com",
+          "www.wechat.com",
+          "wx.qq.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "WeTV/WeTV.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "WeTV",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://wetv.vip/en/profile",
+          "https://www.wetv.com/",
+          "https://tv.wetv.vip/",
+          "https://wetv.vip/en/live/1",
+          "https://www.wetv.com/live",
+          "https://static.wetv.vip/tv/index.html",
+          "https://en.wikipedia.org/wiki/We_TV",
+          "https://www.wetv.com/shows",
+          "https://wetv.vip/en/download"
+        ],
+        "candidates": [
+          "en.wikipedia.org",
+          "explore.wetv.com",
+          "static.wetv.vip",
+          "tv.wetv.vip",
+          "wetv.vip",
+          "www.wetv.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "WeType/WeType.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "WeType",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://wetype.weixin.qq.com/",
+          "https://github.com/NEORUAA/WeType_UI_Enhanced",
+          "https://github.com/0x1e93d/WeType-Tool",
+          "https://wetype.co/",
+          "https://wetype.org/",
+          "https://modules.lsposed.org/module/com.xposed.wetypehook/",
+          "https://www.wetype.uk/",
+          "https://kaiyuanbang.cn/zh-cn/repo/neoruaa-wetype-ui-enhanced.html",
+          "https://bbs.deepin.org.cn/post/301926"
+        ],
+        "candidates": [
+          "bbs.deepin.org.cn",
+          "github.com",
+          "kaiyuanbang.cn",
+          "modules.lsposed.org",
+          "wetype.co",
+          "wetype.org",
+          "wetype.weixin.qq.com",
+          "www.wetype.com",
+          "www.wetype.uk"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "WeiZhiYunDong/WeiZhiYunDong.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "WeiZhiYunDong",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://english.stackexchange.com/questions/69001/i-am-i-i-am-myself-or-i-am-me",
+          "https://english.stackexchange.com/questions/37177/toilet-lavatory-or-loo-for-polite-society",
+          "https://english.stackexchange.com/questions/5068/how-to-use-the-expression-lo-and-behold",
+          "https://english.stackexchange.com/questions/80051/is-scopperloit-a-real-word",
+          "https://english.stackexchange.com/questions/20526/use-of-the-interjection-but-lo",
+          "https://english.stackexchange.com/questions/38741/use-of-and-lo-in-a-sentence",
+          "https://english.stackexchange.com/questions/93499/what-is-a-more-modern-variant-of-the-interjection-lo",
+          "https://english.stackexchange.com/questions/22827/have-a-look-vs-take-a-look",
+          "https://english.stackexchange.com/questions/5302/log-in-to-or-log-into-or-login-to",
+          "https://english.stackexchange.com/questions/19497/which-one-is-right-thanks-a-lot-or-thanks-lots"
+        ],
+        "candidates": [
+          "english.stackexchange.com",
+          "host.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "Weibo/Weibo.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "Weibo",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.weibo.com/",
+          "https://m.weibo.cn/?lang=zh-Hans",
+          "https://en.wikipedia.org/wiki/Weibo",
+          "https://weibo.com/login.php/",
+          "https://h5.video.weibo.com/home",
+          "https://video.weibo.com/login/login.html",
+          "https://apps.weibo.com/3158834234/8s2qevYU",
+          "https://m.weibo.cn/reg/index?jp=1",
+          "https://s.weibo.cn/"
+        ],
+        "candidates": [
+          "apps.weibo.com",
+          "en.wikipedia.org",
+          "h5.video.weibo.com",
+          "ir.weibo.com",
+          "m.weibo.cn",
+          "s.weibo.cn",
+          "t.sina.com.cn",
+          "video.weibo.com",
+          "weibo.com",
+          "www.weibo.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "WenJuanXing/WenJuanXing.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "WenJuanXing",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.wjx.cn/",
+          "https://www.wjx.cn/login.aspx",
+          "https://www.wenjuan.com/",
+          "https://www.cbinsights.com/company/wenjuanxing",
+          "https://zh.wikipedia.org/zh-hk/%E9%97%AE%E5%8D%B7%E6%98%9F",
+          "https://zh.wikipedia.org/zh-tw/%E9%97%AE%E5%8D%B7%E6%98%9F",
+          "https://www.wjx.cn/app/survey.aspx",
+          "https://wj.qq.com/",
+          "https://apps.microsoft.com/detail/xpfftxq0m34hw7?hl=en-US&gl=CN",
+          "https://www.cbinsights.com/company/wenjuanxing/people"
+        ],
+        "candidates": [
+          "apps.microsoft.com",
+          "wj.qq.com",
+          "www.cbinsights.com",
+          "www.wenjuan.com",
+          "www.wjx.cn",
+          "zh.wikipedia.org"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "Westerndigital/Westerndigital.yaml": {
+        "checked_at": "2026-11-29 19:52 UTC",
+        "name": "Westerndigital",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.westerndigital.com/",
+          "https://www.westerndigital.com/support",
+          "https://support-en.wd.com/app/products/downloads/softwaredownloads",
+          "https://www.mycloud.com/",
+          "https://en.wikipedia.org/wiki/Western_Digital",
+          "https://search.westerndigital.com/",
+          "https://home.mycloud.com/?authenticate=true",
+          "https://businessportal.westerndigital.com/s/",
+          "https://support-cn.wd.com/app/products/downloads/softwaredownloads",
+          "https://www.westerndigital.com/products"
+        ],
+        "candidates": [
+          "businessportal.westerndigital.com",
+          "en.wikipedia.org",
+          "home.mycloud.com",
+          "search.westerndigital.com",
+          "support-cn.wd.com",
+          "support-en.wd.com",
+          "www.mycloud.com",
+          "www.westerndigital.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
       "Whatsapp/Whatsapp.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "Whatsapp",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -166530,45 +166536,50 @@
         "ownership_evidence": []
       },
       "WiFiMaster/WiFiMaster.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WiFiMaster",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://mail.google.com/mail",
-          "https://support.google.com/mail/thread/376693886/gmail-login-issues-region-not-supported?hl=en",
-          "https://support.google.com/mail/answer/12095?hl=en&co=GENIE.Platform%3DDesktop",
-          "https://discussions.apple.com/thread/254817395",
-          "https://discussions.apple.com/thread/254984982",
-          "https://support.google.com/mail/answer/8494?hl=id&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/answer/8494?hl=pt-BR&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/answer/8494?hl=en-GB&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/answer/8494?hl=en-Link&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/?hl=de"
+          "https://en.m.wikipedia.org/wiki/Nicollette_Sheridan",
+          "https://m.imdb.com/name/nm0001733/",
+          "https://www.usmagazine.com/celebrities/nicollette-sheridan/",
+          "https://m.imdb.com/name/nm0001733/bio/",
+          "https://www.hellomagazine.com/us/936386/desperate-housewives-bombshell-nicollette-sheridan-turns-63-see-the-actress-today/",
+          "https://networthpost.com/about-nicollette-sheridan-net-worth-husband-family-career/",
+          "https://www.themoviedb.org/person/37045-nicollette-sheridan",
+          "https://www.tmz.com/people/nicollette-sheridan/",
+          "https://people.com/all-about-taylor-sheridan-wife-nicole-sheridan-11996123",
+          "https://es.m.wikipedia.org/wiki/Nicollette_Sheridan"
         ],
         "candidates": [
-          "discussions.apple.com",
-          "gmail.com",
-          "mail.google.com",
-          "support.google.com"
+          "en.m.wikipedia.org",
+          "es.m.wikipedia.org",
+          "m.imdb.com",
+          "networthpost.com",
+          "people.com",
+          "www.hellomagazine.com",
+          "www.themoviedb.org",
+          "www.tmz.com",
+          "www.usmagazine.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Wikimedia/Wikimedia.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "Wikimedia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.wikimedia.org/",
           "https://commons.wikimedia.org/wiki/Main_Page",
-          "https://commons.wikimedia.org/wiki/Category:Videos",
-          "https://idp.wikimedia.org/",
+          "https://www.wikimedia.org/",
+          "https://commons.wikimedia.org/wiki/Category:Images",
           "https://en.wikipedia.org/wiki/Wikimedia_Foundation",
-          "https://www.wikimedia.com/",
-          "https://wikimediafoundation.org/",
-          "https://wikimedia.ch/en/",
           "https://www.wikipedia.org/",
-          "https://wikimediafoundation.org/what-we-do/wikimedia-projects/commons/"
+          "https://wikimediafoundation.org/",
+          "https://www.wikimedia.com/",
+          "https://wikimedia.ch/en/",
+          "https://en.wikipedia.org/wiki/Wikimedia_Commons",
+          "https://idp.wikimedia.org/"
         ],
         "candidates": [
           "commons.wikimedia.org",
@@ -166584,111 +166595,99 @@
         "ownership_evidence": []
       },
       "Wikipedia/Wikipedia.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "Wikipedia",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.wikipedia.org/",
-          "https://en.wikipedia.org/wiki/Wikipedia:About",
-          "https://commons.wikimedia.org/wiki/Main_Page",
-          "https://wikimediafoundation.org/",
           "https://en.wikipedia.org/wiki/Main_Page",
-          "https://www.linkedin.com/company/wikipedia-the-free-encyclopedia",
           "https://en.wikipedia.org/wiki/Wikipedia",
-          "https://en.wikipedia.org/wiki/English_Wikipedia",
-          "https://gpe.wikipedia.org/wiki/Wikipedia",
-          "https://en.wikipedia.org/wiki/%2F%2F"
+          "https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Accueil_principal",
+          "https://es.wikipedia.org/wiki/Wikipedia:Portada",
+          "https://it.wikipedia.org/wiki/Pagina_principale",
+          "https://es.wikipedia.org/wiki/Wikipedia_en_Espa%C3%B1ol",
+          "https://de.wikipedia.org/wiki/Wikipedia:Hauptseite",
+          "https://en.wikipedia.org/wiki/%2B%2B",
+          "https://en.wikipedia.org/wiki/English_Wikipedia"
         ],
         "candidates": [
-          "commons.wikimedia.org",
+          "de.wikipedia.org",
           "en.wikipedia.org",
-          "gpe.wikipedia.org",
-          "wikimediafoundation.org",
-          "www.linkedin.com",
+          "es.wikipedia.org",
+          "fr.wikipedia.org",
+          "it.wikipedia.org",
           "www.wikipedia.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "WildRift/WildRift.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WildRift",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://wildrift.leagueoflegends.com/en-us/",
-          "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift&hl=en-US",
-          "https://wildrift.leagueoflegends.com/en-us/game-overview/",
-          "https://en.m.wikipedia.org/wiki/League_of_Legends:_Wild_Rift",
+          "https://wildrift.leagueoflegends.com/",
+          "https://www.wildriftfire.com/",
+          "https://www.wildriftguides.com/",
+          "https://wr-meta.com/meta/",
+          "https://wildrift.leagueoflegends.com/en-us/news/game-updates/",
           "https://x.com/wildrift",
-          "https://m.apkpure.com/league-of-legends-wild-rift/com.riotgames.league.wildrift",
-          "https://www.youtube.com/c/wildrift",
-          "https://leagueoflegends.fandom.com/wiki/League_of_Legends:_Wild_Rift",
-          "https://support.riotgames.com/wild-rift",
-          "https://play.google.com/store/apps/details?id=com.riotgames.league.wildrift&hl=en-GB"
+          "https://apkpure.com/league-of-legends-wild-rift/com.riotgames.league.wildrift/",
+          "https://wiki.leagueoflegends.com/en-us/WR:Wild_Rift",
+          "https://www.wildriftalpha.com/builds",
+          "https://www.wildriftguides.com/tier-list"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
-          "leagueoflegends.fandom.com",
-          "m.apkpure.com",
-          "play.google.com",
-          "support.riotgames.com",
+          "apkpure.com",
+          "wiki.leagueoflegends.com",
           "wildrift.leagueoflegends.com",
-          "www.youtube.com",
+          "wr-meta.com",
+          "www.wildriftalpha.com",
+          "www.wildriftfire.com",
+          "www.wildriftguides.com",
           "x.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "WoLai/WoLai.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WoLai",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.wolai.com/",
-          "https://wolai.io/",
-          "https://www.wolai.com/downloads",
-          "https://wolai.aiproducthub.cn/",
-          "https://wolai.dingtalk.com/downloads",
-          "https://ad.yiban.io/operate/tool/1559",
-          "https://www.wolai.com/login",
-          "https://www.wolai.com/wolai/k1Qgi1J2L9vWBQkkJz8j82",
-          "https://www.wolai.com/pricing",
-          "https://zhuanlan.zhihu.com/p/523644138"
+          "https://support.microsoft.com/en-us/excel/power-pivot-overview-and-learning",
+          "https://support.microsoft.com/en-us/powerpoint/trigger-an-animation-effect",
+          "https://support.microsoft.com/en-us/sharepoint/sites-pages/getting-started-with-dashboards",
+          "https://support.microsoft.com/en-us/powerpoint/present-with-real-time-automatic-captions-or-subtitles-in-powerpoint",
+          "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+          "https://support.microsoft.com/en-us/powerpoint/",
+          "https://support.microsoft.com/en-us/windows/",
+          "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/inside-this-update",
+          "https://support.microsoft.com/en-us/excel/get-started-with-power-pivot-in-microsoft-excel",
+          "https://support.microsoft.com/en-us/sharepoint/lists/documents-and-library/create-a-power-app-for-a-list"
         ],
         "candidates": [
-          "ad.yiban.io",
-          "wolai.aiproducthub.cn",
-          "wolai.com",
-          "wolai.dingtalk.com",
-          "wolai.io",
-          "www.wolai.com",
-          "zhuanlan.zhihu.com"
+          "support.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Wordpress/Wordpress.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "Wordpress",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://wordpress.com/",
-          "https://wordpress.org/",
           "https://wordpress.com/log-in/",
           "https://wordpress.org/download/",
+          "https://wordpress.org/",
           "https://en.wikipedia.org/wiki/WordPress",
-          "https://learn.wordpress.org/",
-          "https://www.wpbeginner.com/beginners-guide/what-is-wordpress/",
           "https://login.wordpress.org/",
-          "https://playground.wordpress.net/",
-          "https://apps.wordpress.com/desktop/"
+          "https://www.wpbeginner.com/beginners-guide/what-is-wordpress/"
         ],
         "candidates": [
-          "apps.wordpress.com",
           "en.wikipedia.org",
-          "learn.wordpress.org",
           "login.wordpress.org",
-          "playground.wordpress.net",
           "wordpress.com",
           "wordpress.org",
           "www.wpbeginner.com"
@@ -166697,7 +166696,7 @@
         "ownership_evidence": []
       },
       "WorldofWarcraft/WorldofWarcraft.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "WorldofWarcraft",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -166706,15 +166705,12 @@
           "https://us.shop.battle.net/en-us/family/world-of-warcraft",
           "https://us.shop.battle.net/en-us",
           "https://en.wikipedia.org/wiki/World_of_Warcraft",
-          "https://us.forums.blizzard.com/en/wow/",
-          "https://apps.microsoft.com/detail/xp9ckphr0jp7f7",
-          "https://worldofwarcraft.blizzard.com/login/"
+          "https://worldofwarcraft.blizzard.com/login/",
+          "https://worldofwarcraft.blizzard.com/pt-br/"
         ],
         "candidates": [
-          "apps.microsoft.com",
           "battle.net",
           "en.wikipedia.org",
-          "us.forums.blizzard.com",
           "us.shop.battle.net",
           "worldofwarcraft.blizzard.com",
           "worldofwarcraft.com"
@@ -166723,36 +166719,35 @@
         "ownership_evidence": []
       },
       "Wteam/Wteam.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "Wteam",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.realclearpolling.com/latest-polls",
-          "https://www.270towin.com/polls/latest-2026-house-election-polls/",
-          "https://www.270towin.com/polls/latest-2026-senate-election-polls/",
-          "https://www.foxnews.com/official-polls",
-          "https://www.cnn.com/polling",
-          "https://www.nytimes.com/interactive/polls/latest-polls.html",
-          "https://www.realclearpolitics.com/",
-          "https://www.nbcnews.com/politics/2026-elections/midterms",
-          "https://www.natesilver.net/p/nate-silver-2026-midterm-election-polls-model",
-          "https://www.realclearpolling.com/"
+          "https://www.facebook.com",
+          "https://m.facebook.com/",
+          "https://upload.facebook.com/login/identify/",
+          "https://l.facebook.com/facebook/",
+          "https://secure.facebook.com/",
+          "https://l.facebook.com/",
+          "https://secure.facebook.com/login/",
+          "https://m.facebook.com/r.php",
+          "https://en.m.wikipedia.org/wiki/Facebook",
+          "https://m.me/www.facebook.com"
         ],
         "candidates": [
-          "www.270towin.com",
-          "www.cnn.com",
-          "www.foxnews.com",
-          "www.natesilver.net",
-          "www.nbcnews.com",
-          "www.nytimes.com",
-          "www.realclearpolitics.com",
-          "www.realclearpolling.com"
+          "en.m.wikipedia.org",
+          "l.facebook.com",
+          "m.facebook.com",
+          "m.me",
+          "secure.facebook.com",
+          "upload.facebook.com",
+          "www.facebook.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Xbox/Xbox.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-29 19:52 UTC",
         "name": "Xbox",
         "status": "needs_ownership_evidence",
         "sources": [
