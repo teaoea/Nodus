@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-11-28 19:29 UTC",
+  "date": "2026-11-29 05:22 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-11-28 19:29 UTC",
-    "next_index": 590,
+    "checked_at": "2026-11-29 05:22 UTC",
+    "next_index": 614,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -165464,114 +165464,114 @@
         "ownership_evidence": []
       },
       "UCloud/UCloud.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "UCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.wikipedia.org/wiki/Bellevue,_Washington",
-          "https://www.visitbellevue.com/",
-          "https://www.bellevuecollege.edu/",
-          "https://bellevuewa.gov/",
-          "https://downtownbellevue.com/things-to-do-in-bellevue/",
-          "https://bellevuewa.gov/city-bellevue",
-          "https://bellevue.com/",
-          "https://downtownbellevue.com/bellevue-visitor-guide/",
-          "https://bellevuecollection.com/",
-          "https://www.bellevue.edu/"
+          "https://www.ucloud.cn/en/",
+          "https://www.icloud.com/",
+          "https://console.ucloud.cn/?lang=EN",
+          "https://www.ucloud-global.com/",
+          "https://www.ucloud.cn/en/about/intro/enter/",
+          "https://ucloud.eu/",
+          "https://ucloud.akuvox.com/manager/",
+          "https://www.linkedin.com/company/ucloud",
+          "https://hub.upcloud.com/login",
+          "https://console.ucloud-global.com/"
         ],
         "candidates": [
-          "bellevue.com",
-          "bellevuecollection.com",
-          "bellevuewa.gov",
-          "downtownbellevue.com",
-          "en.wikipedia.org",
-          "www.bellevue.edu",
-          "www.bellevuecollege.edu",
-          "www.visitbellevue.com"
+          "console.ucloud-global.com",
+          "console.ucloud.cn",
+          "hub.upcloud.com",
+          "ucloud.akuvox.com",
+          "ucloud.eu",
+          "www.icloud.com",
+          "www.linkedin.com",
+          "www.ucloud-global.com",
+          "www.ucloud.cn"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "UKMedia/UKMedia.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "UKMedia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.koaa.com/weather",
-          "https://www.koaa.com/weather/radar",
-          "https://www.koaa.com/",
-          "https://www.koaa.com/weather/hourly-forecast",
-          "https://www.koaa.com/weather/daily-forecast",
-          "https://www.koaa.com/weather/radar-maps",
-          "https://www.kktv.com/weather/"
+          "https://www.resetera.com/threads/it-doesnt-really-matter-to-the-plot-but-i-always-wonder-where-yu-gi-oh-anime-characters-get-their-cards.808290/",
+          "https://www.resetera.com/threads/someone-has-translated-a-japanese-2001-time-magazine-exclusive-interview-with-kazuki-takahashi-the-creator-of-yu-gi-oh.804378/",
+          "https://www.resetera.com/threads/first-overframe-full-art-cards-revealed-for-yu-gi-oh-tcg-ocg.1388872/",
+          "https://www.resetera.com/threads/yu-gi-oh-tag-force-gx-tag-force-3-remake-with-modern-visuals-enhanced-dueling-fully-voiced-dialogue-online-and-cards-from-the-anime-era.1628197/",
+          "https://www.resetera.com/threads/what-is-the-best-yu-gi-oh-game.1549261/",
+          "https://www.resetera.com/threads/yu-yu-hakusho-vs-hunter-x-hunter-which-do-you-prefer.304043/",
+          "https://www.resetera.com/threads/good-yu-gi-oh-games-for-ds-3ds.462927/",
+          "https://www.resetera.com/threads/after-ruining-the-pok%C3%A9mon-tcg-and-the-one-piece-tcg-for-everyone-local-piece-of-trash-logan-paul-is-now-scalping-yu-gi-oh.1461646/",
+          "https://www.resetera.com/threads/so-apparently-the-idea-that-yu-gi-oh-5ds-was-ruined-because-of-a-cult-is-bunk.564433/",
+          "https://www.resetera.com/threads/yu-gi-oh-tcg-to-emergency-ban-34-cards-largest-change-since-the-creation-of-the-forbidden-limited-list.1660756/"
         ],
         "candidates": [
-          "www.kktv.com",
-          "www.koaa.com"
+          "www.resetera.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "UPYun/UPYun.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "UPYun",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.microsoft.com/en-us/",
-          "https://www.microsoft.com/",
-          "https://account.microsoft.com/account",
-          "https://m365.cloud.microsoft/",
-          "https://myaccount.microsoft.com/",
-          "https://security.microsoft.com/",
-          "https://account.microsoft.com/account-checkup",
-          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-          "https://myapps.microsoft.com/index.html",
-          "https://myaccount.microsoft.com/index.html"
+          "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+          "https://techcommunity.microsoft.com/blog/microsoftintuneblog/what%E2%80%99s-new-in-microsoft-intune-%E2%80%93-april/4493135",
+          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+          "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+          "https://support.microsoft.com/en-gb/contactus",
+          "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
         ],
         "candidates": [
-          "account.microsoft.com",
-          "m365.cloud.microsoft",
-          "myaccount.microsoft.com",
-          "myapps.microsoft.com",
-          "security.microsoft.com",
           "support.microsoft.com",
+          "techcommunity.microsoft.com",
           "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "USMedia/USMedia.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "USMedia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.xnxx.com/todays-selection/",
-          "https://www.xnxx.com/",
-          "https://m-xnxx.com/todays-selection",
-          "https://www.xnxx.es/",
-          "https://www.xnxx.es/todays-selection",
-          "https://m-xnxx.com/todays-selection/en/",
-          "https://www.xvideos.com/tags/xnxx",
-          "https://www.xnxx.net/",
-          "https://www.xnxx20.com/search/new",
-          "https://en.xnxx.place/search/xnxx"
+          "https://www.nba.com/standings",
+          "https://www.espn.com/nba/standings",
+          "https://www.espn.com/nba/standings/_/view/expanded/seasontype/2",
+          "https://www.nba.com/nba-cup/2026/standings",
+          "https://sports.yahoo.com/nba/standings/",
+          "https://www.basketball-reference.com/leagues/NBA_2027_standings.html",
+          "https://www.cbssports.com/nba/standings/",
+          "https://www.si.com/nba/standings",
+          "https://www.nbcsports.com/nba/standings",
+          "https://www.foxsports.com/nba/standings"
         ],
         "candidates": [
-          "en.xnxx.place",
-          "m-xnxx.com",
-          "www.xnxx.com",
-          "www.xnxx.es",
-          "www.xnxx.net",
-          "www.xnxx20.com",
-          "www.xvideos.com",
-          "xnxx.com",
-          "xvideos.com"
+          "basketball-reference.com",
+          "nba.com",
+          "sports.yahoo.com",
+          "www.basketball-reference.com",
+          "www.cbssports.com",
+          "www.espn.com",
+          "www.foxsports.com",
+          "www.nba.com",
+          "www.nbcsports.com",
+          "www.si.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Ubisoft/Ubisoft.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Ubisoft",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -165583,8 +165583,8 @@
           "https://store.ubisoft.com/us/home?lang=default",
           "https://store.ubisoft.com/us/ubisoftplus?lang=en_US",
           "https://www.ubisoft.com/en-us/ubisoft-connect/download",
-          "https://account.ubisoft.com/en-US/",
-          "https://account.ubisoft.com/en-GB/login"
+          "https://en.wikipedia.org/wiki/List_of_Ubisoft_games",
+          "https://store.ubisoft.com/us/games?lang=en_US"
         ],
         "candidates": [
           "account.ubisoft.com",
@@ -165596,84 +165596,92 @@
         "ownership_evidence": []
       },
       "Ubuntu/Ubuntu.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Ubuntu",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://ubuntu.com/download",
           "https://ubuntu.com/download/desktop",
-          "https://releases.ubuntu.com/resolute/",
           "https://en.wikipedia.org/wiki/Ubuntu",
+          "https://en.wikipedia.org/wiki/Ubuntu_philosophy",
+          "https://wiki.ubuntu.com/Getting_started_with_Ubuntu",
           "https://releases.ubuntu.com/jammy/",
-          "https://apps.microsoft.com/detail/9pdxgncfsczv",
-          "https://jp.ubuntu.com/download",
-          "https://en.wikipedia.org/wiki/Ubuntu_version_history",
-          "https://cn.ubuntu.com/download",
-          "https://canonical.com/solutions/ubuntu-os"
+          "https://canonical.com/solutions/ubuntu-os",
+          "https://simple.wikipedia.org/wiki/Ubuntu",
+          "https://ubuntu.com/",
+          "https://ubuntu.com/download/server"
         ],
         "candidates": [
-          "apps.microsoft.com",
           "canonical.com",
-          "cn.ubuntu.com",
           "en.wikipedia.org",
-          "jp.ubuntu.com",
           "releases.ubuntu.com",
-          "ubuntu.com"
+          "simple.wikipedia.org",
+          "ubuntu.com",
+          "wiki.ubuntu.com",
+          "x.yy"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Udacity/Udacity.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Udacity",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.udacity.com/",
           "https://auth.udacity.com/sign-in",
           "https://www.udacity.com/experience",
-          "https://en.m.wikipedia.org/wiki/Udacity",
-          "https://auth.udacity.com/",
+          "https://en.wikipedia.org/wiki/Udacity",
+          "https://auth.udacity.com/sign-in?errorCode=4105",
           "https://students.udacity.com/",
           "https://support.udacity.com/hc/en-us",
-          "https://www.udacity.com/course-collection/free-udacity-courses",
-          "https://auth.udacity.com/sign-up",
-          "https://www.udacity.com/schools"
+          "https://www.udemy.com/",
+          "https://studio.udacity.com/",
+          "https://www.udacity.com/course-collection/free-udacity-courses"
         ],
         "candidates": [
           "auth.udacity.com",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
           "students.udacity.com",
+          "studio.udacity.com",
           "support.udacity.com",
-          "www.udacity.com"
+          "www.udacity.com",
+          "www.udemy.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "UnionPay/UnionPay.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "UnionPay",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.delta.com/",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1966564-economy-vs-comfort-long-haul-a330.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2007921-row-20-row-25-premium-select-a350.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2113018-no-options-flight-change.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1925477-delta-pilot-bases-aircraft-type.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1943171-guide-getting-bumped-delta.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2181686-delta-flight-meal-food-service-definitive-thread-2025-edition-25.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2073015-problems-buying-delta-tickets-miles-cash.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2072256-e-credits-multiple-passengers-same-ticket.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1922793-flying-uk-us-under-esta-why-delta-saying-visa-required.html"
+          "https://www.unionpayintl.com/en/",
+          "https://en.wikipedia.org/wiki/UnionPay",
+          "https://open.unionpayintl.com/",
+          "https://stripe.com/resources/more/china-unionpay-an-in-depth-guide",
+          "https://inst.unionpayintl.com/portal/",
+          "https://www.unionpayintl.com/",
+          "https://en.wikipedia.org/wiki/UnionPay_(application)",
+          "https://portal.unionpay.com/sso/login?locale=en",
+          "https://m.unionpayintl.com/cardholderServ/globalCard/wap/en",
+          "https://www.linkedin.com/company/unionpay-international"
         ],
         "candidates": [
-          "www.delta.com",
-          "www.flyertalk.com"
+          "en.wikipedia.org",
+          "inst.unionpayintl.com",
+          "m.unionpayintl.com",
+          "open.unionpayintl.com",
+          "portal.unionpay.com",
+          "stripe.com",
+          "www.linkedin.com",
+          "www.unionpayintl.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Unity/Unity.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Unity",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -165684,15 +165692,15 @@
           "https://play.unity.com/",
           "https://docs.unity.com/en-us/hub",
           "https://assetstore.unity.com/",
-          "https://login.unity.com/en/sign-up",
-          "https://assetstore.unity.com/3d"
+          "https://en.wikipedia.org/wiki/Unity_(game_engine)"
         ],
         "candidates": [
           "assetstore.unity.com",
+          "cloud.unity.com",
           "create.unity.com",
           "docs.unity.com",
+          "en.wikipedia.org",
           "id.unity.com",
-          "login.unity.com",
           "play.unity.com",
           "unity.com"
         ],
@@ -165700,49 +165708,54 @@
         "ownership_evidence": []
       },
       "VISA/VISA.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "VISA",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.visa.com/en-us",
-          "https://www.visa.com/en-us/personal/cards",
-          "https://usa.visa.com/contact-us.html",
+          "https://www.visa.com/en-us/card-finder",
+          "https://www.visa.cn/",
           "https://en.wikipedia.org/wiki/Visa_Inc.",
+          "https://zhuanlan.zhihu.com/p/1935729945499383161",
           "https://www.visaonline.com/",
-          "https://www.visaonline.com/login",
-          "https://usa.visa.com/support.html",
-          "https://www2.ustraveldocs.com/",
-          "https://travel.state.gov/content/travel/en/us-visas.html",
-          "https://www.visa.co.uk/"
+          "https://www.visa.com.sg/",
+          "https://usa.visa.com/contact-us.html",
+          "https://www.visa.co.uk/",
+          "https://www.visa.cn/travel-with-visa/visacardcenter.html"
         ],
         "candidates": [
           "en.wikipedia.org",
-          "travel.state.gov",
           "usa.visa.com",
+          "www.visa.cn",
           "www.visa.co.uk",
           "www.visa.com",
+          "www.visa.com.sg",
           "www.visaonline.com",
-          "www2.ustraveldocs.com"
+          "zhuanlan.zhihu.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "VK/VK.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "VK",
         "status": "needs_ownership_evidence",
         "sources": [
+          "https://vk.ru/?lang=en_us",
           "https://vk.ru/",
-          "https://vk.ru/ru/en",
           "https://vk.com/login?act=vkcomredirect",
           "https://vkvideo.ru/",
           "https://vk.company/en/",
+          "https://vk.com/account/index.html",
           "https://m.vk.ru/pwa",
-          "https://en.wikipedia.org/wiki/VK_(service)"
+          "https://en.wikipedia.org/wiki/VK_(service)",
+          "https://vk.company/en/search/",
+          "https://en.wikipedia.org/wiki/VK_(company)"
         ],
         "candidates": [
           "en.wikipedia.org",
           "m.vk.ru",
+          "mail.ru",
           "vk.com",
           "vk.company",
           "vk.ru",
@@ -165752,65 +165765,63 @@
         "ownership_evidence": []
       },
       "VOA/VOA.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "VOA",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.voanews.com/",
-          "https://www.voachinese.com/",
+          "https://www.voa.org/",
           "https://learningenglish.voanews.com/",
-          "https://www.voachinese.com/US",
+          "https://www.voachinese.com/",
+          "https://ir.voanews.com/",
           "https://www.insidevoa.com/",
-          "https://www.youtube.com/VOAChinese",
+          "https://www.voa.org/voa-changes-name-from-volunteers-of-america/",
+          "https://www.voatiengviet.com/",
           "https://www.voanews.com/z/6716",
-          "https://zh.m.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E4%B9%8B%E9%9F%B3",
-          "https://editorials.voa.gov/video",
-          "https://www.voa.org/"
+          "https://en.m.wikipedia.org/wiki/Voice_of_America"
         ],
         "candidates": [
-          "editorials.voa.gov",
+          "en.m.wikipedia.org",
+          "ir.voanews.com",
           "learningenglish.voanews.com",
           "www.insidevoa.com",
           "www.voa.org",
           "www.voachinese.com",
           "www.voanews.com",
-          "www.youtube.com",
-          "zh.m.wikipedia.org"
+          "www.voatiengviet.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Vancl/Vancl.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Vancl",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.mechanicsbank.com/resources/resources-tools/help-center/watch-learn/reset-your-online-banking-password/",
-          "https://www.mechanicsbank.com/Business-Commercial/Industry-Expertise/Title-and-Escrow",
-          "https://help.mechanicsbank.com/",
-          "https://ir.mechanicsbank.com/corporate-profile/default.aspx",
-          "https://ir.mechanicsbank.com/news-events/news/news-details/2025/Mechanics-Bank-Completes-Strategic-Merger-with-HomeStreet-Inc-/default.aspx",
-          "https://prdcms.mechanicsbank.com/globalassets/pdfs/business-online-banking-and-mobile/3900.2-wire-manager-user-guide-dept-form-ech.pdf",
-          "https://homeloans.mechanicsbank.com/",
-          "https://commercialcenter.mechanicsbank.com/corporate/auth/login",
-          "https://remote2.mechanicsbank.com/portal/nativeclient",
-          "https://stgcms.mechanicsbank.com/personal/bank/personal-savings/"
+          "https://docs.google.com/",
+          "https://docs.google.com/document/create?hl=fr",
+          "https://docs.google.com/document/d/1hNOLvYKQunyFF6_AzefwtO7Si_8F0uLHOnL1yRL2fAY/edit",
+          "https://docs.google.com/document/create?hl=id",
+          "https://docs.google.com/document/d/19B-yXT9h9A1hXPugvvmo_X2esoLNWJU5ycqK6Fr65gA/edit",
+          "https://docs.google.com/presentation/u/0/",
+          "https://docs.google.com/document/u/1/",
+          "https://docs.google.com/document/d/1MZ7Vqub8LrD5kvRaU1fsf_i4DvVG2ea7VHebIGdQong/edit",
+          "https://docs.google.com/document/u/0/?hl=uk",
+          "https://docs.google.com/templates?category=21&sort=rating&view=public"
         ],
         "candidates": [
-          "commercialcenter.mechanicsbank.com",
-          "help.mechanicsbank.com",
-          "homeloans.mechanicsbank.com",
-          "ir.mechanicsbank.com",
-          "prdcms.mechanicsbank.com",
-          "remote2.mechanicsbank.com",
-          "stgcms.mechanicsbank.com",
-          "www.mechanicsbank.com"
+          "apps.sparcc.org",
+          "bit.ly",
+          "controlaltachieve.com",
+          "docs.google.com",
+          "eric.curts",
+          "gmail.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Vercel/Vercel.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Vercel",
         "status": "checked",
         "sources": [
@@ -165818,20 +165829,24 @@
           "https://vercel.com/login",
           "https://en.wikipedia.org/wiki/Vercel",
           "https://github.com/vercel",
-          "https://vercel.com/signup",
           "https://vercel.com/new",
+          "https://vercel.com/signup",
           "https://vercel.com/pricing",
-          "https://vercel.com/platform",
           "https://vercel.com/docs",
+          "https://v0.app/",
           "https://vercel-landing-page.vercel.app/"
         ],
         "candidates": [
           "en.wikipedia.org",
           "github.com",
+          "next.js",
+          "v0.app",
           "vercel-landing-page.vercel.app",
           "vercel.com"
         ],
-        "accepted": [],
+        "accepted": [
+          "v0.app"
+        ],
         "ownership_evidence": [
           "https://vercel.com/blog/v0-app",
           "https://v0.app/docs/api/v2/guides/migrating-from-v1-to-v2",
@@ -165840,28 +165855,28 @@
         ]
       },
       "Verisign/Verisign.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Verisign",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.verisign.com/",
-          "https://en.wikipedia.org/wiki/VeriSign",
+          "https://en.m.wikipedia.org/wiki/Verisign",
           "https://www.verisign.com/about-us/",
           "https://accounts-otp.verisign.com/",
-          "https://webwhois.verisign.com/?language=en_US",
-          "https://finance.yahoo.com/quote/VRSN/",
+          "https://webwhois.verisign.com/webwhois-ui/index.jsp?language=en_US",
+          "https://investor.verisign.com/investor-relations",
           "https://www.linkedin.com/company/verisign",
+          "https://finance.yahoo.com/quote/VRSN/",
           "https://blog.verisign.com/",
-          "https://stockanalysis.com/stocks/vrsn/",
-          "https://investor.verisign.com/static-files/c80babb1-63c1-4a38-9a47-c5d574ba1a1a"
+          "https://login.verisign.com/SAML2/SSO/forgot_password"
         ],
         "candidates": [
           "accounts-otp.verisign.com",
           "blog.verisign.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "finance.yahoo.com",
           "investor.verisign.com",
-          "stockanalysis.com",
+          "login.verisign.com",
           "webwhois.verisign.com",
           "www.linkedin.com",
           "www.verisign.com"
@@ -165870,133 +165885,126 @@
         "ownership_evidence": []
       },
       "Verizon/Verizon.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Verizon",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.verizon.com/",
           "https://www.verizon.com/support/my-verizon/",
-          "https://opsportal.verizonwireless.com/sso?SMSESSION=NO",
           "https://business.verizon.com/",
-          "https://verizonwireless.com/vzw/homepage",
-          "https://www.verizonconnect.com/login/",
-          "https://www.asurion.com/verizon/"
+          "https://opsportal.verizonwireless.com/sso?SMSESSION=NO",
+          "https://tv.verizon.com/watch/",
+          "https://en.wikipedia.org/wiki/Verizon",
+          "https://www.verizon.com/home/internet/",
+          "https://www.verizon.com/support/contact-us/",
+          "https://www.verizon.com/support/residential/home/",
+          "https://www.verizon.com/stores/"
         ],
         "candidates": [
           "business.verizon.com",
+          "en.wikipedia.org",
           "opsportal.verizonwireless.com",
-          "verizonwireless.com",
-          "www.asurion.com",
-          "www.verizon.com",
-          "www.verizonconnect.com"
+          "tv.verizon.com",
+          "verizon.com",
+          "www.verizon.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "VidolTV/VidolTV.yaml": {
-        "checked_at": "2026-11-14 17:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "VidolTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://beekey.buzz/clue/brain-cells",
-          "https://beekey.buzz/clue/nervous-system-tissue",
-          "https://www.nytimes.com/puzzles/spelling-bee",
-          "https://www.spellingbeeword.com/",
-          "https://www.sbsolver.com/h/brain",
-          "https://www.youtube.com/watch?v=X1cYS6aGstU",
-          "https://spellingbeeanswers.com/today",
-          "https://beekey.buzz/",
-          "https://beekey.buzz/clue/non-neuronal-cells-in-the-brain-and-spinal-cord",
-          "https://beekey.buzz/clue/mass-of-nerve-tissue"
+          "https://www.hulu.com/",
+          "https://www.chegg.com/homework-help/questions-and-answers/following-statements-correct-redundant-constraint--redundant-constraint-affects-feasible-r-q121013609",
+          "https://www.chegg.com/homework-help/questions-and-answers/water-siphon-constant-inside-diameter-3--isarranged-shown-fig-p593-friction-loss-andb-08-v-q353964",
+          "https://www.chegg.com/homework-help/questions-and-answers/fox-corp-owned-2-000-shares-duffy-corp-stock-bought-year-0-9-per-share-year-8-fair-market--q31296341",
+          "https://www.chegg.com/homework-help/questions-and-answers/prepare-statement-stockholders-equity-hulu-incorporated-year-ended-december-31-using-follo-q80577165",
+          "https://www.chegg.com/writing/features/apa-citation-generator",
+          "https://www.chegg.com/homework-help/questions-and-answers/question-1-use-data-following-table-lists-drive-thru-order-accuracy-popular-fast-food-chai-q24082988",
+          "https://www.chegg.com/homework-help/questions-and-answers/steam-enters-first-stage-turbine-shown-fig-p450-40-bar-5008c-volumetric-flow-rate-90-m3-mi-q1619075",
+          "https://www.chegg.com/homework-help/questions-and-answers/economics-archive",
+          "https://www.chegg.com/homework-help/questions-and-answers/advanced-math-archive"
         ],
         "candidates": [
-          "beekey.buzz",
-          "spellingbeeanswers.com",
-          "www.nytimes.com",
-          "www.sbsolver.com",
-          "www.spellingbeeword.com",
-          "www.youtube.com"
+          "chegg.com",
+          "min.steam",
+          "www.chegg.com",
+          "www.hulu.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "VikACG/VikACG.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "VikACG",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.vikacg.com/about",
-          "https://www.vikacg.com/app",
-          "https://x.com/VikACG_ZH",
-          "https://github.com/Sailoud/VikACG_Rescue",
-          "https://list.tg/zh/channel/vikacg",
-          "https://tv.yandex.com/search?text=%E7%BB%B4%E5%92%94VikACG&lr=21414",
-          "https://online.yandex.com/search?text=%E7%BB%B4%E5%92%94VikACG+%E7%A4%BE%E5%8C%BA&lr=21206",
-          "https://tv.yandex.com/search?text=%E7%BB%B4%E5%92%94VikACG&lr=21206",
-          "https://t.me/s/vikacg?before=4870",
-          "https://meow.tg/messages/b2c5557a-d606-4d0c-a44a-53e0c3aad33e"
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/track-tennessee-tax-refund/L5AXZVeoU_US_en_US",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/track-west-virginia-tax-refund/L0UDv9Q7m_US_en_US",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/refund-direct-deposit-check-lower-amount-turbotax/L4D3L1d96_US_en_US",
+          "https://ttlc.intuit.com/community/tax-articles-34/where-s-my-2025-tax-refund-irs-tracking-timelines-turbotax-help-1241272",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/track-virginia-tax-refund/L4MIOKrnz_US_en_US",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/track-georgia-tax-refund/L6z5tc9Bz_US_en_US",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/irs-refund-taking-longer-21-days/L2vRAJbdU_US_en_US",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/track-kentucky-tax-refund/L9oq08P3D_US_en_US",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/track-mississippi-tax-refund/L8wOT0uaL_US_en_US",
+          "https://ttlc.intuit.com/turbotax-support/en-us/help-article/tax-refund/track-maine-tax-refund/L9qRVzQpy_US_en_US"
         ],
         "candidates": [
-          "github.com",
-          "go.gov.sg",
-          "gowhere.gov.sg",
-          "list.tg",
-          "meow.tg",
-          "online.yandex.com",
-          "t.co",
-          "t.me",
-          "tv.yandex.com",
-          "www.vikacg.com",
-          "x.com"
+          "irs.gov",
+          "revenue.maine.gov",
+          "ttlc.intuit.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Viki/Viki.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Viki",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.viki.com/",
           "https://www.viki.com/sign-in",
-          "https://support.viki.com/hc/en-us/categories/4414313970067-Manage-My-Account",
           "https://www.viki.com/?locale=es",
           "https://www.viki.com/apps",
-          "https://www.viki.com/-",
+          "https://www.viki.com/-/",
+          "https://support.viki.com/hc/en-us/categories/200003994-Watching-Viki",
+          "https://support.viki.com/hc/en-us/categories/4414313970067-Manage-My-Account",
           "https://play.google.com/store/apps/details?id=com.viki.android&hl=en-US",
-          "https://www.viki.com/?locale=pt",
-          "https://www.youtube.com/viki",
-          "https://support.viki.com/hc/en-us/articles/200138964-What-is-Viki"
+          "https://support.viki.com/hc/en-us/articles/200138964-What-is-Viki",
+          "https://www.justwatch.com/us/provider/rakuten-viki"
         ],
         "candidates": [
           "play.google.com",
           "support.viki.com",
-          "www.viki.com",
-          "www.youtube.com"
+          "www.justwatch.com",
+          "www.viki.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Vimeo/Vimeo.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Vimeo",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://vimeo.com/",
           "https://vimeo.com/watch",
-          "https://player.vimeo.com/video/80834817/login/like",
-          "https://en.wikipedia.org/wiki/Vimeo",
-          "https://www.youtube.com/channel/UC0ntvHJfviqvUHzdGBgrKlA",
+          "https://en.m.wikipedia.org/wiki/Vimeo",
           "https://vimeopro.com/softwareag/us/contact",
           "https://help.vimeo.com/hc/en-us",
+          "https://www.youtube.com/c/vimeo",
+          "https://trust.vimeo.com/",
           "https://vimeo.com/log_in",
           "https://vimeo.com/search",
           "https://vimeo.com/categories"
         ],
         "candidates": [
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "help.vimeo.com",
-          "player.vimeo.com",
+          "trust.vimeo.com",
           "vimeo.com",
           "vimeopro.com",
           "www.youtube.com"
@@ -166005,49 +166013,53 @@
         "ownership_evidence": []
       },
       "VipShop/VipShop.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "VipShop",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.tenforums.com/threads/turn-on-or-off-mouse-clicklock-in-windows.106624/",
-          "https://www.tenforums.com/threads/enable-or-disable-disk-write-protection-in-windows.3548/",
-          "https://support.google.com/chrome/thread/52193001/how-can-i-lock-the-host-computer-in-chrome-remote-desktop-and-still-be-able-to-access-remotely?hl=en",
-          "https://support.google.com/chrome/thread/217111496/chrome-does-not-remain-signed-in-and-resets-each-time-window-is-closed?hl=en",
-          "https://www.tenforums.com/threads/enable-or-disable-device-guard-in-windows-10.68913/",
-          "https://www.tenforums.com/tutorials/129765-allow-prevent-users-groups-change-time-zone-windows-10-a.html",
-          "https://support.google.com/chrome/answer/7177579?hl=en",
-          "https://www.tenforums.com/threads/how-to-enable-or-disable-mouse-keys-keyboard-shortcut-in-windows.103600/",
-          "https://www.tenforums.com/tutorials/53449-lock-unlock-taskbar-windows-10-a.html",
-          "https://www.tenforums.com/threads/turn-on-or-off-screen-rotation-lock-in-windows-10.104641/"
+          "https://www.rockhurst.edu/",
+          "https://en.wikipedia.org/wiki/Rockhurst_University",
+          "https://www.rockhurst.edu/about",
+          "https://catalog.rockhurst.edu/",
+          "https://www.usnews.com/best-colleges/rockhurst-university-2499",
+          "https://rockhursthawks.com/",
+          "https://www.rockhurst.edu/academics/graduate",
+          "https://www.rockhurst.edu/apply",
+          "https://www.rockhurst.edu/academics/undergraduate",
+          "https://www.rockhurst.edu/admissions"
         ],
         "candidates": [
-          "support.google.com",
-          "www.tenforums.com"
+          "catalog.rockhurst.edu",
+          "en.wikipedia.org",
+          "rockhurst.edu",
+          "rockhursthawks.com",
+          "www.rockhurst.edu",
+          "www.usnews.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ViuTV/ViuTV.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "ViuTV",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://viu.tv/",
-          "https://www.viu.com/ott/au",
           "https://en.wikipedia.org/wiki/ViuTV",
-          "https://www.viu.com/ott/hk",
           "https://viu.tv/encore",
-          "https://howtowatch.co/channels/watch-viutv-in-canada/",
-          "https://www.youtube.com/viutv",
-          "https://zh.wikipedia.org/wiki/ViuTV",
+          "https://www.viu.com/ott/au",
+          "https://www.viu.com/ott/nz",
+          "https://en.wikipedia.org/wiki/ViuTV6",
+          "https://www.instagram.com/viutv/",
           "https://www.youtube.com/@ViuTVWorld",
+          "https://zh.wikipedia.org/wiki/ViuTV",
           "https://www.facebook.com/ViuTV/"
         ],
         "candidates": [
           "en.wikipedia.org",
-          "howtowatch.co",
           "viu.tv",
           "www.facebook.com",
+          "www.instagram.com",
           "www.viu.com",
           "www.youtube.com",
           "zh.wikipedia.org"
@@ -166056,28 +166068,29 @@
         "ownership_evidence": []
       },
       "Vivo/Vivo.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Vivo",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.vivo.com/en/",
           "https://vivo-us.com/",
           "https://www.vivo.com/en/products",
-          "https://vivo.com.br/para-voce",
+          "https://en.m.wikipedia.org/wiki/Vivo_(technology_company)",
           "https://www.vivobarefoot.com/us/",
-          "https://en.wikipedia.org/wiki/Vivo_(technology_company)",
+          "https://en.m.wikipedia.org/wiki/Vivo_(film)",
+          "https://vivo.com.br/para-voce",
           "https://www.amazon.com/stores/VIVO/page/80615CC7-EA3E-4B20-ADA8-BBCACD186AB7",
-          "https://vivo-official.com/pages/x500",
-          "https://vivo-us.com/pages/about-us",
+          "https://www.netflix.com/title/81199052",
           "https://vivo-official.com/"
         ],
         "candidates": [
           "amazon.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "vivo-official.com",
           "vivo-us.com",
           "vivo.com.br",
           "www.amazon.com",
+          "www.netflix.com",
           "www.vivo.com",
           "www.vivobarefoot.com"
         ],
@@ -166085,33 +166098,23 @@
         "ownership_evidence": []
       },
       "Voxmedia/Voxmedia.yaml": {
-        "checked_at": "2026-11-15 04:37 UTC",
+        "checked_at": "2026-11-29 05:22 UTC",
         "name": "Voxmedia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.biblegateway.com/passage/?search=Revelation%202%3A9%2CRevelation%203%3A9&version=KJV",
-          "https://www.biblegateway.com/passage/?search=Revelation%202%3A9%2CRevelation%203%3A9&version=NIV",
-          "https://biblehub.com/revelation/2-9.htm",
-          "https://www.kingjamesbibleonline.org/Revelation-2-9/",
-          "https://www.thinkoutsidethebeast.com/revelation-29-and-39-those-who-say-they-are-jews-and-are-not/",
-          "https://en.wikipedia.org/wiki/Synagogue_of_Satan",
-          "https://biblehub.com/commentaries/revelation/2-9.htm",
-          "https://www.esv.org/Revelation+2:9;Revelation+3:9/",
-          "https://www.bible.com/bible/1/REV.2.9.kjv",
-          "https://www.bibleref.com/Revelation/2/Revelation-2-9.html"
+          "https://www.womenshealthmag.com/",
+          "https://www.womenshealthmag.com/uk/partnerships/",
+          "https://www.womenshealthmag.com/uk/",
+          "https://www.womenshealthmag.com/jp/",
+          "https://www.womenshealthmag.com/health/g63149019/how-to-debloat-according-to-doctors/",
+          "https://www.womenshealthmag.com/es/",
+          "https://www.womenshealthmag.com/tw/",
+          "https://www.womenshealthmag.com/jp/about/a69640457/aboutus-womenshealth/",
+          "https://www.womenshealthmag.com/uk/fitness/workouts/",
+          "https://www.womenshealthmag.com/health/"
         ],
         "candidates": [
-          "biblegateway.com",
-          "biblehub.com",
-          "bibleref.com",
-          "en.wikipedia.org",
-          "esv.org",
-          "www.bible.com",
-          "www.biblegateway.com",
-          "www.bibleref.com",
-          "www.esv.org",
-          "www.kingjamesbibleonline.org",
-          "www.thinkoutsidethebeast.com"
+          "www.womenshealthmag.com"
         ],
         "accepted": [],
         "ownership_evidence": []
