@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-11-29 19:52 UTC",
+  "date": "2026-11-30 05:55 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-11-29 19:52 UTC",
-    "next_index": 638,
+    "checked_at": "2026-11-30 05:55 UTC",
+    "next_index": 662,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -166777,35 +166777,30 @@
         "ownership_evidence": []
       },
       "XiamiMusic/XiamiMusic.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XiamiMusic",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://gohomeltd.com/",
-          "https://www.youtube.com/watch?v=OrmH0jXiAw0",
-          "https://store.steampowered.com/app/1334840/GOHOME/",
-          "https://music.youtube.com/watch?v=OrmH0jXiAw0",
-          "https://www.youtube.com/watch?v=FhPVoQd1FPU",
-          "https://en.wikipedia.org/wiki/Go_Home_(song)",
-          "https://music.youtube.com/watch?v=DfXUyQsmXRk",
-          "https://gohomeltd.com/category/furniture/",
-          "https://gamejolt.com/games/GOHOME666/880387",
-          "https://open.spotify.com/track/5zSwmohdHeH2xmrWDFZUZZ"
+          "https://www.reddit.com/r/buildapc/comments/12k9cb6/no_wifi_on_windows_11_clean_install/",
+          "https://support.microsoft.com/en-us/windows/how-to-get-help-in-windows-711b6492-0435-0038-8706-7c6b0feb200a",
+          "https://www.reddit.com/r/techsupport/comments/11z2spq/no_audio_device_installed_windows_11/",
+          "https://support.microsoft.com/en-us/windows/",
+          "https://www.reddit.com/r/WindowsHelp/comments/1db7me2/cant_activate_windows_11_on_new_pc_says_hardware/",
+          "https://www.reddit.com/r/techsupport/comments/105b8lg/i_can_not_type_in_my_windows_search_bar/",
+          "https://www.reddit.com/r/WindowsHelp/comments/196l6l5/windows_defender_page_not_available_your_it/",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://www.reddit.com/r/Windows11/comments/12pfepi/why_is_win_11_hated_so_much_compared_to_win_10/",
+          "https://www.reddit.com/r/Windows11/comments/yryqd2/the_classic_print_queue_is_still_present_in/"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "gamejolt.com",
-          "gohomeltd.com",
-          "music.youtube.com",
-          "open.spotify.com",
-          "store.steampowered.com",
-          "www.youtube.com"
+          "support.microsoft.com",
+          "www.reddit.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "XianYu/XianYu.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XianYu",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -166814,81 +166809,71 @@
           "https://www.alibabagroup.com/en-US/about-alibaba-businesses-1747081802473799680",
           "https://www.trip.com/guide/info/xianyu.html",
           "https://www.xianyuu.com.cn/",
-          "https://go2china.app/en/xianyu/",
-          "https://m.youtube.com/watch?v=iZPB2VkLVcA",
-          "https://bk.taobao.com/k/xianyu_229/49b11123eeabfc043fd78549e0d06196.html",
-          "https://home.alibabagroup.com/about-alibaba-businesses-1747081802473799680",
-          "https://m.youtube.com/watch?v=9CLGDb-gOa4"
+          "https://blog.sugargoo.com/register-xianyu-account/",
+          "https://www.youtube.com/watch?v=iZPB2VkLVcA",
+          "https://www.youtube.com/watch?v=9CLGDb-gOa4",
+          "https://wise.com/en-cn/blog/xianyu-in-china",
+          "https://blog.sugargoo.com/how-to-access-xianyu-outside-china/"
         ],
         "candidates": [
-          "bk.taobao.com",
-          "go2china.app",
-          "home.alibabagroup.com",
-          "m.youtube.com",
+          "blog.sugargoo.com",
+          "wise.com",
           "www.alibabagroup.com",
           "www.goofish.com",
           "www.trip.com",
-          "www.xianyuu.com.cn"
+          "www.xianyuu.com.cn",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "XiaoGouKeJi/XiaoGouKeJi.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XiaoGouKeJi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.meetboston.com/",
-          "https://www.boston.gov/visiting-boston",
-          "https://newenglandandbeyond.com/ultimate-guide-to-boston-for-first-time-visitors/",
-          "https://visitboston.com/",
-          "https://travel.usnews.com/Boston_MA/Things_To_Do/",
-          "https://content.boston.gov/visiting-boston",
-          "https://www.boston.com/tag/visiting-boston/",
-          "https://www.bostontourism.org/",
-          "https://en.wikipedia.org/wiki/Boston",
-          "https://www.travelandleisure.com/boston-massachusetts-guide-11959733"
+          "https://www.google.com/chrome/",
+          "https://www.google.com/intl/en_uk/chrome/",
+          "https://www.google.com/intl/fr_ca/chrome/",
+          "https://play.google.com/store/apps/details?id=com.android.chrome&hl=id",
+          "https://www.google.com/intl/sv/chrome/",
+          "https://www.google.com/intl/it/chrome/",
+          "https://www.google.com/intl/iw/chrome/",
+          "https://www.google.com/intl/fi/chrome/",
+          "https://chromewebstore.google.com/detail/tiktok-downloader-sort-an/penohjgblobinadflplocjekaclnoemh",
+          "https://support.google.com/chrome/answer/95346?hl=pl&co=GENIE.Platform%3DDesktop"
         ],
         "candidates": [
-          "boston.gov",
-          "content.boston.gov",
-          "en.wikipedia.org",
-          "newenglandandbeyond.com",
-          "travel.usnews.com",
-          "visitboston.com",
-          "www.boston.com",
-          "www.boston.gov",
-          "www.bostontourism.org",
-          "www.meetboston.com",
-          "www.travelandleisure.com"
+          "chromewebstore.google.com",
+          "play.google.com",
+          "support.google.com",
+          "www.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "XiaoHongShu/XiaoHongShu.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XiaoHongShu",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.xiaohongshu.com/?language=en-US",
           "https://www.rednote.com/",
-          "https://oia.xiaohongshu.com/oia?source=growth_default_page",
           "https://creator.xiaohongshu.com/login",
-          "https://en.wikipedia.org/wiki/Xiaohongshu",
+          "https://ark.xiaohongshu.com/app-system/home?from=xhsweb",
+          "https://en.wikipedia.org/wiki/Rednote",
+          "https://oia.xiaohongshu.com/oia?source=growth_default_page",
+          "https://apps.microsoft.com/detail/xp88x2kjk5cl7c?launch=true&hl=zh-CN&gl=CN",
           "https://pro.xiaohongshu.com/",
-          "https://oa.xiaohongshu.com/",
-          "https://miniapp.xiaohongshu.com/home",
-          "https://login3.xiaohongshu.com/login",
-          "https://play.google.com/store/apps/details?id=com.xingin.xhs&hl=en-US"
+          "https://ad.xiaohongshu.com/"
         ],
         "candidates": [
+          "ad.xiaohongshu.com",
+          "apps.microsoft.com",
+          "ark.xiaohongshu.com",
           "creator.xiaohongshu.com",
           "en.wikipedia.org",
-          "login3.xiaohongshu.com",
-          "miniapp.xiaohongshu.com",
-          "oa.xiaohongshu.com",
           "oia.xiaohongshu.com",
-          "play.google.com",
           "pro.xiaohongshu.com",
           "www.rednote.com",
           "www.xiaohongshu.com"
@@ -166897,25 +166882,26 @@
         "ownership_evidence": []
       },
       "XiaoMi/XiaoMi.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XiaoMi",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.mi.com/global/",
           "https://www.mi.com/us/",
-          "https://en.wikipedia.org/wiki/Xiaomi",
+          "https://en.m.wikipedia.org/wiki/Xiaomi",
           "https://www.amazon.com/xiaomi/s?k=xiaomi",
-          "https://account.xiaomi.com/?lang=en-us",
           "https://www.xiaomiauto.com/global",
           "https://www.amazon.com/stores/Xiaomi/page/02B8D23F-3BED-4542-AB11-43606B9FD75E",
-          "https://m.mi.com/category",
+          "https://en.m.wikipedia.org/wiki/List_of_Xiaomi_products",
           "https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&st=xiaomi",
-          "https://en.wikipedia.org/wiki/List_of_Xiaomi_products"
+          "https://m.mi.com/category",
+          "https://m.gsmarena.com/xiaomi-phones-80.php"
         ],
         "candidates": [
-          "account.xiaomi.com",
           "amazon.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
+          "gsmarena.com",
+          "m.gsmarena.com",
           "m.mi.com",
           "www.amazon.com",
           "www.bestbuy.com",
@@ -166926,28 +166912,35 @@
         "ownership_evidence": []
       },
       "XiaoYuanKeJi/XiaoYuanKeJi.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XiaoYuanKeJi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.milestoneauctions.com/",
-          "https://www.milestoneauctions.com/bidding/",
-          "https://www.milestoneauctions.com/contact/",
-          "https://www.milestoneauctions.com/consign/",
-          "https://www.milestoneauctions.com/about/"
+          "https://www.bing.com/images/create/ai-image-generator/create%20a%20holiday%20card%20design%20with%20bing/1-6a5d063a6eab411f8b826b9d1e760da1",
+          "https://www.bing.com/tools/ai/images/holiday",
+          "https://www.youtube.com/watch?v=fjPDl3ffkFw",
+          "https://www.canva.com/cards/templates/holiday/",
+          "https://explore.microsoft.com/en-us/bing/features/bing-image-creator",
+          "https://www.adobe.com/express/create/card/holiday",
+          "https://www.facebook.com/fb-answers/create-a-holiday-card-design-with-bing/",
+          "https://designer.microsoft.com/",
+          "https://www.canva.com/create/cards/christmas-cards/",
+          "https://www.youtube.com/watch?v=qga6TRBRPRk"
         ],
         "candidates": [
-          "liveauctioneers.com",
-          "milestoneauctions.com",
-          "proxibid.com",
-          "www.milestoneauctions.com",
-          "zip.com"
+          "designer.microsoft.com",
+          "explore.microsoft.com",
+          "www.adobe.com",
+          "www.bing.com",
+          "www.canva.com",
+          "www.facebook.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "XieCheng/XieCheng.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XieCheng",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -166955,96 +166948,100 @@
           "https://m.ctrip.com/",
           "https://www.trip.com/",
           "https://vacations.ctrip.com/",
-          "https://m.ctrip.com/html5/flight/home",
-          "https://ct.ctrip.com/online/home",
-          "https://xiechenglight.com/",
-          "https://www.jmxiecheng.com/products.html",
-          "https://www.jmxiecheng.com/industrial-chiller-series.html"
+          "https://xiechengelectric.com/",
+          "https://you.ctrip.com/",
+          "https://www.jmxiecheng.com/temperature-controller.html",
+          "https://www.jmxiecheng.com/",
+          "https://trains.ctrip.com/"
         ],
         "candidates": [
-          "ct.ctrip.com",
-          "ctrip.com",
           "m.ctrip.com",
           "pages.ctrip.com",
+          "trains.ctrip.com",
           "trip.com",
           "vacations.ctrip.com",
           "www.ctrip.com",
           "www.jmxiecheng.com",
           "www.trip.com",
-          "xiechenglight.com"
+          "xiechengelectric.com",
+          "you.ctrip.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "XingKongWuXian/XingKongWuXian.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XingKongWuXian",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.meijer.com/",
-          "https://www.meijer.com/shopping/c/collections/summer-celebration.html",
-          "https://jobs.meijer.com/jobs/location/IN/Fort-Wayne/",
-          "https://vendornet.meijer.com/",
-          "https://weeklyad.meijer.com/h/m/meijer?locale=en&type=2",
-          "https://jobs.meijer.com/distribution/",
-          "https://www.meijer.com/shopping/departments/household-essentials/household-products/disposable-tableware/cups.html",
-          "https://www.meijer.com/shopping/departments/fresh/meat/beef/steaks.html",
-          "https://www.meijer.com/shopping/collections/holiday",
-          "https://www.meijer.com/shopping/collections/custom-bakery-cakes-and-cupcakes"
+          "https://www.linkedin.com/jobs/1-billion-members-connections-location-interim-healthcare-berkeley-california-united-states-jobs",
+          "https://sg.linkedin.com/jobs/1-billion-members-connections-location-medical-receptionist-susana-centeno-family-health-center-jobs",
+          "https://translate.yandex.com/en/dictionary/English-Russian/%221%20billion%20members%22%20connections%20location%20%22medical%20receptionist%22%20%22mays%20cancer%20center%22",
+          "https://es.linkedin.com/jobs/1-billion-members-connections-location-medical-receptionist-at-community-health-network-empleos",
+          "https://id.linkedin.com/jobs/1-billion-members-connections-location-medical-receptionist-gloucestershire-care-services-nhs-trust-jobs",
+          "https://www.studentdoctor.net/schools-database/schools?name=1+billion+members+connections+location+medical+receptionist+Archbold+Medical+Center",
+          "https://mx.linkedin.com/jobs/medical-receptionist-independence-health-system-1-billion-members-connections-location-empleos"
         ],
         "candidates": [
-          "jobs.meijer.com",
-          "vendornet.meijer.com",
-          "weeklyad.meijer.com",
-          "www.meijer.com"
+          "es.linkedin.com",
+          "id.linkedin.com",
+          "mx.linkedin.com",
+          "sg.linkedin.com",
+          "translate.yandex.com",
+          "www.linkedin.com",
+          "www.studentdoctor.net"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "XueErSi/XueErSi.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XueErSi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.reddit.com/r/AmateurPorn/top/?t=year",
-          "https://www.reddit.com/r/AlphaMalePorn/",
-          "https://www.reddit.com/r/ultrawidemasterrace/comments/4vwz4h/ultrawide_porn/",
-          "https://www.reddit.com/r/pornfreewomen/",
-          "https://www.reddit.com/r/writing/comments/rqha8r/what_makes_a_story_classify_as_trauma_porn/",
-          "https://www.reddit.com/r/EngineeringPorn/",
-          "https://www.reddit.com/r/xxx/comments/kw0xf4/directory_of_xxx_subreddits/",
-          "https://www.reddit.com/r/RedditNSFW/",
-          "https://www.reddit.com/r/WarplanePorn/",
-          "https://www.reddit.com/r/transporn/about/"
+          "https://boosteroid.com/blog/2022/07/14/play-your-favorite-games-on-macos-with-boosteroid/",
+          "https://boosteroid.com/",
+          "https://help.boosteroid.com/en/content/how-to-check-my-connection",
+          "https://help.boosteroid.com/en/content/gamepad-troubleshooting",
+          "https://cloud.boosteroid.com/auth/login",
+          "https://cloud.boosteroid.com/static/streaming/streaming.html",
+          "https://neocloud.boosteroid.com/",
+          "https://gitlab.boosteroid.com/",
+          "https://boosteroid.com/blog/2025/11/25/boosteroid-cloud-gaming-now-available-on-fire-tv-os/",
+          "https://boosteroid.com/games/"
         ],
         "candidates": [
-          "www.reddit.com"
+          "boosteroid.com",
+          "cloud.boosteroid.com",
+          "gitlab.boosteroid.com",
+          "help.boosteroid.com",
+          "neocloud.boosteroid.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "XueQiu/XueQiu.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "XueQiu",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://xueqiu.com/",
           "https://xueqiu.com/hq",
           "https://baike.baidu.com/item/%E9%9B%AA%E7%90%83/22843379",
-          "https://mp.xueqiu.com/",
           "https://xueqiulive.com/",
-          "https://mp.xueqiu.com/dataview/content",
-          "https://m.hi-index-xueqiu.com.cn/",
           "https://broker.xueqiu.com/",
-          "https://hot-index-xueqiu.com.cn/",
-          "https://ai.xueqiu.com/chat"
+          "https://mp.xueqiu.com/",
+          "https://m.we-xueqiu.com.cn/",
+          "https://ai.xueqiu.com/chat",
+          "https://m.all-index-xueqiu.com.cn/",
+          "https://ai.xueqiu.com/hot/stock"
         ],
         "candidates": [
           "ai.xueqiu.com",
           "baike.baidu.com",
           "broker.xueqiu.com",
-          "hot-index-xueqiu.com.cn",
-          "m.hi-index-xueqiu.com.cn",
+          "m.all-index-xueqiu.com.cn",
+          "m.we-xueqiu.com.cn",
           "mp.xueqiu.com",
           "xueqiu.com",
           "xueqiulive.com"
@@ -167053,78 +167050,67 @@
         "ownership_evidence": []
       },
       "Xunlei/Xunlei.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "Xunlei",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.52pojie.cn/thread-2078291-1-1.html",
-          "https://www.52pojie.cn/thread-1321361-1-1.html",
-          "https://www.52pojie.cn/archiver/tid-2111368.html",
-          "https://www.52pojie.cn/archiver/tid-2090717.html",
-          "https://www.52pojie.cn/thread-1197235-1-1.html",
-          "https://www.52pojie.cn/thread-1829621-1-1.html",
-          "https://www.52pojie.cn/thread-1979877-1-1.html",
-          "https://www.52pojie.cn/thread-1109956-1-1.html",
-          "https://www.52pojie.cn/thread-1021845-1-1.html",
-          "https://www.52pojie.cn/thread-1891616-1-1.html"
+          "https://www.xunlei.com/",
+          "https://i.xunlei.com/xluser/home.html",
+          "https://pc.xunlei.com/",
+          "https://pan.xunlei.com/login",
+          "https://en.xunlei.com/",
+          "https://en.wikipedia.org/wiki/Xunlei",
+          "https://apps.microsoft.com/detail/xpfcktccv31wtw?hl=zh-CN&gl=CN",
+          "https://x.xunlei.com/"
         ],
         "candidates": [
-          "52pojie.cn",
-          "api-shoulei-ssl.xunlei.com",
+          "apps.microsoft.com",
+          "dl.xunlei.com",
+          "en.wikipedia.org",
+          "en.xunlei.com",
+          "i.xunlei.com",
           "pan.xunlei.com",
-          "www.52pojie.cn"
+          "pc.xunlei.com",
+          "www.xunlei.cn",
+          "www.xunlei.com",
+          "x.xunlei.com",
+          "xunlei.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "YYeTs/YYeTs.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YYeTs",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.amazon.com/",
-          "https://www.amazon.com/b?node=18190131011",
-          "https://aws.amazon.com/workmail/",
-          "https://hiring.amazon.com/",
-          "https://hiring.amazon.com/search/full-time-jobs",
-          "https://aws.amazon.com/legal/marketingentities/",
-          "https://advertising.amazon.com/about-us",
-          "https://logistics.amazon.com/marketing/dsp-available-locations",
-          "https://freight.amazon.com/services",
-          "https://business.amazon.com/en/register"
+          "https://www.hbcusports.com/tag/arkansas-pine-bluff/page/13/"
         ],
         "candidates": [
-          "advertising.amazon.com",
-          "amazon.com",
-          "aws.amazon.com",
-          "business.amazon.com",
-          "freight.amazon.com",
-          "hiring.amazon.com",
-          "logistics.amazon.com",
-          "www.amazon.com"
+          "www.hbcusports.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Yandex/Yandex.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "Yandex",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://yandex.com/",
           "https://browser.yandex.com/",
-          "https://en.wikipedia.org/wiki/Yandex",
+          "https://en.m.wikipedia.org/wiki/Yandex",
           "https://wap.yandex.com/search?lr=101",
           "https://ya.ru/",
           "https://online.yandex.com/search?text=yandex.eu&lr=21206&msp=1",
           "https://www.facebook.com/YandexCom/",
           "https://x.com/yandexcom",
           "https://ir.yandex/press-releases",
-          "https://en.wikipedia.org/wiki/Yandex_Browser"
+          "https://en.m.wikipedia.org/wiki/Yandex_browser"
         ],
         "candidates": [
           "browser.yandex.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "ir.yandex",
           "online.yandex.com",
           "wap.yandex.com",
@@ -167138,112 +167124,122 @@
         "ownership_evidence": []
       },
       "YiChe/YiChe.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YiChe",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.youtube.com/",
-          "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/youtube/answer/9879686?hl=nl&co=GENIE.Platform%3DDesktop",
-          "https://obsproject.com/forum/tags/youtube/",
-          "https://obsproject.com/forum/resources/youtube-chat-transparent-background-solely-css.486/",
-          "https://support.google.com/youtubetv/community-guide/294051734/understanding-the-youtube-tv-interface?hl=en",
-          "https://support.google.com/youtubetv/?hl=en",
-          "https://support.google.com/youtube/answer/174084?hl=en&co=GENIE.Platform%3Ddesktop",
-          "https://support.google.com/youtube/?hl=pt",
-          "https://support.google.com/youtube/answer/6397026?hl=en"
+          "https://www.cricinfo.com/live-cricket-score",
+          "https://timesofindia.indiatimes.com/sports/cricket/live-cricket-score",
+          "https://www.cricinfo.com/team/india-6/match-schedule-fixtures-and-results",
+          "https://m.cricbuzz.com/cricket-match/live-scores/recent-matches",
+          "https://m.cricbuzz.com/",
+          "https://www.espn.com/cricket/scores",
+          "https://www.cricbuzz.com/cricket-match/live-scores/upcoming-matches",
+          "https://indianexpress.com/section/sports/cricket/live-score/new-zealand-vs-india-2nd-test-live-score-full-scorecard-highlights-india-in-new-zealand-2-test-series-2026-nzin11272026271657/",
+          "https://sports.ndtv.com/cricket/india-a-vs-sri-lanka-a-live-score-asia-cup-rising-stars-2026-semi-final-live-updates-ind-a-vs-sl-a-vaibhav-sooryavanshi-abhishek-sharma-12379579",
+          "https://www.indiatoday.in/live-score"
         ],
         "candidates": [
-          "obsproject.com",
-          "support.google.com",
-          "www.youtube.com"
+          "espn.com",
+          "indianexpress.com",
+          "m.cricbuzz.com",
+          "sports.ndtv.com",
+          "timesofindia.indiatimes.com",
+          "www.cricbuzz.com",
+          "www.cricinfo.com",
+          "www.espn.com",
+          "www.indiatoday.in"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "YiXiaKeJi/YiXiaKeJi.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YiXiaKeJi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.portland.gov/parks/cathedral-park",
-          "https://www.portland.gov/transportation/permitting/movepdx",
-          "https://pro.portland.gov/_/?new=1",
-          "https://pbotapps.portland.gov/streets-pdx/city-projects",
-          "https://www.portland.gov/police/news/2026/9/8/update-teen-criminally-charged-attempted-murder-terrorism-following-september",
-          "https://www.portland.gov/bps/planning/historic-resources/historic-and-conservation-districts",
-          "https://www.portland.gov/parks/forest-park",
-          "https://www.portland.gov/bps/planning/adap/history-racist-planning-portland",
-          "https://www.portland.gov/hello/city-leaders",
-          "https://www.portland.gov/operating-business-portland"
+          "https://www.macrumors.com/2026/10/24/iphone-duo-fails-jerryrigeverything-test/",
+          "https://www.notebookcheck.net/Shockingly-Poor-Apple-iPhone-Duo-fails-after-only-75-000-folds-in-human-testing.1435028.0.html",
+          "https://tech.yahoo.com/phones/articles/apple-iphone-duo-fails-jerryrigeverything-183708657.html",
+          "https://www.androidheadlines.com/2026/10/iphone-duo-fails-durability-test-and-the-main-display-gives-out.html",
+          "https://www.macobserver.com/news/iphone-duo-durability-test-reveals-major-hinge-and-display-weaknesses/",
+          "https://www.gizmochina.com/2026/10/24/iphone-duo-fails-durability-test-as-just-another-first-generation-foldable/",
+          "https://applescoop.org/story/iphone-duo-problems-every-reported-issue-how-to-fix-2026",
+          "https://www.gadgetreview.com/iphone-duo-screen-failures-what-the-teardown-shows",
+          "https://tbreak.com/iphone-duo-jerryrigeverything-durability-test/",
+          "https://www.cnet.com/tech/mobile/iphone-duo-how-we-test-folds/"
         ],
         "candidates": [
-          "pbotapps.portland.gov",
-          "portland.gov",
-          "pro.portland.gov",
-          "www.portland.gov"
+          "applescoop.org",
+          "tbreak.com",
+          "tech.yahoo.com",
+          "www.androidheadlines.com",
+          "www.cnet.com",
+          "www.gadgetreview.com",
+          "www.gizmochina.com",
+          "www.macobserver.com",
+          "www.macrumors.com",
+          "www.notebookcheck.net"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "YiZhiBo/YiZhiBo.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YiZhiBo",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.spotify.com/",
-          "https://community.spotify.com/t5/iOS-iPhone-iPad/Spotify-randomly-stops-music/td-p/5076652",
-          "https://community.spotify.com/t5/Desktop-Windows/Full-screen-lyrics-issue/td-p/7371514",
-          "https://community.spotify.com/t5/Your-Library/How-do-I-export-my-playlists/td-p/5517422",
-          "https://community.spotify.com/t5/Android/App-not-working-constantly-loading/td-p/6959381",
-          "https://community.spotify.com/t5/iOS-iPhone-iPad/Your-client-does-not-have-permission-to-get-URL-from-this-server/td-p/5641825",
-          "https://community.spotify.com/t5/Desktop-Windows/Desktop-app-wont-use-headset-as-output-device/td-p/6680274",
-          "https://community.spotify.com/t5/Android/App-doesn-t-work-even-with-internet/td-p/5997758",
-          "https://community.spotify.com/t5/Subscriptions/Access-to-Hulu-not-working/td-p/6459589",
-          "https://community.spotify.com/t5/Android/Spotify-playback-no-longer-showing-up-on-my-lock-screen-or/td-p/6975727"
+          "https://www.walmart.com/",
+          "https://corporate.walmart.com/news/2026/06/09/walmart-deals-returns-june-22-through-28-2026",
+          "https://www.walmart.com/all-departments",
+          "https://my.walmart.com/",
+          "https://corporate.walmart.com/about/location-facts/united-states",
+          "https://one.walmart.com/content/uswire/en_us/me.html",
+          "https://creator.walmart.com/account/login",
+          "https://customersparkcommunity.walmart.com/",
+          "https://seller.walmart.com/home",
+          "https://stock.walmart.com/financial-information/financial-results"
         ],
         "candidates": [
-          "1.2.84.476.ga1ff6607",
-          "community.spotify.com",
-          "www.spotify.com"
+          "corporate.walmart.com",
+          "creator.walmart.com",
+          "customersparkcommunity.walmart.com",
+          "my.walmart.com",
+          "one.walmart.com",
+          "seller.walmart.com",
+          "stock.walmart.com",
+          "walmart.com",
+          "www.walmart.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "YouMengChuangXiang/YouMengChuangXiang.yaml": {
-        "checked_at": "2026-11-15 18:26 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YouMengChuangXiang",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.merriam-webster.com/dictionary/vindicate",
-          "https://dictionary.cambridge.org/us/dictionary/english/vindicate",
-          "https://www.dictionary.com/browse/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20vindicate",
-          "https://dictionary.cambridge.org/dictionary/english/vindicate?q=vindicated",
-          "https://www.merriam-webster.com/dictionary/vindication",
-          "https://en.thefreedictionary.com/vindicate",
-          "https://www.dictionary.net/dictionary/vindicate",
-          "https://www.definitions.net/definition/vindicate",
-          "https://englishwordchamps.com/vindicate-meaning-and-examples/",
-          "https://www.collinsdictionary.com/us/dictionary/english/vindicate"
+          "https://foodstruct.com/food/spanish-rice",
+          "https://www.carbmanager.com/food-detail/nl:b34c91fa513bde3c6cb881eb0b0d323f/spanish-rice",
+          "https://foods.fatsecret.com/calories-nutrition/generic/spanish-rice",
+          "https://foods.fatsecret.com/calories-nutrition/generic/spanish-rice?portionid=20007&portionamount=1.000",
+          "https://www.eatthismuch.com/calories/spanish-rice-469742",
+          "https://nutrition.umd.edu/label.aspx?RecNumAndPort=145136*3",
+          "https://www.carbmenot.com/food/spanish-rice"
         ],
         "candidates": [
-          "definitions.net",
-          "dictionary.cambridge.org",
-          "dictionary.com",
-          "dictionary.net",
-          "en.thefreedictionary.com",
-          "englishwordchamps.com",
-          "www.collinsdictionary.com",
-          "www.definitions.net",
-          "www.dictionary.com",
-          "www.dictionary.net",
-          "www.merriam-webster.com"
+          "foods.fatsecret.com",
+          "foodstruct.com",
+          "nutrition.umd.edu",
+          "www.carbmanager.com",
+          "www.carbmenot.com",
+          "www.eatthismuch.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "YouTube/YouTube.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YouTube",
         "status": "checked",
         "sources": [
@@ -167275,7 +167271,7 @@
         ]
       },
       "YouTubeMusic/YouTubeMusic.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YouTubeMusic",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -167283,14 +167279,15 @@
           "https://www.youtube.com/music",
           "https://music.youtube.com/explore",
           "https://www.youtube.com/youtube%20-MUSIC",
+          "https://en.wikipedia.org/wiki/YouTube_Music",
           "https://www.youtube.com/feed/youtubemusic",
-          "https://music.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ",
-          "https://www.youtube.com/YouTube/music",
-          "https://www.youtube.com/channel/UCB1lnXfEjwtfLYwZSadksrA",
+          "https://music.youtube.com/library",
           "https://music.youtube.com/channel/UCStaiwu-FAgp_RC_tBiLh9A",
-          "https://music.youtube.com/library"
+          "https://www.youtube.com/channel/UCB1lnXfEjwtfLYwZSadksrA",
+          "https://music.youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ"
         ],
         "candidates": [
+          "en.wikipedia.org",
           "music.youtube.com",
           "world.this",
           "www.youtube.com"
@@ -167299,53 +167296,42 @@
         "ownership_evidence": []
       },
       "YouZan/YouZan.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YouZan",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://dungarees.com/",
-          "https://dungarees.com/customer-service/contact",
-          "https://www.facebook.com/Dungareesclothing/",
-          "https://www.chamberofcommerce.com/business-directory/missouri/columbia/work-clothes-store/2002711498-dungarees",
-          "https://www.libertysafesofmissouri.com/",
-          "https://www.loc8nearme.com/missouri/columbia/dungarees/3050126/",
-          "https://www.locally.com/store/89080/dungarees",
-          "https://www.libertysafesofmissouri.com/support/contact-us",
-          "https://www.visitcolumbiamo.com/directory/dungarees/",
-          "https://directory.discoverthedistrict.com/business/dungarees/"
+          "https://games-forum.pogo.com/?site=help",
+          "https://games-forum.pogo.com/viewforum.php?f=53&start=1725",
+          "https://games-forum.pogo.com/viewtopic.php?t=246168&start=30",
+          "https://games-forum.pogo.com/viewtopic.php?t=244129&start=15"
         ],
         "candidates": [
-          "directory.discoverthedistrict.com",
-          "dungarees.com",
-          "www.chamberofcommerce.com",
-          "www.facebook.com",
-          "www.libertysafesofmissouri.com",
-          "www.loc8nearme.com",
-          "www.locally.com",
-          "www.visitcolumbiamo.com"
+          "games-forum.pogo.com",
+          "pogo.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Youku/Youku.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "Youku",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.youku.tv/?lang=en_US",
           "https://www.youku.com/",
-          "https://youku.com/product/index",
           "https://tv.youku.com/",
-          "https://so.youku.com/search/q_%E4%BC%98%E9%85%B7%E5%AE%98%E7%BD%91",
+          "https://youku.com/product/index",
           "https://www.youku.tv/page/usc/index",
-          "https://v.youku.com/",
           "https://www.youtube.com/@youkuenglish",
-          "https://play.google.com/store/apps/details?id=com.youku.international.phone&hl=en-US",
-          "https://user.youku.com/"
+          "https://v.youku.com/",
+          "https://en.wikipedia.org/wiki/Youku",
+          "https://user.youku.com/",
+          "https://play.google.com/store/apps/details?id=com.youku.international.phone&hl=en-US"
         ],
         "candidates": [
+          "56.com",
+          "en.wikipedia.org",
           "play.google.com",
-          "so.youku.com",
           "tv.youku.com",
           "user.youku.com",
           "v.youku.com",
@@ -167358,77 +167344,85 @@
         "ownership_evidence": []
       },
       "YuanFuDao/YuanFuDao.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YuanFuDao",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.espn.com/nhl/team/_/name/chi/chicago-blackhawks",
-          "https://www.espn.com/nhl/game/_/gameId/401802947/blackhawks-stars",
-          "https://www.espn.com/nhl/standings",
-          "https://www.espn.com/nhl/boxscore/_/gameId/401892496",
-          "https://www.espn.com/nhl/game/_/gameId/401891779/blues-blackhawks",
-          "https://www.espn.com/nhl/team/schedule/_/name/chi/chicago-blackhawks",
-          "https://www.espn.com/nhl/team/stats/_/name/chi/chicago-blackhawks",
-          "https://www.espn.com/nhl/team/injuries/_/name/chi/chicago-blackhawks",
-          "https://www.espn.com/nhl/game/_/gameId/401687635/blackhawks-oilers",
-          "https://www.espn.com/nhl/game/_/gameId/401892512/jets-blackhawks"
+          "https://www.fedex.com/en-us/tracking.html",
+          "https://www.dell.com/support/kbdoc/en-us/000178919/returning-service-parts-to-dell-us-only",
+          "https://www.dell.com/community/en/conversations/customer-care/shipped-duplicate-system-under-same-tracking-number/647f5deaf4ccf8a8de907f98",
+          "https://www.truckingboards.com/bb/",
+          "https://sensorstechforum.com/fedex-tracking-scam/",
+          "https://www.truckingboards.com/bb/threads/fedex.9274/",
+          "https://sensorstechforum.com/ja/fedex-tracking-scam/",
+          "https://www.dell.com/support/contents/en-us/article/esupport-order-support/frequently-asked-questions",
+          "https://www.dell.com/support/kbdoc/en-us/000145451/order-status-and-important-order-support-information",
+          "https://www.dell.com/support/Contents/en-us/article/warranty/warranty-parts-return"
         ],
         "candidates": [
-          "www.espn.com"
+          "sensorstechforum.com",
+          "www.dell.com",
+          "www.fedex.com",
+          "www.truckingboards.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "YunFanJiaSu/YunFanJiaSu.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "YunFanJiaSu",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://community.qvc.com/t5/Kitchen/Tara-Mcconnel-I-always-thought-Lisa-was-her-sister-am-I-wrong/td-p/503431",
-          "https://community.qvc.com/t5/Today-s-Special-Value/QVC-Sizing-vs-HSN-Sizing/td-p/7920460",
-          "https://community.qvc.com/t5/Q-Talk/Carrie-Brescia-Cuddl-Duds/td-p/8061404",
-          "https://community.qvc.com/t5/Q-Talk/Your-TOP-5-Favorite-QVC-hosts-in-order/td-p/8761599",
-          "https://community.qvc.com/t5/Beauty/Where-is-Mally/td-p/8925271",
-          "https://community.qvc.com/t5/Beauty/Josie-Maran-discontinued-products/td-p/8769821",
-          "https://community.qvc.com/t5/Q-Talk/Dara-Lynn-of-Philosophy-Post-Today-9-19-2025/td-p/8961742",
-          "https://community.qvc.com/t5/Q-Talk/Ashley-Thayer-Brand-Ambassador-for-Women-With-Control-Just-Said/td-p/9222248",
-          "https://community.qvc.com/t5/Blogs/Meet-the-Model-Katia-Bassou/ba-p/1856085"
+          "https://cvalfabeta.com/product/bauran-pemasaran-dan-loyalitas-konsumen/",
+          "https://readily.ipb.ac.id/opac/detail-buku?id=41275",
+          "https://batupusaka.bantenprov.go.id/koleksi/monograf/ilmu-sosial/MzM0MDM-bauran-pemasaran-dan-loyalitas-konsumen-ratih-hurriyanti?perpus=aHR0cDovLzEwMy4xNDQuMjIuOC9pbmxpc2xpdGUzLw",
+          "https://lib.um-palembang.ac.id/index.php?p=show_detail&id=11519",
+          "https://digilib.ubd.ac.id/index.php?p=show_detail&id=7956",
+          "https://openlibrary.telkomuniversity.ac.id/home/catalog/id/40679/slug/bauran-pemasaran-dan-loyalitas-konsumen.html",
+          "https://repositori.telkomuniversity.ac.id/pustaka/40679/bauran-pemasaran-dan-loyalitas-konsumen.html",
+          "https://repository.unukalbar.ac.id/index.php?p=show_detail&id=1806",
+          "https://pustaka.uniraya.ac.id/index.php?p=show_detail&id=301",
+          "https://library.uniba-bpn.ac.id/index.php?p=show_detail&id=3000"
         ],
         "candidates": [
-          "community.qvc.com",
-          "www.qvc.com"
+          "batupusaka.bantenprov.go.id",
+          "cvalfabeta.com",
+          "digilib.ubd.ac.id",
+          "lib.um-palembang.ac.id",
+          "library.uniba-bpn.ac.id",
+          "m.si",
+          "openlibrary.telkomuniversity.ac.id",
+          "pustaka.uniraya.ac.id",
+          "readily.ipb.ac.id",
+          "repositori.telkomuniversity.ac.id",
+          "repository.unukalbar.ac.id"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZDNS/ZDNS.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-11-30 05:55 UTC",
         "name": "ZDNS",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.speedtest.net/",
-          "https://gfiber.com/speedtest/",
-          "https://speed.measurementlab.net/",
-          "https://interprefy.speedtestcustom.com/",
-          "https://www.speedtest.org/",
-          "https://www.verizon.com/speedtest/",
-          "https://fast.com/",
-          "https://www.spectrum.com/internet/speed-test",
-          "https://www.att.com/support/speedtest/",
-          "https://speed.cloudflare.com/"
+          "https://www.microsoft.com/en-us/",
+          "https://www.microsoft.com/",
+          "https://account.microsoft.com/account",
+          "https://m365.cloud.microsoft/",
+          "https://myaccount.microsoft.com/",
+          "https://myaccount.microsoft.com/login",
+          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+          "https://account.microsoft.com/account-checkup",
+          "https://support.microsoft.com/en-us/",
+          "https://en.wikipedia.org/wiki/Microsoft"
         ],
         "candidates": [
-          "fast.com",
-          "gfiber.com",
-          "interprefy.speedtestcustom.com",
-          "speed.cloudflare.com",
-          "speed.measurementlab.net",
-          "speedtest.org",
-          "www.att.com",
-          "www.spectrum.com",
-          "www.speedtest.net",
-          "www.speedtest.org",
-          "www.verizon.com"
+          "account.microsoft.com",
+          "en.wikipedia.org",
+          "m365.cloud.microsoft",
+          "myaccount.microsoft.com",
+          "support.microsoft.com",
+          "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
