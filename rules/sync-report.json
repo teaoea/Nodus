@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-11-30 05:55 UTC",
+  "date": "2026-12-01 00:55 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-11-30 05:55 UTC",
-    "next_index": 662,
+    "checked_at": "2026-12-01 00:55 UTC",
+    "next_index": 686,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -167428,28 +167428,28 @@
         "ownership_evidence": []
       },
       "Zalo/Zalo.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "Zalo",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://chat.zalo.me/",
-          "https://en.wikipedia.org/wiki/Zalo",
           "https://zalo.me/pc",
+          "https://en.wikipedia.org/wiki/Zalo",
           "https://play.google.com/store/apps/details?id=com.zing.zalo&hl=en-US",
-          "https://www.zalo.im/en/",
           "https://zalo.en.softonic.com/",
-          "https://www.zalo.im/en/help",
+          "https://challenge.zalo.ai/",
           "https://help.zalo.me/huong-dan/chuyen-muc/moi-bat-dau/tai-zalo-mien-phi/",
-          "https://zalo-zw.com/",
-          "https://zalo.en.softonic.com/android"
+          "https://zalo.me/",
+          "https://play.google.com/store/apps/details?id=com.zing.zalo&hl=vi",
+          "https://oa.zalo.me/home"
         ],
         "candidates": [
+          "challenge.zalo.ai",
           "chat.zalo.me",
           "en.wikipedia.org",
           "help.zalo.me",
+          "oa.zalo.me",
           "play.google.com",
-          "www.zalo.im",
-          "zalo-zw.com",
           "zalo.en.softonic.com",
           "zalo.me"
         ],
@@ -167457,347 +167457,354 @@
         "ownership_evidence": []
       },
       "Zee/Zee.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "Zee",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.zee5.com/",
-          "https://www.zee5.com/signin",
-          "https://en.m.wikipedia.org/wiki/Zee_Entertainment_Enterprises",
-          "https://en.m.wikipedia.org/wiki/Zee_TV",
+          "https://www.zee5.com/tv-shows",
           "https://www.zee.com/",
+          "https://en.wikipedia.org/wiki/Zee_Entertainment_Enterprises",
           "https://www.youtube.com/zeetv/featured",
-          "https://www.youtube.com/@ZEE5",
+          "https://en.wikipedia.org/wiki/Zee_TV",
+          "https://www.merriam-webster.com/dictionary/zee",
+          "https://www.zeecompany.com/",
           "https://play.google.com/store/apps/details?id=com.graymatrix.did&hl=en-US",
-          "https://english.zeenews.com/",
-          "https://zee-official.com/"
+          "https://zeezees.com/"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
-          "english.zeenews.com",
+          "en.wikipedia.org",
           "play.google.com",
+          "www.merriam-webster.com",
           "www.youtube.com",
           "www.zee.com",
           "www.zee5.com",
-          "zee-official.com"
+          "www.zeecompany.com",
+          "zeezees.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZeeTV/ZeeTV.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZeeTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9392842/",
-          "https://www.elevancehealth.com/content/dam/elevance-health/articles/ppi_assets/reports/PPI_Telemedicine_in_Rural_Areas.pdf",
-          "https://www.sciencedirect.com/science/article/pii/S305083712500027X",
-          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13383467/",
-          "https://www.elevancehealth.com/public-policy-institute/telemedicine-in-rural-communities",
-          "https://ray.yorksj.ac.uk/id/eprint/11579/1/1-s2.0-S2949953425000050-main.pdf",
-          "https://www.sciencedirect.com/org/science/article/pii/S143888712100844X",
-          "https://medcitynews.com/2026/08/report-telehealth-uptake-is-lagging-in-rural-areas/",
-          "https://www.deloitte.com/us/en/insights/industry/government-public-sector-services/virtual-health-telemedicine-rural-areas.html",
-          "https://www.ajmc.com/view/telemedicine-utilization-and-preventive-services-among-a-rural-population"
+          "https://www.zee5.com/",
+          "https://www.zee5.com/live-tv/zee-tv/0-9-zeetv",
+          "https://www.youtube.com/@zeetv",
+          "https://en.wikipedia.org/wiki/Zee_TV",
+          "https://www.zeetvusa.com/",
+          "https://www.youtube.com/channel/UCqSlPR1Da1S8_hhMcQnRSuw",
+          "https://play.google.com/store/apps/details?id=com.graymatrix.did&hl=en-US",
+          "https://en.wikipedia.org/wiki/List_of_programmes_broadcast_by_Zee_TV",
+          "https://www.yupptv.com/channels/zee-tv/live",
+          "https://www.zee.com/business_channels/hindi-general-entertainment-channels/zee-tv/"
         ],
         "candidates": [
-          "medcitynews.com",
-          "pmc.ncbi.nlm.nih.gov",
-          "ray.yorksj.ac.uk",
-          "www.ajmc.com",
-          "www.deloitte.com",
-          "www.elevancehealth.com",
-          "www.sciencedirect.com"
+          "en.wikipedia.org",
+          "play.google.com",
+          "www.youtube.com",
+          "www.yupptv.com",
+          "www.zee.com",
+          "www.zee5.com",
+          "www.zeetvusa.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Zendesk/Zendesk.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "Zendesk",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.zendesk.com/",
           "https://www.zendesk.com/login/",
+          "https://shmaudit.zendesk.com/auth/v3/signin",
           "https://yourcompany.zendesk.com/access/unauthenticated",
           "https://en.wikipedia.org/wiki/Zendesk",
           "https://support.zendesk.com/hc/en-us",
-          "https://www.zendesk.co.uk/",
-          "https://oauth-bridge.zendesk.com/oauth_bridge/start",
-          "https://www.zendesk.co.jp/",
-          "https://support.zendesk.com/hc/en-us/articles/4409155145242-Welcome-to-the-Zendesk-Help-Center-support-zendesk-com",
-          "https://www.zendesk.co.uk/lp/brand/"
+          "https://www.zendesk.co.uk/"
         ],
         "candidates": [
           "en.wikipedia.org",
-          "oauth-bridge.zendesk.com",
+          "shmaudit.zendesk.com",
           "support.zendesk.com",
-          "www.zendesk.co.jp",
           "www.zendesk.co.uk",
           "www.zendesk.com",
-          "yourcompany.zendesk.com",
-          "zendesk.co.uk",
-          "zendesk.com"
+          "yourcompany.zendesk.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhangYue/ZhangYue.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhangYue",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.answers.com/general-arts-and-entertainment/What_color_are_Arnold_Schwarzenegger%27s_eyes",
-          "https://nbkomputer.com/arnold-schwarzenegger-eye-color-enigma-of-his-eye-color/",
-          "https://nbkomputer.com/arnold-schwarzenegger-eye-color-deciphering-the-enigma/",
-          "https://www.famousfix.com/topic/arnold-schwarzenegger",
-          "https://wiki.rschooltoday.com/filedownload.ashx/HomePages/595/496/aL0D4K/ArnoldSchwarzeneggerEyeColor.pdf",
-          "https://leakbio.com/arnold-schwarzenegger-eye-color/",
-          "https://healthyceleb.com/arnold-schwarzenegger/",
-          "https://www.instagram.com/popular/arnold-schwarzenegger-eyes/",
-          "https://spotsmedia16.blogspot.com/2025/04/arnold-schwarzeneggers-eye-color-truth.html",
-          "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger"
+          "https://www.legacy.com/us/obituaries/houstonchronicle/name/paula-halvorsen-obituary?id=22173984",
+          "https://www.linkedin.com/in/paula-halvorsen-63319014",
+          "https://www.whitepages.com/name/Paula-Halvorsen",
+          "https://www.dignitymemorial.com/obituaries/houston-tx/paula-mercedes-halvorsen-4742079",
+          "https://www.mylife.com/paula-halvorsen/e346005910500",
+          "https://www.findagrave.com/memorial/73328024/paula-halvorsen",
+          "https://www.spokeo.com/Paula-Halvorsen",
+          "https://www.peoplefinders.com/name/paula-halvorsen",
+          "https://www.whitepages.com/name/Paula-J-Halvorsen/White-Lake-WI/PbywXXGWX34",
+          "https://www.mylife.com/paula-halvorsen/e345831305292"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "healthyceleb.com",
-          "leakbio.com",
-          "nbkomputer.com",
-          "spotsmedia16.blogspot.com",
-          "wiki.rschooltoday",
-          "wiki.rschooltoday.com",
-          "www.answers.com",
-          "www.famousfix.com",
-          "www.instagram.com"
+          "www.dignitymemorial.com",
+          "www.findagrave.com",
+          "www.legacy.com",
+          "www.linkedin.com",
+          "www.mylife.com",
+          "www.peoplefinders.com",
+          "www.spokeo.com",
+          "www.whitepages.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhiYinManKe/ZhiYinManKe.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhiYinManKe",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us",
-          "https://account.microsoft.com/account",
-          "https://myaccount.microsoft.com/",
-          "https://m365.cloud.microsoft/",
-          "https://account.microsoft.com/account-checkup",
-          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-          "https://myaccount.microsoft.com/login",
-          "https://apps.microsoft.com/",
-          "https://mysignins.microsoft.com/",
-          "https://en.wikipedia.org/wiki/Microsoft"
+          "https://talkie.ai/ai-prescription-refill-assistant/",
+          "https://talkie.ai/terms-and-conditions/",
+          "https://analytics.talkie.ai/",
+          "https://go.talkie.ai/",
+          "https://docs.talkie.ai/",
+          "https://talkie.ai/ai-voice-scheduling-appointment-management/",
+          "https://talkie.ai/athenahealth-and-talkie-integration/",
+          "https://talkie.ai/podcast-scaling-practice-management/",
+          "https://talkie.ai/about-us/",
+          "https://talkie.ai/pl/"
         ],
         "candidates": [
-          "account.microsoft.com",
-          "apps.microsoft.com",
-          "en.wikipedia.org",
-          "m365.cloud.microsoft",
-          "myaccount.microsoft.com",
-          "mysignins.microsoft.com",
-          "support.microsoft.com",
-          "www.microsoft.com"
+          "analytics.talkie.ai",
+          "docs.talkie.ai",
+          "go.talkie.ai",
+          "talkie.ai"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhiYunZhong/ZhiYunZhong.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhiYunZhong",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.reddit.com/r/Porn_news/hot/",
-          "https://www.reddit.com/r/ultrawidemasterrace/comments/4vwz4h/ultrawide_porn/",
-          "https://www.reddit.com/r/AlphaMalePorn/",
-          "https://www.reddit.com/r/WarplanePorn/",
-          "https://www.reddit.com/r/writing/comments/rqha8r/what_makes_a_story_classify_as_trauma_porn/",
-          "https://www.reddit.com/r/PassportPorn/",
-          "https://www.reddit.com/r/AskRedditNSFW/comments/195ueha/which_is_the_best_porn_site_to_you_and_why_is_that/",
-          "https://www.reddit.com/r/furporn/",
-          "https://www.reddit.com/r/transporn/about/",
-          "https://www.reddit.com/r/PornoFeet/"
+          "https://maps.google.com/",
+          "https://www.cities.google/google-maps",
+          "https://play.google.com/store/apps/details?id=com.google.android.apps.maps&hl=en-US",
+          "https://www.youtube.com/googlemaps",
+          "https://apps.apple.com/us/app/google-maps/id585027354",
+          "https://support.google.com/maps/?hl=en",
+          "https://maps.google.ca/mapfiles/home3.html",
+          "https://mymaps.google.com/",
+          "https://x.com/googlemaps",
+          "https://en.wikipedia.org/wiki/Google_Maps"
         ],
         "candidates": [
-          "r34.xxx",
-          "www.reddit.com"
+          "apps.apple.com",
+          "en.wikipedia.org",
+          "maps.google.ca",
+          "maps.google.com",
+          "mymaps.google.com",
+          "play.google.com",
+          "support.google.com",
+          "www.cities.google",
+          "www.youtube.com",
+          "x.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Zhihu/Zhihu.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "Zhihu",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.zhihu.com/",
           "https://www.zhihu.com/explore",
-          "https://oia.zhihu.com/",
-          "https://zh.wikipedia.org/wiki/%E7%9F%A5%E4%B9%8E",
-          "https://now-zhihu.com.cn/",
+          "https://e.zhihu.com/new",
           "https://en.wikipedia.org/wiki/Zhihu",
+          "https://www.zihu.hl.cn/",
+          "https://oia.zhihu.com/",
+          "https://www.zhihu.com/?language=en-US",
           "https://www.zhihu.com/selection/",
-          "https://www.zhihu.com/?lang=zh-Hant",
-          "https://daily.zhihu.com/",
-          "https://at-zhihu.com.cn/"
+          "https://www.zhihu.com/people/",
+          "https://www.zhihu.com/app/"
         ],
         "candidates": [
-          "at-zhihu.com.cn",
-          "daily.zhihu.com",
+          "e.zhihu.com",
           "en.wikipedia.org",
-          "now-zhihu.com.cn",
           "oia.zhihu.com",
           "www.zhihu.com",
-          "zh.wikipedia.org"
+          "www.zihu.hl.cn"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhihuAds/ZhihuAds.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhihuAds",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.wizard101.com/forum/pets-mounts/question-about-maycast-pet-talents-8ad6a42465189813016531113b071473",
-          "https://www.wizard101.com/forum/ravenwood-commons/where-do-you-get-the-feint-and-shatter-tc-8ad6a41a3fcd0053013fdb66bd40486b",
-          "https://www.wizard101.com/forum/crafting/pierce-jewels-8ad6a4265a8923e0015abfec8da43c39",
-          "https://www.wizard101.com/forum/ravenwood-commons/hpw-does-the-jewels-work-8ad6a4194d0967fb014d0fa14ed54220",
-          "https://www.wizard101.com/forum/ravenwood-commons/armor-piercing-8ad6a41740340d6e01404bb1d00c1219",
-          "https://www.wizard101.com/forum/ravenwood-commons/fire-wizard-guide--8ad6a415549ee7450154d97abbbf0d21",
-          "https://www.wizard101.com/forum/ravenwood-commons/whats-so-great-about-armor-piercing-8ad6a417552f1481015546a52e2408cc",
-          "https://www.wizard101.com/forum/halstons-laboratory/shatter-and-pierce-arent-working-38030",
-          "https://www.wizard101.com/forum/ravenwood-commons/jewel-drops-8ad6a42568cc74ef0168dab2924f3727",
-          "https://www.wizard101.com/forum/ravenwood-commons/jewels-worth-it-or-not-8ad6a4154f69566e014f85c2f10178f7"
+          "https://www.flightaware.com/live/flight/AAL2251",
+          "https://www.flightaware.com/live/flight/AA2251",
+          "https://www.aa.com/travelInformation/flights/status?flightNumber=2251&sliceNumber=1&allFlightNumbers=2251",
+          "https://www.flightradar24.com/data/flights/aa2251/",
+          "https://www.skyscanner.com/flight-tracker/american-airlines/aa2251",
+          "https://www.airnavradar.com/flight/AA2251",
+          "https://support.apple.com/en-us/111339",
+          "https://www.aa.com/travelInformation/flights/status?anchorEvent=false",
+          "https://www.airportoverview.com/flights/track/AA/2251",
+          "https://everymac.com/ultimate-mac-lookup/?identify=A2251"
         ],
         "candidates": [
-          "www.wizard101.com"
+          "everymac.com",
+          "support.apple.com",
+          "www.aa.com",
+          "www.airnavradar.com",
+          "www.airportoverview.com",
+          "www.flightaware.com",
+          "www.flightradar24.com",
+          "www.skyscanner.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhongGuoShiHua/ZhongGuoShiHua.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhongGuoShiHua",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://howbout.app/",
-          "https://howbout.app/about",
-          "https://www.wikihow.com/Schedule-Your-Day",
-          "https://en.m.wikipedia.org/wiki/Schedule",
-          "https://www.wikihow.com/Make-a-Schedule",
-          "https://dictionary.cambridge.org/dictionary/english/schedule",
-          "https://venngage.com/blog/types-of-schedules/",
-          "https://status.net/articles/create-perfect-daily-schedule-examples/",
-          "https://www.developgoodhabits.com/stick-to-schedule/",
-          "https://www.merriam-webster.com/dictionary/schedule"
+          "https://www.huckabee-inc.com/tag/kilgore-isd/",
+          "https://heat.huckabee-inc.com/HEAT"
         ],
         "candidates": [
-          "dictionary.cambridge.org",
-          "en.m.wikipedia.org",
-          "howbout.app",
-          "status.net",
-          "venngage.com",
-          "www.developgoodhabits.com",
-          "www.merriam-webster.com",
-          "www.wikihow.com"
+          "heat.huckabee-inc.com",
+          "www.huckabee-inc.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhongWeiShiJi/ZhongWeiShiJi.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhongWeiShiJi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.blakejarrett.ca/",
-          "https://www.blakejarrett.ca/lottery",
-          "https://www.blakejarrett.ca/contact",
-          "https://www.blakejarrett.ca/custom-manufacturing",
-          "https://www.blakejarrett.ca/counter-floor-displays",
-          "https://www.blakejarrett.ca/retail-display-solutions",
-          "https://www.blakejarrett.ca/retail-environments",
-          "https://www.blakejarrett.ca/blog/2021/03/11/from-sketch-to-reality-the-power-of-sketching-in-the-design-process",
-          "https://www.blakejarrett.ca/blog/2020/11/12/best-innovation-in-lottery-retail-store-design",
-          "https://www.blakejarrett.ca/digital-innovation-in-retail"
+          "https://www.townhall.virginia.gov/um/charts.cfm",
+          "https://www.townhall.virginia.gov/contactus.cfm",
+          "https://forums.edmunds.com/discussions/tagged/bmw/lease-deal/p1",
+          "https://forums.edmunds.com/",
+          "https://www.townhall.virginia.gov/UM/forms.cfm",
+          "https://www.townhall.virginia.gov/L/ViewMeeting.cfm?MeetingID=41889",
+          "https://www.townhall.virginia.gov/um/standardactions.cfm",
+          "https://www.townhall.virginia.gov/L/Meetings.cfm?time=today",
+          "https://www.townhall.virginia.gov/L/ViewMeeting.cfm?MeetingID=42270",
+          "https://www.townhall.virginia.gov/L/viewboard.cfm?boardid=50&Tab=boardinfo"
         ],
         "candidates": [
-          "www.blakejarrett.ca"
+          "dpb.virginia.gov",
+          "edmunds.com",
+          "forums.edmunds.com",
+          "melanie.west",
+          "tag.name",
+          "townhall.virginia.gov",
+          "www.townhall.virginia.gov"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhongXingTongXun/ZhongXingTongXun.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhongXingTongXun",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://steamcommunity.com/app/892970/discussions/0/3046108212596076063/",
-          "https://steamcommunity.com/sharedfiles/filedetails/?id=3269574338",
-          "https://www.reddit.com/r/valheim/comments/ndm5mh/modding_with_r2modman_and_vortex/",
-          "https://www.reddit.com/r/valheim/comments/lt9r9o/r2modman_with_dedicated_server/",
-          "https://steamcommunity.com/sharedfiles/filedetails/?id=3465149602",
-          "https://steamcommunity.com/app/1366540/discussions/0/3468352315401612023/",
-          "https://steamcommunity.com/sharedfiles/filedetails/?id=3584376398",
-          "https://steamcommunity.com/app/632360/discussions/0/4754200580378260829/",
-          "https://www.reddit.com/r/riskofrain/comments/nge7xd/r2modman_problem_i_cannot_find_a_fix_for_this/",
-          "https://steamcommunity.com/app/632360/discussions/0/3195866872026131903/"
+          "https://plus.espn.com/golf",
+          "https://plus.espn.com/app",
+          "https://www.espn.com/login",
+          "https://www.espn.com/watch/catalog/60459870-f8fc-3b3a-a6b9-d8af4bf19223/football",
+          "https://support.espn.com/hc/en-us/articles/115003801271-What-content-is-available-on-the-ESPN-app",
+          "https://support.espn.com/hc/en-us/articles/40375115123604-Is-ESPN-going-away",
+          "https://secure.web.plus.espn.com/identity/login",
+          "https://m.espn.com/general/index",
+          "https://africa.espn.com/",
+          "https://secure.web.plus.espn.com/commerce/billing?pref=espn_unlimited"
         ],
         "candidates": [
-          "r2modman.exe",
-          "reddit.com",
-          "steamcommunity.com",
-          "www.reddit.com"
+          "africa.espn.com",
+          "m.espn.com",
+          "plus.espn.com",
+          "secure.web.plus.espn.com",
+          "support.espn.com",
+          "www.espn.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhongYuanYiShang/ZhongYuanYiShang.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhongYuanYiShang",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.foodnetwork.com/recipes/ree-drummond/chicken-nachos-2698446",
-          "https://www.foodnetwork.com/recipes/tyler-florence/chicken-stir-fry-recipe-1906578",
-          "https://www.foodnetwork.com/recipes/food-network-kitchen/almost-famous-chicken-lettuce-wraps-recipe-2118628",
-          "https://www.foodnetwork.com/recipes/yogurt-marinated-chicken-skewers-5543574",
-          "https://www.foodnetwork.com/recipes/ina-garten/curried-chicken-salad-recipe-2014291",
-          "https://www.foodnetwork.com/recipes/photos/easy-chicken-dinner-recipes",
-          "https://www.foodnetwork.com/recipes/aida-mollenkamp/slow-roasted-garlic-chicken-recipe-1944176",
-          "https://www.foodnetwork.com/recipes/ted-allen/baked-chicken-breasts-with-parmesan-crust-recipe-2120982",
-          "https://www.foodnetwork.com/recipes/food-network-kitchen/chicken-stroganoff-recipe-2120379",
-          "https://www.foodnetwork.com/topics/chicken-casserole-recipes"
+          "https://www.youtube.com/watch?v=N-jZas9tMSU",
+          "https://gethealthyu.com/double-leg-stretch/",
+          "https://sportmentary.com/pilates/pilates-basics/double-leg-stretch-pilates/",
+          "https://www.youtube.com/watch?v=fuwzt4d7FuY",
+          "https://betterme.world/articles/double-leg-stretch-pilates/",
+          "https://betterme.world/articles/wall-pilates-double-leg-stretch/",
+          "https://www.limitlesspilates.com/the-double-leg-stretch",
+          "https://athlemove.com/exercises/pilates-double-leg-stretch",
+          "https://pilatesology.com/pilatesology-encyclopedia-double-leg-stretch/",
+          "https://weareformfitness.com/training/pilates/double-leg-stretch/"
         ],
         "candidates": [
-          "www.foodnetwork.com"
+          "athlemove.com",
+          "betterme.world",
+          "gethealthyu.com",
+          "pilatesology.com",
+          "sportmentary.com",
+          "weareformfitness.com",
+          "www.limitlesspilates.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ZhuanZhuan/ZhuanZhuan.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "ZhuanZhuan",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.answers.com/natural-sciences/What_time_zone_is_3_hours_behind_California",
-          "https://www.answers.com/natural-sciences/What_is_4pm_gmt_in_pacific_time",
-          "https://dailythemedcrosswordanswers.com/",
-          "https://dailythemedcrosswordanswers.com/daily-themed-crossword-halloween-minis-level-7-answers/",
-          "https://www.answers.com/healthcare-facilities/What_does_medical_code_Q1800_mean",
-          "https://www.answers.com/religion-and-spirituality/How_old_was_Zacharias_when_John_the_Baptist_was_born",
-          "https://www.answers.com/natural-sciences/Time_zone_difference_from_ca_and_Hawaii",
-          "https://www.answers.com/travel-destinations/What_time_zone_is_3_hours_ahead_California",
-          "https://www.answers.com/natural-sciences/What_is_the_time_difference_between_Florida_and_California",
-          "https://www.answers.com/travel-destinations/What_is_the_difference_between_Michigan_and_California_time_zones"
+          "https://b.zhuanzhuan.com/",
+          "https://mjump.zhuanzhuan.com/zhuanzhuan/index.html",
+          "https://m.zhuanzhuan.com/common/loginsms/index.html",
+          "https://h5offline.zhuanzhuan.com/",
+          "https://baike.baidu.com/en/item/Zhuanzhuan/17394",
+          "https://jingdaily.com/posts/china-luxury-secondhand-super-zhuanzhuan-store-2025"
         ],
         "candidates": [
-          "dailythemedcrosswordanswers.com",
-          "www.answers.com"
+          "58.com",
+          "app.zhuanzhuan.com",
+          "b.zhuanzhuan.com",
+          "baike.baidu.com",
+          "h5offline.zhuanzhuan.com",
+          "jingdaily.com",
+          "m.zhuanzhuan.com",
+          "mjump.zhuanzhuan.com",
+          "www.zhuanzhuan.com",
+          "zhuanzhuan.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Zoho/Zoho.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "Zoho",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -167807,15 +167814,14 @@
           "https://www.zohocorp.com/",
           "https://en.wikipedia.org/wiki/Zoho_Corporation",
           "https://www.zoho.com/mail/login.html",
-          "https://www.zoho.com/all-products.html",
           "https://www.zoho.com/crm/login.html",
-          "https://www.zoho.com/en-us/crm/",
-          "https://mail.zoho.com/signup"
+          "https://www.zoho.com/all-products.html",
+          "https://www.zoho.com/mail/",
+          "https://www.zoho.com/crm/"
         ],
         "candidates": [
           "en.wikipedia.org",
           "m.saravanan",
-          "mail.zoho.com",
           "start.zoho.com",
           "www.zoho.com",
           "www.zohocorp.com"
@@ -167824,120 +167830,125 @@
         "ownership_evidence": []
       },
       "aiXcoder/aiXcoder.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "aiXcoder",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.anniesloan.com/products/chalk-paint/",
-          "https://www.anniesloan.com/us/products/chalk-paint/",
-          "https://www.lowes.com/pl/paint/annie-sloan/chalky/4294729418-821199002148-4294394489",
-          "https://www.amazon.com/annie-sloan-chalk-paint/s?k=annie+sloan+chalk+paint",
-          "https://www.lowes.com/pl/paint/annie-sloan/4294729418-821199002148",
-          "https://en.wikipedia.org/wiki/Chalk_paint",
-          "https://www.amazon.com/stores/ANNIESLOAN/page/4DB0B8B7-582D-4D0C-A6D0-4B19A7EB0DA8",
-          "https://www.marthastewart.com/8015284/chalk-paint-explained",
-          "https://www.acehardware.com/departments/paint-and-supplies/specialty-paints/chalk-paint-near-me",
-          "https://www.chalkpaint.it/"
+          "https://www.youtube.com/channel/UC_hSjGOO67A6gIDUcyuv_8A",
+          "https://www.youtube.com/infinitehome",
+          "https://en.wikipedia.org/wiki/Infinite_(YouTuber)",
+          "https://youtube.fandom.com/wiki/Infinite",
+          "https://www.tiktok.com/@infinite",
+          "https://wiki.sportskeeda.com/youtube/who-is-infinite",
+          "https://www.instagram.com/caylus/",
+          "https://www.famousbirthdays.com/people/infinite-lists.html",
+          "https://youtube.fandom.com/wiki/InfiniteDrift",
+          "https://www.imdb.com/name/nm10713371/"
         ],
         "candidates": [
-          "amazon.com",
           "en.wikipedia.org",
-          "lowes.com",
-          "www.acehardware.com",
-          "www.amazon.com",
-          "www.anniesloan.com",
-          "www.chalkpaint.it",
-          "www.lowes.com",
-          "www.marthastewart.com"
+          "twitter.com",
+          "wiki.sportskeeda.com",
+          "www.facebook.com",
+          "www.famousbirthdays.com",
+          "www.imdb.com",
+          "www.instagram",
+          "www.instagram.com",
+          "www.tiktok.com",
+          "www.youtube.com",
+          "youtube.fandom.com",
+          "youtuber.watch"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "eBay/eBay.yaml": {
-        "checked_at": "2026-11-16 04:32 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "eBay",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.ebay.com/",
-          "https://www.facebook.com/ebay/",
-          "https://en.wikipedia.org/wiki/EBay",
-          "https://www.ebayinc.com/",
           "https://www.ebay.com/d/main",
           "https://pages.ebay.com/welcome-to-ebay/",
-          "https://pages.ebay.com/welcome/m/default.html",
-          "https://www.ebay.es/",
-          "https://pages.ebay.com.au/welcome-to-ebay/",
-          "https://www.ebay.com/n/all-categories"
+          "https://pages.ebay.com/make-the-most-of-ebay/",
+          "https://m.ebay.com/?SSOWebDispatcher",
+          "https://www.ebay.co.uk/",
+          "https://www.de.ebay.com/",
+          "https://sell.ebay.com/",
+          "https://m.ebay.com/deals",
+          "https://www.ebay.es/"
         ],
         "candidates": [
           "ebay.com",
-          "ebay.com.au",
-          "en.wikipedia.org",
+          "ebay.de",
+          "m.ebay.com",
           "pages.ebay.com",
-          "pages.ebay.com.au",
+          "sell.ebay.com",
+          "www.de.ebay.com",
+          "www.ebay.co.uk",
           "www.ebay.com",
-          "www.ebay.es",
-          "www.ebayinc.com",
-          "www.facebook.com"
+          "www.ebay.es"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "friDay/friDay.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "friDay",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://en.wikipedia.org/wiki/Friday_(1995_film)",
-          "https://tubitv.com/movies/594102/friday",
-          "https://www.imdb.com/title/tt0113118/",
-          "https://en.wikipedia.org/wiki/Friday",
-          "https://www.merriam-webster.com/dictionary/Friday",
           "https://pluto.tv/us/movies/6924978453126d02e28c5a16/",
-          "https://fridayfighters.com/",
-          "https://tgifridays.com/",
-          "https://ice-cubes-friday.fandom.com/wiki/Friday",
-          "https://fridayplans.com/"
+          "https://www.imdb.com/title/tt0113118/",
+          "https://tubitv.com/movies/594102/friday",
+          "https://en.wikipedia.org/wiki/Friday",
+          "https://www.youtube.com/watch?v=kMawYCOdHF8",
+          "https://www.netflix.com/title/525057",
+          "https://www.youtube.com/watch?v=VTb9nziVnoA",
+          "https://www.moviefone.com/movie/friday/1311/main/",
+          "https://www.snokido.com/game/friday-night-funkin"
         ],
         "candidates": [
           "en.wikipedia.org",
-          "fridayfighters.com",
-          "fridayplans.com",
-          "ice-cubes-friday.fandom.com",
           "pluto.tv",
-          "tgifridays.com",
           "tubitv.com",
           "www.imdb.com",
-          "www.merriam-webster.com"
+          "www.moviefone.com",
+          "www.netflix.com",
+          "www.snokido.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "iCloud/iCloud.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "iCloud",
         "status": "checked",
         "sources": [
           "https://www.icloud.com/",
-          "https://www.icloud.com/mail",
-          "https://www.apple.com/icloud/",
-          "https://support.apple.com/guide/icloud/sign-in-and-use-icloudcom-mm281e3e7d/icloud",
-          "https://www.icloud.com/photos",
-          "https://www.icloud.com/find",
-          "https://www.icloud.com/iclouddrive",
-          "https://support.apple.com/en-us/103232",
           "https://en.wikipedia.org/wiki/ICloud",
-          "https://support.apple.com/en-us/108047"
+          "https://support.apple.com/guide/icloud/introduction-to-icloud-mm74e822f6de/icloud",
+          "https://www.imore.com/icloud",
+          "https://www.businessinsider.com/icloud-apple",
+          "https://www.youtube.com/watch?v=tyzjbSRqLIM",
+          "https://www.apple.com/icloud/",
+          "https://apple.fandom.com/wiki/ICloud",
+          "https://www.icloud.com/iclouddrive",
+          "https://www.iphonelife.com/content/icloud-guide-top-tips-understanding-and-using-icloud"
         ],
         "candidates": [
+          "apple.fandom.com",
           "en.wikipedia.org",
-          "icloud.com",
           "support.apple.com",
           "www.apple.com",
-          "www.icloud.com"
+          "www.businessinsider.com",
+          "www.icloud.com",
+          "www.imore.com",
+          "www.iphonelife.com",
+          "www.youtube.com"
         ],
         "accepted": [
-          "icloud.com",
           "www.icloud.com"
         ],
         "ownership_evidence": [
@@ -167945,72 +167956,73 @@
         ]
       },
       "iCloudPrivateRelay/iCloudPrivateRelay.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "iCloudPrivateRelay",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.pornhub.com/",
-          "https://www.pornhub.com/categories",
-          "https://es.pornhub.com/",
-          "https://www.xvideos.com/tags/pornhub",
-          "https://en-pornhub.com/sites/pornhub/",
-          "https://www.pornhub.xxx/",
-          "https://en-pornhub.com/categories/"
+          "https://bb.steelguitarforum.com/viewtopic.php?t=325571",
+          "https://bb.steelguitarforum.com/viewtopic.php?t=331206",
+          "https://math.answers.com/algebra/Next_number_in_series_298_209_129_58_-4",
+          "https://www.answers.com/collecting-hobbies/Is_10k_rgp_worth_anything",
+          "https://math.answers.com/other-math/What_is_8x7",
+          "https://www.answers.com/united-states-government/What_is_the_verbiage_when_promoting_someone_in_the_army",
+          "https://bb.steelguitarforum.com/viewtopic.php?t=327236",
+          "https://bb.steelguitarforum.com/viewtopic.php?t=298099",
+          "https://bb.steelguitarforum.com/viewtopic.php?t=209081",
+          "https://bb.steelguitarforum.com/viewtopic.php?t=352923"
         ],
         "candidates": [
-          "en-pornhub.com",
-          "es.pornhub.com",
-          "www.pornhub.com",
-          "www.pornhub.xxx",
-          "www.xvideos.com",
-          "xvideos.com"
+          "bb.steelguitarforum.com",
+          "larrybell.org",
+          "math.answers.com",
+          "www.answers.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "iFlytek/iFlytek.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "iFlytek",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.iflytek.com/en/",
-          "https://www.iflytek.com/index.html",
+          "https://www.iflytek.com/en/about-us/about.html",
           "https://store.iflytek.com/collections/",
           "https://store.iflytek.com/collections/all-products",
           "https://en.wikipedia.org/wiki/IFlytek",
+          "https://iflytek.ae/",
           "https://iflytekau.com/",
           "https://www.amazon.com/iflytek-AINOTE-16-Language-Transcription-Handwritten/dp/B0FQMHZJP4",
-          "https://iflytek.ae/",
-          "https://www.amazon.com/iFLYTEK-Transcription-5-Language-Reduction-Interviews/dp/B0D2W6L1YX",
-          "https://www.linkedin.com/company/iflytek"
+          "https://www.amazon.com/stores/iFLYTEK/page/E9F2D2A8-3FCB-4091-A012-DCFBEA22F09E",
+          "https://iflytek.ae/pages/about"
         ],
         "candidates": [
+          "amazon.com",
           "en.wikipedia.org",
           "iflytek.ae",
           "iflytekau.com",
           "store.iflytek.com",
           "www.amazon.com",
-          "www.iflytek.com",
-          "www.linkedin.com"
+          "www.iflytek.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "iQIYI/iQIYI.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "iQIYI",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.iq.com/?lang=en_us",
           "https://www.iqiyi.com/",
           "https://www.iq.com/drama?lang=en_us",
-          "https://go.iqiyi.com/",
           "https://www.iqiyi.com/index.html/www.iqiyi.com/",
           "https://m.iqiyi.com/",
+          "https://go.iqiyi.com/",
           "https://en.wikipedia.org/wiki/IQIYI",
-          "https://www.youtube.com/@iqiyienglish",
-          "https://sports.iqiyi.com/",
-          "https://www.justwatch.com/us/provider/iqiyi"
+          "https://www.iq.com/?lang=zh_tw",
+          "https://www.iqiyi.com/dianshiju/",
+          "https://www.iqiyi.com/u/"
         ],
         "candidates": [
           "en.wikipedia.org",
@@ -168018,63 +168030,64 @@
           "iq.com",
           "iqiyi.com",
           "m.iqiyi.com",
-          "sports.iqiyi.com",
           "www.iq.com",
-          "www.iqiyi.com",
-          "www.justwatch.com",
-          "www.youtube.com"
+          "www.iqiyi.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "iQIYIIntl/iQIYIIntl.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "iQIYIIntl",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://bank.truist.com/",
-          "https://bank.truist.com/ui/",
-          "https://dias.bank.truist.com/selfserv/forgotpwd",
-          "https://dias.bank.truist.com/ui/login?redirecturi=%2Fweb%2Ftaplp%2Fzelle&icid=CelebrateZelle1023TruistComHome79",
-          "https://bank.truist.com/content/lib-documents/translations/en.json",
-          "https://bank.truist.com/configs/config.json?_=1678891583935",
-          "https://bank.truist.com/content/lib-accounts/translations/en/content1.json",
-          "https://bank.truist.com/configs/moduleconfig.json?_=1678891584268",
-          "https://bank.truist.com/dt/",
-          "https://bank.truist.com/.well-known/assetlinks.json"
+          "https://howbout.app/",
+          "https://howbout.app/about",
+          "https://www.wikihow.com/Make-a-Schedule",
+          "https://www.wikihow.com/Schedule-Your-Day",
+          "https://dictionary.cambridge.org/dictionary/english/schedule",
+          "https://venngage.com/blog/types-of-schedules/",
+          "https://www.masterclass.com/articles/how-to-make-a-schedule",
+          "https://status.net/articles/create-perfect-daily-schedule-examples/",
+          "https://www.canva.com/create/schedules/",
+          "https://www.developgoodhabits.com/stick-to-schedule/"
         ],
         "candidates": [
-          "assets.adobedtm.com",
-          "bank.truist.com",
-          "com.truist.mobile",
-          "dias.bank.truist.com",
-          "launch-a5c4b6620207.min.js",
-          "window.settimeout",
-          "www.dynatrace.com"
+          "dictionary.cambridge.org",
+          "howbout.app",
+          "status.net",
+          "venngage.com",
+          "www.canva.com",
+          "www.developgoodhabits.com",
+          "www.masterclass.com",
+          "www.wikihow.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "iTalkBB/iTalkBB.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-01 00:55 UTC",
         "name": "iTalkBB",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.italkbb.com/us/en/",
-          "https://www.italkbb.com/us/chs/",
-          "https://www.italkbb.ca/en",
-          "https://buy.italkbb.com/en/",
-          "https://webaccount.italkbb.com/CSS/Login.Responsive.loader.html",
-          "https://webaccount.italkbb.com/CSS/login.loadernew.html",
-          "https://buy.italkbb.ca/en/login-2/"
+          "https://smallverse.app/",
+          "https://smallverse.app/about-us",
+          "https://www.smallworldslegacy.com/",
+          "https://www.facebook.com/p/SmallVerse-61576196699991/",
+          "https://discord.com/servers/smallverse-1033203630913888387",
+          "https://www.instagram.com/smallverseapp/",
+          "https://smallverse.app/forum/",
+          "https://smallverse.app/help",
+          "https://smallverse.app/forum/threads/announcements",
+          "https://m.youtube.com/watch?v=vXaU94OQcwE"
         ],
         "candidates": [
-          "buy.italkbb.ca",
-          "buy.italkbb.com",
-          "italkbb.com",
-          "webaccount.italkbb.com",
-          "www.italkbb.ca",
-          "www.italkbb.com"
+          "discord.com",
+          "m.youtube.com",
+          "smallverse.app",
+          "www.facebook.com",
+          "www.instagram.com",
+          "www.smallworldslegacy.com"
         ],
         "accepted": [],
         "ownership_evidence": []
