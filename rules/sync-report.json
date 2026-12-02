@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-01 00:55 UTC",
+  "date": "2026-12-02 10:01 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-01 00:55 UTC",
-    "next_index": 686,
+    "checked_at": "2026-12-02 10:01 UTC",
+    "next_index": 21,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -168093,137 +168093,106 @@
         "ownership_evidence": []
       },
       "ifanr/ifanr.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "ifanr",
         "status": "needs_ownership_evidence",
-        "sources": [
-          "https://nipr.com/licensing-center",
-          "https://nipr.com/licensing-center/look-up-a-national-producer-number",
-          "https://npn-lookup.app.nipr.com/npn-lookup/PacNpnSearch.htm",
-          "https://nipr.com/licensing-center/apply-for-a-license/renew-your-license",
-          "https://nipr.com/licensing-center/apply-for-a-license",
-          "https://nipr.com/licensing/verify-existing-licenses",
-          "https://nipr.com/licensing-center/apply-for-a-license/check-your-insurance-application-status",
-          "https://www.acronymfinder.com/Military-and-Government/NIPR.html",
-          "https://wiki.nipr.com/login.action?os_destination=%2Findex.action&permissionViolation=true",
-          "https://content.naic.org/cipr-topics/national-insurance-producer-registry-nipr"
-        ],
+        "sources": [],
         "candidates": [
-          "content.naic.org",
-          "nipr.com",
-          "npn-lookup.app.nipr.com",
-          "wiki.nipr.com",
-          "www.acronymfinder.com"
+          "www.jlaforums.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "myTVSUPER/myTVSUPER.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "myTVSUPER",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://community.spectrum.net/discussion/179319/my-email-has-been-hacked",
-          "https://community.spectrum.net/discussion/178268/paramount-plus-issues",
-          "https://community.spectrum.net/discussion/173290/how-to-add-additional-email-addresses-to-my-spectrum-email",
-          "https://community.spectrum.net/discussion/178937/new-phone-order-fraud-alert",
-          "https://community.spectrum.net/discussion/176654/where-can-i-find-my-secondary-spectrum-email-accounts",
-          "https://community.spectrum.net/discussion/179128/i-have-several-apps-included-with-my-account-but-cannot-get-them-activated",
-          "https://community.spectrum.net/discussion/173829/how-to-pay-my-bill",
-          "https://community.spectrum.net/discussion/179107/discovery-on-roku-tv",
-          "https://community.spectrum.net/categories/MySpectrum-35",
-          "https://community.spectrum.net/discussion/176533/cant-access-my-road-runner-email-account"
+          "https://unix.stackexchange.com/questions/68138/use-grep-to-find-all-files-in-a-directory-with-two-strings",
+          "https://unix.stackexchange.com/questions/320154/how-to-grep-rows-that-have-certain-value-in-a-specific-column",
+          "https://unix.stackexchange.com/questions/145678/port-being-in-use-not-displayed-in-netstat-output",
+          "https://unix.stackexchange.com/questions/177513/grep-with-logic-operators",
+          "https://unix.stackexchange.com/questions/126514/how-can-i-use-grep-to-search-multiple-unnested-directories",
+          "https://unix.stackexchange.com/questions/217936/equivalent-command-to-grep-binary-files",
+          "https://unix.stackexchange.com/questions/21033/how-can-i-grep-the-results-of-find-using-exec-and-still-output-to-a-file",
+          "https://unix.stackexchange.com/questions/276417/how-do-i-use-grep-while-keeping-the-original-text-color",
+          "https://unix.stackexchange.com/questions/630077/use-grep-or-awk-to-get-the-second-value-of-a-string",
+          "https://unix.stackexchange.com/questions/6648/number-of-files-containing-a-given-string"
         ],
         "candidates": [
-          "charter.net",
-          "community.spectrum.net",
-          "discoveryplus.com",
-          "new.rr.com",
-          "spectrum.net"
+          "output.txt",
+          "unix.stackexchange.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "zhanqi/zhanqi.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "zhanqi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.united.com/ual/en/us/",
-          "https://www.united.com/en/us/checkin",
-          "https://en.wikipedia.org/wiki/United_Airlines",
-          "https://jetstream.united.com/",
-          "https://newsroom.united.com/",
-          "https://www.kayak.com/United-Airlines.UA.airline.html",
-          "https://www.united.com/en/us/fly/help-center.html",
-          "https://www.aa.com/homePage.do?locale=en_US",
-          "https://careers.united.com/us/en/home",
-          "https://www.linkedin.com/company/united-airlines/"
+          "https://www.linkedin.com/company/kent-companies",
+          "https://hoodcontainer.com/hood-container-corporation-announces-acquisition-of-walker-michigan-based-kentwood-packaging/",
+          "https://www.privco.com/company/kentwood-manufacturing",
+          "https://www.linkedin.com/company/fifth-wheel-freight",
+          "https://ca.linkedin.com/company/kentwood-manufacturing",
+          "https://www.linkedin.com/jobs/hiring-jobs-kentwood-mi",
+          "https://gh.linkedin.com/company/city-of-kentwood"
         ],
         "candidates": [
-          "aa.com",
-          "careers.united.com",
-          "en.wikipedia.org",
-          "jetstream.united.com",
-          "newsroom.united.com",
-          "www.aa.com",
-          "www.kayak.com",
+          "ca.linkedin.com",
+          "gh.linkedin.com",
+          "hoodcontainer.com",
+          "www.kentwood.us",
           "www.linkedin.com",
-          "www.united.com"
+          "www.privco.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "115/115.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "115",
         "status": "checked",
         "sources": [
-          "https://www.youtube.com/watch?v=-B19u9tHnIs",
-          "https://www.mass.gov/info-details/chapter-115-benefitssafety-net-program",
-          "https://www.youtube.com/watch?v=bmDXgBDF7lk",
-          "https://www.mass.gov/info-details/massvets-veteran-financial-benefits",
-          "https://en.wikipedia.org/wiki/115_(number)",
-          "https://vets.mass.gov/",
-          "https://metronome-online.com/115-bpm",
-          "https://genius.com/Kevin-sherwood-and-elena-siegman-115-lyrics",
-          "https://115.com/",
-          "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+          "https://en.amazingtalker.com/apply-to-teach/swahili",
+          "https://en.amazingtalker.com/questions/1283",
+          "https://en.amazingtalker.com/apply-to-teach/arabic",
+          "https://en.amazingtalker.com/login",
+          "https://en.amazingtalker.com/about",
+          "https://en.amazingtalker.com/questions/1888",
+          "https://en.amazingtalker.com/teachers-and-tutors/may-an-c",
+          "https://en.amazingtalker.com/project/ricky-toeic",
+          "https://en.amazingtalker.com/questions/7395",
+          "https://en.amazingtalker.com/questions/8586"
         ],
         "candidates": [
-          "115.com",
-          "en.wikipedia.org",
-          "genius.com",
-          "mass.gov",
-          "metronome-online.com",
-          "vets.mass.gov",
-          "www.mass.gov",
-          "www.youtube.com"
+          "en.amazingtalker.com"
         ],
-        "accepted": [
-          "115.com"
-        ],
+        "accepted": [],
         "ownership_evidence": [
           "https://115.com/"
         ]
       },
       "12306/12306.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "12306",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://cx.12306.cn/tlcx/index.html",
-          "https://kyfw.12306.cn/otn/view/index.html",
+          "https://www.12306.cn/index/",
+          "https://cx.12306.cn/tlcx/welcome.html",
+          "https://kyfw.12306.cn/otn/leftTicket/init?linktypeid=wf",
+          "https://kyfw.12306.cn/otn/czxx/init",
           "https://mobile.12306.cn/mormhweb/zxdt/index_zxdt.html",
-          "https://mobile.12306.cn/mormhweb/1/9/index_fl.html",
-          "https://hzfw.12306.cn/mormhweb/1/13/index_fl_1.html",
+          "https://mobile.12306.cn/",
           "https://travel.12306.cn/",
-          "https://www.12306.cn/en/index.html",
-          "https://www.12306.cn/en/login.html"
+          "https://cx.12306.cn/tlcx/howBoard.html",
+          "https://hzfw.12306.cn/mormhweb/1/13/index_fl_1.html",
+          "https://help.12306.cn/cms/answer/h5/00156862259299942381448a5bdbefe0"
         ],
         "candidates": [
-          "12306.cn",
           "cx.12306.cn",
+          "help.12306.cn",
           "hzfw.12306.cn",
           "kyfw.12306.cn",
           "mobile.12306.cn",
@@ -168234,22 +168203,23 @@
         "ownership_evidence": []
       },
       "1337x/1337x.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "1337x",
         "status": "needs_ownership_evidence",
         "sources": [
+          "https://en.wikipedia.org/wiki/1337x",
           "https://1337x.to/",
           "https://www.13377x.com/",
-          "https://vpncentral.com/1337x-proxy-list/",
-          "https://en.wikipedia.org/wiki/1337x",
-          "https://www.techworm.net/2019/06/1337x-proxy-sites-list-alternatives.html",
           "https://www.13377x.tv/",
-          "https://1337x.to/cat/Movies/132/",
+          "https://www.techworm.net/2019/06/1337x-proxy-sites-list-alternatives.html",
+          "https://vpncentral.com/1337x-proxy-list/",
           "https://www.reddit.com/r/1337x/about/",
           "https://privacysavvy.com/security/torrents/best-torrent-sites/",
-          "https://torrentfreak.com/top-10-most-popular-torrent-sites-2025/"
+          "https://torrentfreak.com/top-10-most-popular-torrent-sites-2025/",
+          "https://1337x.rest/"
         ],
         "candidates": [
+          "1337x.rest",
           "1337x.to",
           "en.wikipedia.org",
           "privacysavvy.com",
@@ -168264,487 +168234,485 @@
         "ownership_evidence": []
       },
       "17173/17173.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "17173",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.answers.microsoft.com/ja-jp/windows/forum/windows_7-security/ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¦ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¼ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¥Ã‚Â¡ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¶ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¼ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¥Ã‚Â¡ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¢/7ffe7a9b-d0cf-454c-b3db-731542747656",
-          "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â®ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£/b45f8dde-aa4a-4598-ab6e-21a67f8b6ec2",
-          "https://www.answers.microsoft.com/ja-jp/msteams/forum/all/teamsÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¾ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã¢â‚¬Å“ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â°ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¯ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©/4850be98-e651-4d92-8a05-d1489edbf168",
-          "https://www.answers.microsoft.com/ja-jp/windows/forum/apps_windows_10-msedge/microsoft-edge/252f30fb-a46d-48f1-9dff-46f1ebf7ddc1↑少し違うかもですが、マイクロソフトのコミュニティに書いてある方法を試して下さい。&gt;アプリのトラブルシューティングを実行してみると良さそうです。手順:[コントロールパネル]→[システムとセキュリティ]→[セキュリティとメンテナンス]→[トラブルシューティング]の順に開き、[すべて表示]を選択して&quot;Windowsストアアプリ&quot;の診断を行ってみてください。もし、上記の対処法を試してみてもうまくいかない場合は、ひとまず、有効な対処法が見つかるまではIEをかわりに使用されると良いと思います。",
-          "https://www.answers.microsoft.com/zh-hans/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â½ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â»ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â½win8ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚ÂºÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â´ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â°/d8c51abf-b863-4da3-9596-797deace59f7",
-          "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã¢â‚¬Å“ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡/55dd8522-1caa-4ae4-80b4-3d0fe4944f22",
-          "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¹ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¿ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â¹ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡/023f32f5-479b-465f-ab1f-813cec5f4efd",
-          "https://www.answers.microsoft.com/ja-jp/windows/forum/windows_7-windows_install/windows7%E3%81%AEdsp%E7%89%88%E3%82%92fdd%E3%81%A8/63d82597-a57c-4ced-a95d-16464a599639こういう質疑例がMicrosoftのサイトにあって、厳密にはアウトということになります。DSP版は、もともとパソコンを作るための付属品ではなくそのパーツを稼働させるための付属品という位置づけで特別に低価格で提供されたものです。そのパーツなくして、その付属品だけが使い続けられるのは不自然きわまりありません。それを、Windowsに依存しながらWindowsを通常価格に見合う価値が無いと考える人が…制限付きで安く買ったものを、パーツがだめになっても使い続けるためにパーツが稼働できなくても、貼り付けておけばいいという主張を広めてきたようです。もともと、DSP版には販売する業者が運用についての条件を決められる側面があり「テープで貼っておいてもダメです」といった警告が出されることは無かったようです。ところが、2011年のWindows",
-          "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â«ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¨ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¨ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â­ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â®ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡/9804990c-60c8-440c-b1ab-2a0a01c8a749",
-          "https://www.answers.microsoft.com/en-us/windows/forum/all/windows-10-reset-and-fully-clean-the-drive-on-ssd/6a1b2a43-7aed-41da-a768-7425c6143226answers.microsoft.comやsocial.technet.microsoft.comにはさまざまな英語資料を速やかに読める英語話者達が多く参加し平均的な日本語話者が探し出すことが難しい情報を早い時期に話題にしていることがよくあります。日本で「高速起動によるUSB-HDDのトラブル」が話題になる半年前にMicrosoftのサイトには、英語でその質疑が残されていたくらいです。日本は、そもそも日本マイクロソフトがMicrosoftと充分な情報共有を与えられておらず必然的に、わかりにくい問題や難しい問題は英語の資料にあたらざるを得ない状況があります。ところが、前述のリンク先では、SSDの場合の抹消の有効性についてはっきりしたことがわからないままになっているようで「どうもMicrosoftはこの質問に答えたくないようだ」と疑われているようです。検証手段はあって、cipherで行われる米国防総省水準の時間がかかる抹消処理とfully"
+          "https://www.worldbank.org/ext/en/home",
+          "https://data.worldbank.org/indicator/FB.AST.NPER.ZS",
+          "https://www.worldbank.org/ext/en/what-we-do/outcomes",
+          "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+          "https://microdata.worldbank.org/index.php/home",
+          "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099092823161580577",
+          "https://datatopics.worldbank.org/world-development-indicators/",
+          "https://projects.worldbank.org/en/projects-operations/project-country",
+          "https://blogs.worldbank.org/en/home"
         ],
         "candidates": [
-          "www.answers.microsoft.com"
+          "blogs.worldbank.org",
+          "data.worldbank.org",
+          "datacatalog.worldbank.org",
+          "datatopics.worldbank.org",
+          "documents.worldbank.org",
+          "microdata.worldbank.org",
+          "projects.worldbank.org",
+          "www.worldbank.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "178/178.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "178",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://en.wikipedia.org/wiki/178_(number)",
           "https://number.academy/178",
-          "https://www.opm.gov/forms/pdf_fill/of178.pdf",
+          "https://www.newsweek.com/cyber-attack-websites-affected-12725863",
           "https://en.wikipedia.org/wiki/178",
-          "https://www.calculateme.com/length/inches/to-feet/178",
-          "https://numbermatics.com/n/178/",
-          "https://www.178wing.ang.af.mil/",
-          "https://www.178wing.ang.af.mil/Home/Welcome/",
-          "https://ua178.org/",
-          "https://www.law.cornell.edu/uscode/text/18/178"
+          "https://www.opm.gov/forms/pdf_fill/of178.pdf",
+          "https://www.178wing.ang.af.mil/"
         ],
         "candidates": [
-          "calculateme.com",
           "en.wikipedia.org",
           "number.academy",
-          "numbermatics.com",
-          "ua178.org",
           "www.178wing.ang.af.mil",
-          "www.calculateme.com",
-          "www.law.cornell.edu",
+          "www.newsweek.com",
           "www.opm.gov"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "17zuoye/17zuoye.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "17zuoye",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.drugs.com/comments/atomoxetine/strattera-for-attention-deficit-disorder.html",
-          "https://www.drugs.com/comments/atomoxetine/strattera.html",
-          "https://www.drugs.com/comments/atomoxetine/sfx-tiredness.html",
-          "https://www.drugs.com/medical-answers/what-benefits-taking-strattera-night-3577435/",
-          "https://www.drugs.com/medical-answers/how-long-take-strattera-work-3576963/",
-          "https://www.drugs.com/medical-answers/strattera-cause-weight-loss-3577063/",
-          "https://www.drugs.com/tips/strattera-patient-tips",
-          "https://www.drugs.com/comments/atomoxetine/strattera-sfx-tiredness.html",
-          "https://www.drugs.com/medical-answers/strattera-adderall-difference-3121641/",
-          "https://www.drugs.com/drug-interactions/prozac-with-strattera-1115-648-275-1683.html"
+          "https://maps.google.com/",
+          "https://maps.google.com/maps/dir/",
+          "https://www.mapquest.com/directions/to",
+          "https://maps.apple.com/directions",
+          "https://www.mapquest.com/directions",
+          "https://www.waze.com/live-map/directions",
+          "https://www.zillow.com/homedetails/633-S-Logan-Blvd-Altoona-PA-16602/214424103_zpid/",
+          "https://www.bing.com/maps/directions",
+          "https://www.mapquest.com/",
+          "https://maps.apple.com/"
         ],
         "candidates": [
-          "drugs.com",
-          "www.drugs.com"
+          "maps.apple.com",
+          "maps.google.com",
+          "www.bing.com",
+          "www.mapquest.com",
+          "www.waze.com",
+          "www.zillow.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "2KGames/2KGames.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "2KGames",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.pandaexpress.com/location/menu",
-          "https://www.pandaexpress.com/",
-          "https://shop.pandaexpress.com/products/pei-pei-bag-charm-blind-box",
-          "https://community.pandaexpress.com/fundraisers",
-          "https://community.pandaexpress.com/read-with-me",
-          "https://shop.pandaexpress.com/",
-          "https://www.pandaexpress.com/locations/oh/sandusky/3561",
-          "https://www.pandaexpress.com/locations/mt/great-falls/2874",
-          "https://www.pandaexpress.com/locations/nj/eatontown/3588",
-          "https://www.pandaexpress.com/locations/ut/layton/966"
+          "https://tt.linkedin.com/company/jfs-delaware",
+          "https://www.linkedin.com/company/ywca-delaware",
+          "https://www.linkedin.com/company/cffdelaware",
+          "https://ie.linkedin.com/company/cancer-support-community-delaware",
+          "https://jm.linkedin.com/company/best-buddies-delaware",
+          "https://kids.delaware.gov/family-services/",
+          "https://www.jfsdelaware.org/"
         ],
         "candidates": [
-          "community.pandaexpress.com",
-          "shop.pandaexpress.com",
-          "www.pandaexpress.com"
+          "ie.linkedin.com",
+          "jm.linkedin.com",
+          "kids.delaware.gov",
+          "tt.linkedin.com",
+          "www.jfsdelaware.org",
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "360/360.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "360",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://m365.cloud.microsoft/",
           "https://www.360.com/",
-          "https://www.microsoft.com/en-us/microsoft-365",
           "https://www.360totalsecurity.com/en/us/",
           "https://m.youtube.com/watch?v=hEdzv7D4CbQ",
-          "https://www.microsoft.com/en-us/microsoft-365/products-apps-services",
+          "https://www.microsoft.com/en-us/microsoft-365",
           "https://www.360totalsecurity.com/en/download-free-antivirus/",
+          "https://www.life360.com/",
           "https://www.360training.com/AjaxLogonForm?catalogId=10051&langId=-1&storeId=21701&ls360Dashboard=1",
-          "https://www.360training.com/",
-          "https://www.360.cn/"
+          "https://www.microsoft.com/en-us/microsoft-365/products-apps-services",
+          "https://www.360training.com/"
         ],
         "candidates": [
           "m.youtube.com",
           "m365.cloud.microsoft",
-          "www.360.cn",
           "www.360.com",
           "www.360totalsecurity.com",
           "www.360training.com",
+          "www.life360.com",
           "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "36kr/36kr.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "36kr",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.36kr.com/",
-          "https://en.wikipedia.org/wiki/36Kr",
-          "https://www.36kr.com/pages/about-en",
-          "https://www.36krglobal.com/",
-          "https://pitchhub.36kr.com/",
-          "https://m.36kr.com/",
-          "https://kr-asia.com/author/36kr-english",
-          "https://finance.yahoo.com/quote/KRKR/",
-          "https://36kr.jp/"
+          "https://www.zhihu.com/question/301984586",
+          "https://www.zhihu.com/question/43306006",
+          "https://support.google.com/accounts/thread/204410625/how-to-i-find-the-last-known-ping-of-my-phone?hl=en",
+          "https://support.google.com/a/answer/1279090?hl=en",
+          "https://www.zhihu.com/question/30711594",
+          "https://www.zhihu.com/question/51873340",
+          "https://www.zhihu.com/question/30796365?sort=created",
+          "https://www.zhihu.com/question/290510632",
+          "https://www.zhihu.com/question/604811435",
+          "https://www.zhihu.com/question/24737068"
         ],
         "candidates": [
-          "36kr.jp",
-          "en.wikipedia.org",
-          "finance.yahoo.com",
-          "kr-asia.com",
-          "m.36kr.com",
-          "pitchhub.36kr.com",
-          "www.36kr.com",
-          "www.36krglobal.com"
+          "support.google.com",
+          "www.zhihu.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "3Type/3Type.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "3Type",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://my.wagner.edu/",
-          "https://my.wagner.edu/ICS/Registrar/",
-          "https://my.wagner.edu/ICS/default.aspx?portlet=Course_Schedules",
-          "https://my.wagner.edu/ICS/Portal_Homepage.jnz?portlet=Welcome",
-          "https://my.wagner.edu/ICS/Portal_Homepage.jnz?portlet=FAQ%2fHelp",
-          "https://my.wagner.edu/ICS/Billing/Billing.jnz?portlet=My_Account_Info",
-          "https://my.wagner.edu/ICS/?tool=CampusDirectory",
-          "https://my.wagner.edu/ICS/Registrar/Default_Page.jnz?portlet=Free-form_Content",
-          "https://my.wagner.edu/ICS/Portal_Homepage.jnz?portlet=Campus_Requests",
-          "https://my.wagner.edu/ICS/Registrar/Default_Page.jnz?portlet=Free-form_Content_2017-10-20T14-34-47-81"
+          "https://rosswirt.business.site/",
+          "https://ouchibread.business.site/",
+          "https://www.mi-snack-bar.business.site/",
+          "https://www.duckling.business.site/",
+          "https://eagleelectrical.business.site/",
+          "https://www.produce-market-900.business.site/",
+          "https://www.hachisuzume.business.site/",
+          "https://lepurenutritionsante.business.site/",
+          "https://rajpathtravels.business.site/posts/815440597379209584",
+          "https://azesty-health.business.site/posts/2552000495865476704"
         ],
         "candidates": [
-          "my.wagner.edu",
-          "student.accounts",
-          "wagner.edu"
+          "azesty-health.business.site",
+          "eagleelectrical.business.site",
+          "lepurenutritionsante.business.site",
+          "ouchibread.business.site",
+          "rajpathtravels.business.site",
+          "rosswirt.business.site",
+          "rosswirt.de",
+          "www.duckling.business.site",
+          "www.hachisuzume.business.site",
+          "www.mi-snack-bar.business.site",
+          "www.produce-market-900.business.site"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "3dm/3dm.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "3dm",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://m.car-part.com/",
-          "https://www.car-part.com/buyer.htm",
-          "https://web.car-part.com/outside/back.htm",
-          "https://cpprosearch01prod.car-part.com/advsearch.htm",
-          "https://web.car-part.com/consolidated2.htm",
-          "https://carspart.us/",
-          "https://www.usedpart.us/used-auto-parts/ringwood-new-jersey/",
-          "https://carpartmall.com/"
+          "https://www.3dmgame.com/",
+          "https://bbs.3dmgame.com/",
+          "https://mod.3dmgame.com/games",
+          "https://en.3dmgame.com/",
+          "https://en.wikipedia.org/wiki/3DM",
+          "https://3dviewer.net/",
+          "https://www.3dm.com/technology/",
+          "https://www.3dmgame.com/hanhua/",
+          "https://m.3dmgame.com/s/about.html",
+          "https://3dm.net.cn/"
         ],
         "candidates": [
-          "car-part.com",
-          "car-part.com--used",
-          "carpartmall.com",
-          "carspart.us",
-          "cc01qa.car-part.com",
-          "cpprosearch01prod.car-part.com",
-          "m.car-part.com",
-          "recycler.car-part.com",
-          "web.car-part.com",
-          "www.car-part.com",
-          "www.usedpart.us"
+          "3dm.net.cn",
+          "3dviewer.net",
+          "bbs.3dmgame.com",
+          "en.3dmgame.com",
+          "en.wikipedia.org",
+          "m.3dmgame.com",
+          "mod.3dmgame.com",
+          "www.3dm.com",
+          "www.3dmgame.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "4399/4399.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "4399",
         "status": "needs_ownership_evidence",
         "sources": [
+          "https://www.4399.com/",
           "https://www.4399.com/flash/game100_4.htm",
-          "https://www.4399.com/special/2.htm",
           "https://h.4399.com/",
           "https://web.4399.com/",
           "https://my.4399.com/",
           "https://www.4399.cn/",
-          "https://h.4399.com/xyx.htm",
-          "https://u.4399.com/",
-          "https://www.4399.com/flash_fl/12_h_1.htm"
+          "https://y.4399.com/game/",
+          "https://4399com.com.cn/",
+          "https://go-4399.com.cn/",
+          "https://h.4399.com/xyx.htm"
         ],
         "candidates": [
           "4399.com",
+          "4399com.com.cn",
+          "go-4399.com.cn",
           "h.4399.com",
-          "ls-xx.cn",
           "my.4399.com",
-          "u.4399.com",
           "web.4399.com",
           "www.4399.cn",
-          "www.4399.com"
+          "www.4399.com",
+          "y.4399.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "4Paradigm/4Paradigm.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "4Paradigm",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.nfl.com/news/chargers-qb-justin-herbert-left-hand-questionable-to-play-monday-vs-eagles",
-          "https://www.nfl.com/schedules/2026/by-team",
-          "https://www.nfl.com/schedules/2025/by-week/preseason-week-1",
-          "https://www.nfl.com/news/nfl-week-17-injury-report-player-statuses-for-all-16-games",
-          "https://www.nfl.com/players/adam-trautman/",
-          "https://www.nfl.com/injuries/league/2026/reg1",
-          "https://www.nfl.com/schedules/2026/prime-time/monday-night-football",
-          "https://www.nfl.com/schedules/2026/by-week/week-5",
-          "https://www.nfl.com/schedules/2026/prime-time",
-          "https://www.nfl.com/players/romeo-doubs/"
+          "https://www.microsoft.com/en-us/",
+          "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+          "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+          "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+          "https://support.microsoft.com/en-gb/contactus"
         ],
         "candidates": [
-          "nfl.com",
-          "www.nfl.com"
+          "support.microsoft.com",
+          "techcommunity.microsoft.com",
+          "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "4chan/4chan.yaml": {
-        "checked_at": "2026-11-16 21:35 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "4chan",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://en.m.wikipedia.org/wiki/4chan",
           "https://simple.m.wikipedia.org/wiki/4chan",
           "https://gigazine.net/gsc_news/en/20250428-4chan-still-standing/",
-          "https://fr.m.wikipedia.org/wiki/4chan",
-          "https://es.m.wikipedia.org/wiki/4chan",
           "https://x.com/4chan/status/1912242601102844078",
-          "https://en.m.wikipedia.org/wiki//pol/",
+          "https://github.com/bzvnr/4chan-Link-Updater",
+          "https://es.m.wikipedia.org/wiki/4chan",
           "https://it.m.wikipedia.org/wiki/4chan",
-          "https://knowyourmeme.com/news/4chan-is-back-online-days-after-the-infamous-april-2025-hack-that-leaked-its-janitors-emails",
+          "https://en.m.wikipedia.org/wiki/The_Backrooms",
+          "https://fr.m.wikipedia.org/wiki/4chan",
           "https://de.m.wikipedia.org/wiki/4chan"
         ],
         "candidates": [
           "4chan.net",
-          "4chan.org",
           "de.m.wikipedia.org",
           "en.m.wikipedia.org",
           "es.m.wikipedia.org",
           "fr.m.wikipedia.org",
           "gigazine.net",
+          "github.com",
           "it.m.wikipedia.org",
-          "knowyourmeme.com",
           "simple.m.wikipedia.org",
-          "soyjak.party",
           "x.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "51Job/51Job.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "51Job",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.51job.com/",
-          "https://login.51job.com/",
-          "https://union.51job.com/",
-          "https://www.51job.com/shanghai/",
-          "https://big5.51job.com/",
-          "https://u.51job.com/",
-          "https://we.51job.com/pc/search",
-          "https://jobs.51job.com/",
-          "https://ehire.51job.com/MainLogin.aspx"
+          "https://www.bestbuy.com/site/shop/32-inch-height-dishwashers",
+          "https://www.bestbuy.com/site/tv-home-theater/cable-alternatives/pcmcat748302046035.c?id=pcmcat748302046035",
+          "https://english.stackexchange.com/questions/22042/what-are-synonyms-of-the-word-metadata",
+          "https://english.stackexchange.com/questions/35315/what-is-the-proper-name-for-am-and-pm",
+          "https://www.bestbuy.com/site/help-topics/geek-squad-charges/pcmcat372900050006.c?id=pcmcat372900050006",
+          "https://www.bestbuy.com/site/ninja/all-ninja-appliances/pcmcat1484172586229.c?id=pcmcat1484172586229",
+          "https://www.bestbuy.com/site/pacific-sales-brands/thermador/pcmcat1569356026833.c?id=pcmcat1569356026833",
+          "https://english.stackexchange.com/questions/162435/what-do-ci-cim-cid-cib-mean",
+          "https://english.stackexchange.com/questions/12555/what-is-the-difference-between-sardonic-and-sarcastic",
+          "https://english.stackexchange.com/questions/90036/what-do-you-call-something-that-is-not-first-in-a-sequence"
         ],
         "candidates": [
-          "51job.com",
-          "big5.51job.com",
-          "ehire.51job.com",
-          "jobs.51job.com",
-          "login.51job.com",
-          "u.51job.com",
-          "union.51job.com",
-          "we.51job.com",
-          "www.51job.com",
-          "xy.51job.com"
+          "english.stackexchange.com",
+          "www.bestbuy.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "51nod/51nod.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "51nod",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.my.af.mil/gcss-af/USAF/ep/home.do",
-          "https://www.my.af.mil/afp/netstorage/login_page_files/afportal_faqs.html",
-          "https://aiportal.us.af.mil/aiportal/auth/login",
-          "https://www.logtool.com/toolbox/af-portal",
-          "https://aflink.us/",
-          "https://www2.my.af.mil/afp/netstorage/login_page_files/afportal_ffminreq.html",
-          "https://www.my.af.mil/afp/netstorage/login_page_files/afportal_account.html",
-          "https://www2.my.af.mil/afp/netstorage/login_page_files/afportal_helpdesk_lbp.html",
-          "https://www.af.mil/",
-          "https://webmail.apps.mil/mail/?realm=us.af.mil"
+          "https://web.whatsapp.com/",
+          "https://www.whatsapp.com/",
+          "https://wa.me/?text=Login",
+          "https://www.whatsapp.com/download",
+          "https://blog.whatsapp.com/whats-app-web",
+          "https://www.whatsapp.com/messaging",
+          "https://fortress.wa.gov/ga/webs/Home.aspx"
         ],
         "candidates": [
-          "af.mil",
-          "aflink.us",
-          "aiportal.us.af.mil",
-          "login.gov",
-          "webmail.apps.mil",
-          "www.af.mil",
-          "www.logtool.com",
-          "www.my.af.mil",
-          "www2.my.af.mil"
+          "blog.whatsapp.com",
+          "fortress.wa.gov",
+          "wa.me",
+          "web.whatsapp.com",
+          "www.whatsapp.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "56/56.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "56",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.m.wikipedia.org/wiki/56_(number)",
+          "https://en.wikipedia.org/wiki/56_(number)",
+          "https://os56.army.mil/",
           "https://www.irs.gov/forms-pubs/about-form-56",
-          "https://m.youtube.com/watch?v=nDfYsgKl9yk",
-          "https://deepsymbol.com/the-symbolism-of-number-56/",
-          "https://en.m.wikipedia.org/wiki/56",
-          "https://m.youtube.com/watch?v=CnHdVNxsH24",
-          "https://number.academy/56",
+          "https://www.youtube.com/watch?v=nDfYsgKl9yk",
           "https://www.irs.gov/pub/irs-pdf/f56.pdf",
-          "https://numeraly.com/about-the-number-56/",
-          "https://m.imdb.com/title/tt30412869/"
+          "https://en.wikipedia.org/wiki/56",
+          "https://www.calculator.net/basic-calculator.html",
+          "https://www.youtube.com/watch?v=CnHdVNxsH24",
+          "https://www.imdb.com/title/tt30412869/",
+          "https://number.academy/56"
         ],
         "candidates": [
-          "deepsymbol.com",
-          "en.m.wikipedia.org",
-          "irs.gov",
-          "m.imdb.com",
-          "m.youtube.com",
+          "56.com",
+          "en.wikipedia.org",
           "number.academy",
-          "numeraly.com",
-          "www.irs.gov"
+          "os56.army.mil",
+          "www.calculator.net",
+          "www.imdb.com",
+          "www.irs.gov",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "58TongCheng/58TongCheng.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "58TongCheng",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.zennixtek.com/products/feetech-sm45bl-c001-servo-motor",
-          "https://rcdrone.top/products/feetech-sm45bl-c001-servo-motor",
-          "https://servodatabase.com/servo/feetech/sm45bl",
-          "https://www.aliexpress.com/item/1005003687608651.html",
-          "https://robotdoo.com/products/feetech-sm45bl-rs485-brushless-45kg-servo",
-          "https://www.zennixtek.com/products/feetech-sm45bl-c002-servo-motor",
-          "https://www.alibaba.com/product-detail/Feetech-SM45BL-24V-45kg-Servo-for_1601873871311.html",
-          "https://www.alibaba.com/product-detail/FEETECH-SM45BL-24V-45kg-cm-RS485_1601756135328.html",
-          "https://www.ebay.com/itm/236706836416",
-          "https://feixiang668.en.made-in-china.com/product/HwbANodCMQrk/China-Feetech-Sm45bl-All-Metal-45kg-Magnetic-Code-Hv-24V-360-Degree-RC-DIY-Servo-RS485-Double-Shaft-Programmable-RTU-Brushless-Servo.html"
+          "https://www.merriam-webster.com/dictionary/vindicate",
+          "https://dictionary.cambridge.org/us/dictionary/english/vindicate",
+          "https://www.dictionary.com/browse/%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20vindicate",
+          "https://dictionary.cambridge.org/dictionary/english/vindicate?q=vindicated",
+          "https://www.merriam-webster.com/dictionary/vindication",
+          "https://www.definitions.net/definition/vindicate",
+          "https://en.thefreedictionary.com/vindicate",
+          "https://www.vocabulary.com/dictionary/Vindicate%20",
+          "https://englishwordchamps.com/vindicate-meaning-and-examples/",
+          "https://www.dictionary.net/dictionary/vindicate"
         ],
         "candidates": [
-          "15kg.cm",
-          "45kg.cm",
-          "feixiang668.en.made-in-china.com",
-          "rcdrone.top",
-          "robotdoo.com",
-          "servodatabase.com",
-          "www.alibaba.com",
-          "www.aliexpress.com",
-          "www.ebay.com",
-          "www.zennixtek.com",
-          "zennixtek.com"
+          "definitions.net",
+          "dictionary.cambridge.org",
+          "dictionary.com",
+          "dictionary.net",
+          "en.thefreedictionary.com",
+          "englishwordchamps.com",
+          "vocabulary.com",
+          "www.definitions.net",
+          "www.dictionary.com",
+          "www.dictionary.net",
+          "www.merriam-webster.com",
+          "www.vocabulary.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "6JianFang/6JianFang.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "6JianFang",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.bp.com/en-US/products-and-services/find-a-station",
-          "https://wherefuel.com/",
-          "https://gasstations-nearme.com/",
-          "https://www.shell.us/shell-stations/station-locator.html",
-          "https://gas-stationsnearme.com/",
-          "https://fuelwide.com/stations",
-          "https://www.merriam-webster.com/dictionary/gas%20station",
-          "https://www.crazygames.com/game/gas-station-ooe",
-          "https://www.exxon.com/en/find%20station",
-          "https://en.m.wikipedia.org/wiki/List_of_gas_station_chains_in_North_America"
+          "https://www.linkedin.com/company/ecology-and-environment-inc",
+          "https://www.linkedin.com/company/buffalo-david-bitton",
+          "https://sg.linkedin.com/company/buffalo-ny",
+          "https://ph.linkedin.com/company/frankieswings",
+          "https://ca.linkedin.com/company/buffalo-david-bitton",
+          "https://www.linkedin.com/company/wendel-companies",
+          "https://www.linkedin.com/company/derrick-corporation/",
+          "https://www.linkedin.com/company/new-york-power-authority",
+          "https://www.linkedin.com/company/buffalo-biodiesel-inc.",
+          "https://www.linkedin.com/company/infinitepowerholdings"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
-          "fuelwide.com",
-          "gas-stationsnearme.com",
-          "gasstations-nearme.com",
-          "wherefuel.com",
-          "www.bp.com",
-          "www.crazygames.com",
-          "www.exxon.com",
-          "www.merriam-webster.com",
-          "www.shell.us"
+          "ca.linkedin.com",
+          "ph.linkedin.com",
+          "sg.linkedin.com",
+          "spot.ph",
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "6park/6park.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "6park",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.wikipedia.org/wiki/6park",
-          "https://6park.com/index.php?locale=en_US",
+          "https://en.m.wikipedia.org/wiki/6park",
           "https://www.hhlink.com/hhlink/ViewWebsiteCopy.aspx?u=www.6park.com",
+          "https://www.6park.co.uk/",
+          "https://6park.com/index.php?app=home",
           "https://www.hhlink.com/url/www.6park.com",
           "https://www.dawhois.com/site/6park.com.html",
-          "https://www.6park.co.uk/",
-          "https://apps.apple.com/us/app/%E7%95%99%E5%9B%AD%E7%A4%BE%E5%8C%BA-6park-com/id1474851292",
-          "https://zh.wikipedia.org/wiki/%E7%95%99%E5%9B%AD%E7%BD%91"
+          "https://6park.com.usitestat.com/",
+          "https://apps.apple.com/us/app/%E7%95%99%E5%9B%AD%E7%A4%BE%E5%8C%BA-6park-com/id1474851292"
         ],
         "candidates": [
           "6park.com",
+          "6park.com.usitestat.com",
           "apps.apple.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "www.6park.co.uk",
           "www.6park.com",
           "www.dawhois.com",
           "www.hhlink.com",
-          "www.ymcanada.com",
-          "zh.wikipedia.org"
+          "www.ymcanada.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "8btc/8btc.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-02 10:01 UTC",
         "name": "8btc",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://mol.tfs.usmc.mil/mol/MarineResources.do"
+          "https://www.answers.com/american-cars/What_is_the_torque_settings_on_ford_bantam_1.3_rocam_cylinder_head",
+          "https://www.answers.com/auto-parts/What_cars_can_a_purolator_l20195_oil_filter_be_used_on",
+          "https://www.answers.com/family-and-relationships/Do_the_Amish_hire_men_to_breed_their_women",
+          "https://www.answers.com/video-games/How_do_you_pick_the_lock_in_dragonfable_oaklore_keep",
+          "https://www.answers.com/religion-and-spirituality/What_does_%27%27halachically_Jewish%27%27_mean",
+          "https://www.answers.com/military-history/What_exactly_is_Hitler%27s_perfect_race",
+          "https://www.answers.com/religious-studies/Did_Mark_know_Jesus_personally",
+          "https://www.answers.com/united-states-government/Who_ran_against_Bill_Clinton_for_President",
+          "https://www.answers.com/music-and-radio/Which_Artists_sang_all_by_myself",
+          "https://www.answers.com/finance/What_is_a_bank_reverse_wire_transfer"
         ],
         "candidates": [
-          "mol.tfs.usmc.mil"
+          "vote.in",
+          "www.answers.com"
         ],
         "accepted": [],
         "ownership_evidence": []
