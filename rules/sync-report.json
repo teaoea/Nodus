@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-02 10:01 UTC",
+  "date": "2026-12-03 14:24 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-02 10:01 UTC",
-    "next_index": 21,
+    "checked_at": "2026-12-03 14:24 UTC",
+    "next_index": 45,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -150242,30 +150242,27 @@
         "ownership_evidence": []
       },
       "AdGuardSDNSFilter/AdGuardSDNSFilter.list": {
-        "checked_at": "2026-11-17 20:25 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AdGuardSDNSFilter",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us",
-          "https://account.microsoft.com/account",
-          "https://myaccount.microsoft.com/",
-          "https://account.microsoft.com/account-checkup",
-          "https://myaccount.microsoft.com/%C2%A0-%3E",
-          "https://m365.cloud.microsoft/",
-          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-          "https://en.wikipedia.org/wiki/Microsoft",
-          "https://apps.microsoft.com/",
-          "https://support.microsoft.com/en-us/support/index"
+          "https://about.commonsensemedia.org/ai",
+          "https://www.commonsense.org/education/collections/ai-literacy-lessons-for-grades-k-12",
+          "https://www.commonsensemedia.org/research/a-comprehensive-report-on-teens-tweens-and-ai",
+          "https://institute.commonsensemedia.org/risk-assessments",
+          "https://www.commonsense.org/education/families-ai-literacy-toolkit",
+          "https://institute.commonsensemedia.org/",
+          "https://www.commonsensemedia.org/sites/default/files/research/report/2026-ai-use-by-tweens-and-teens-1.pdf",
+          "https://event.commonsense.org/kidsandai",
+          "https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-releases-inaugural-annual-study-on-ai-use-by-tweens-and-teens",
+          "https://www.commonsense.org/two-truths-and-ai"
         ],
         "candidates": [
-          "account.microsoft.com",
-          "apps.microsoft.com",
-          "en.wikipedia.org",
-          "m365.cloud.microsoft",
-          "myaccount.microsoft.com",
-          "outlook.com",
-          "support.microsoft.com",
-          "www.microsoft.com"
+          "about.commonsensemedia.org",
+          "event.commonsense.org",
+          "institute.commonsensemedia.org",
+          "www.commonsense.org",
+          "www.commonsensemedia.org"
         ],
         "accepted": [],
         "ownership_evidence": []
@@ -168718,7 +168715,7 @@
         "ownership_evidence": []
       },
       "9News/9News.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "9News",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -168727,11 +168724,8 @@
           "https://tv.9news.com/",
           "https://www.youtube.com/9news",
           "https://interactive.9news.com/appredirect/index.html",
-          "https://www.9news.com/news",
           "https://www.9news.com/watch",
-          "https://www.9news.com/weather",
-          "https://www.9news.com/live-local-form",
-          "https://www.9news.com/10-day"
+          "https://www.9news.com/weather"
         ],
         "candidates": [
           "9news.com",
@@ -168744,20 +168738,20 @@
         "ownership_evidence": []
       },
       "9to5/9to5.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "9to5",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://9to5mac.com/",
+          "https://www.youtube.com/watch?v=Pcm2yDp8XxI",
+          "https://www.youtube.com/watch?v=3mzW6L1GTu8",
           "https://9to5seating.com/",
           "https://9to5google.com/",
-          "https://www.youtube.com/watch?v=3mzW6L1GTu8",
-          "https://9to5seating.com/product-detail/?chair_id=130",
+          "https://www.imdb.com/title/tt0080319/",
+          "https://en.wikipedia.org/wiki/9_to_5_(film)",
           "https://9to5toys.com/",
           "https://9to5.org/",
-          "https://en.wikipedia.org/wiki/9_to_5_(film)",
-          "https://www.youtube.com/watch?v=Pcm2yDp8XxI",
-          "https://en.wikipedia.org/wiki/9to5"
+          "https://9to5mac.com/page/2/"
         ],
         "candidates": [
           "9to5.org",
@@ -168766,59 +168760,56 @@
           "9to5seating.com",
           "9to5toys.com",
           "en.wikipedia.org",
+          "www.imdb.com",
           "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ABC/ABC.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "ABC",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://abc.com/",
-          "https://abcnews.com/",
           "https://abc.com/watch-live",
+          "https://abcnews.com/",
+          "https://abc7ny.com/watch/live/",
           "https://www.abc.net.au/",
-          "https://abcnews.com/Live/",
-          "https://en.wikipedia.org/wiki/American_Broadcasting_Company",
-          "https://www.youtube.com/watch?v=tKsIi1MH4lw",
-          "https://www.youtube.com/watch?v=xY3Z8acE8ew",
-          "https://www.abc.net.au/news/newschannel",
-          "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_the_American_Broadcasting_Company"
+          "https://abc7ny.com/",
+          "https://abcnews.com/Live"
         ],
         "candidates": [
           "abc.com",
+          "abc7ny.com",
           "abcnews.com",
-          "en.wikipedia.org",
-          "www.abc.net.au",
-          "www.youtube.com"
+          "www.abc.net.au"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AFP/AFP.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AFP",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.afp.com/en/homepage",
+          "https://en.wikipedia.org/wiki/Agence_France-Presse",
           "https://www.financialprofessionals.org/",
-          "https://afpglobal.org/",
           "https://us.afpnews.com/",
           "https://www.aafp.org/",
-          "https://conference.financialprofessionals.org/",
+          "https://afpglobal.org/",
+          "https://news.afp.com/",
           "https://www.afp.com/en/afp-world",
-          "https://medlineplus.gov/lab-tests/alpha-fetoprotein-afp-tumor-marker-test/",
-          "https://en.wikipedia.org/wiki/Agence_France-Presse",
-          "https://www.aafp.org/afp"
+          "https://us.afpnews.com/about-afp/",
+          "https://americansforprosperity.org/"
         ],
         "candidates": [
           "afp.com",
           "afpglobal.org",
-          "conference.financialprofessionals.org",
+          "americansforprosperity.org",
           "en.wikipedia.org",
-          "medlineplus.gov",
+          "news.afp.com",
           "us.afpnews.com",
           "www.aafp.org",
           "www.afp.com",
@@ -168828,23 +168819,22 @@
         "ownership_evidence": []
       },
       "ALJazeera/ALJazeera.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "ALJazeera",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.aljazeera.com/",
+          "https://www.aljazeera.net/",
           "https://www.aljazeera.com/news/",
           "https://www.aljazeera.net/video/live",
-          "https://www.aljazeera.net/",
+          "https://en.wikipedia.org/wiki/Al_Jazeera_Media_Network",
           "https://www.aljazeera.com/video/live",
-          "https://www.aljazeera.com/middle-east/",
-          "https://www.aljazeera.net/news/",
-          "https://www.aljazeera.com/where/united-states/",
-          "https://1-e8259.azureedge.net/video/live",
-          "https://www.aljazeera.com/tag/al-jazeera/"
+          "https://www.aljazeera.com/middle-east/"
         ],
         "candidates": [
-          "1-e8259.azureedge.net",
+          "aljazeera.com",
+          "aljazeera.net",
+          "en.wikipedia.org",
           "www.aljazeera.com",
           "www.aljazeera.net"
         ],
@@ -168852,7 +168842,7 @@
         "ownership_evidence": []
       },
       "AMD/AMD.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AMD",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -168861,16 +168851,19 @@
           "https://finance.yahoo.com/quote/AMD/",
           "https://en.wikipedia.org/wiki/AMD",
           "https://ir.amd.com/",
-          "https://www.marketwatch.com/investing/stock/AMD",
+          "https://login.advancedmd.com/",
+          "https://shop-us-en.amd.com/",
           "https://finance.yahoo.com/quote/AMD/news/",
-          "https://www.amd.com/en/support.html",
-          "https://www.amd.com/en/gaming.html",
-          "https://www.amd.com/en/products.html"
+          "https://www.marketwatch.com/investing/stock/amd",
+          "https://careers.amd.com/"
         ],
         "candidates": [
+          "careers.amd.com",
           "en.wikipedia.org",
           "finance.yahoo.com",
           "ir.amd.com",
+          "login.advancedmd.com",
+          "shop-us-en.amd.com",
           "www.amd.com",
           "www.marketwatch.com"
         ],
@@ -168878,85 +168871,82 @@
         "ownership_evidence": []
       },
       "AMP/AMP.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AMP",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.ampfutures.com/",
           "https://cubecoders.com/AMP",
-          "https://ampcode.com/",
-          "https://www.sce.com/save-money/income-qualified-programs/arrearage-management-plans",
           "https://www.youtube.com/@ampexclusive",
+          "https://ampcode.com/",
+          "https://www.amppartners.org/",
+          "https://secure.amp.com.au/",
+          "https://en.wikipedia.org/wiki/Amp",
+          "https://cms.amptab.com/",
           "https://www.amp.com.au/",
-          "https://amp26.amp.org/",
-          "https://amp.dev/",
-          "https://cms.amptab.com/"
+          "https://en.wikipedia.org/wiki/Ampersand"
         ],
         "candidates": [
-          "amp.dev",
-          "amp26.amp.org",
           "ampcode.com",
           "cms.amptab.com",
           "cubecoders.com",
+          "en.wikipedia.org",
+          "secure.amp.com.au",
           "www.amp.com.au",
-          "www.amp.org",
           "www.ampfutures.com",
-          "www.sce.com",
+          "www.amppartners.org",
           "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AOL/AOL.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AOL",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.aol.com/",
-          "https://en.wikipedia.org/wiki/AOL",
-          "https://www.britannica.com/money/AOL",
           "https://mail.aol.com/",
-          "https://www.facebook.com/aol/",
-          "https://en.wikipedia.org/wiki/AOL_Mail",
           "https://login.aol.com/",
           "https://www.aol.com/homepage/",
           "https://login.aol.com/?lang=en-gb&intl=us",
-          "https://lite.aol.com/"
+          "https://www.aol.co.uk/",
+          "https://www.aol.de/",
+          "https://mail.aol.com/getmydata?result=0",
+          "https://lite.aol.com/",
+          "https://www.aol.ca/"
         ],
         "candidates": [
+          "aol.ca",
+          "aol.co.uk",
           "aol.com",
-          "en.wikipedia.org",
+          "aol.de",
           "lite.aol.com",
           "login.aol.com",
           "mail.aol.com",
+          "www.aol.ca",
+          "www.aol.co.uk",
           "www.aol.com",
-          "www.britannica.com",
-          "www.facebook.com"
+          "www.aol.de"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "APKCombo/APKCombo.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "APKCombo",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://apkcombo.com/%E2%81%A0",
-          "https://apk-combo.com/",
-          "https://github.com/apkcombo",
-          "https://alternativeto.net/software/apkcombo/?platform=android",
-          "https://alternativeto.net/software/apkcombo/",
-          "https://addons.mozilla.org/en-US/firefox/addon/direct-apk-downloader-2018/",
-          "https://www.apkmirror.com/",
+          "https://apkcombo.com/",
+          "https://apkcombo.com/downloader/",
           "https://apkcombo.com.br/",
-          "https://apkcombo.com/chrome/com.android.chrome/",
-          "https://github.com/apkcombo/apkcombo-vpn"
+          "https://apkcombo.com.br/category",
+          "https://github.com/apkcombo",
+          "https://www.apkmirror.com/",
+          "https://alternativeto.net/software/apkcombo/?platform=android"
         ],
         "candidates": [
-          "138.amazon-webview-v138-7204-rz000",
-          "addons.mozilla.org",
           "alternativeto.net",
-          "apk-combo.com",
           "apkcombo.com",
           "apkcombo.com.br",
           "github.com",
@@ -168966,171 +168956,152 @@
         "ownership_evidence": []
       },
       "ATTWatchTV/ATTWatchTV.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "ATTWatchTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.pornhub.com/",
-          "https://www.xnxx.com/",
-          "https://www.pornhub.com/video/search?search=porn",
-          "https://xhamster.com/",
-          "https://www.youporn.com/",
-          "https://xhamster.com/tags/porn",
-          "https://www.xvideos.com/home/en",
-          "https://www.xvideos.com/",
-          "https://www.its.porn/",
-          "https://tubepleasure.com/en/"
+          "https://www.lowes.com/",
+          "https://www.lowes.com/nl/diy-projects-and-ideas/calculators",
+          "https://www.lowes.com/pl/appliance-special-values/4294695738",
+          "https://talent.lowes.com/us/en/track-to-the-trades",
+          "https://talent.lowes.com/in/en/home",
+          "https://corporate.lowes.com/my-hr",
+          "https://corporate.lowes.com/who-we-are",
+          "https://serviceprovider.lowes.com/",
+          "https://www.lowes.com/store/PA-Warrington/0735",
+          "https://www.lowes.com/store/ny-camillus/2538"
         ],
         "candidates": [
-          "its.porn",
-          "pornhub.com",
-          "tubepleasure.com",
-          "www.its.porn",
-          "www.pornhub.com",
-          "www.xnxx.com",
-          "www.xvideos.com",
-          "www.youporn.com",
-          "xhamster.com",
-          "xnxx.com",
-          "xvideos.com"
+          "corporate.lowes.com",
+          "lowes.com",
+          "serviceprovider.lowes.com",
+          "talent.lowes.com",
+          "www.lowes.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Abema/Abema.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Abema",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://abema.tv/",
-          "https://en.wikipedia.org/wiki/Abema",
-          "https://www.abema-global.com/en",
           "https://abema.tv/video/genre/animation",
-          "https://abema.tv/now-on-air/abema-news",
-          "https://abema.tv/video/genre/drama",
-          "https://www.youtube.com/@prime_ABEMA",
-          "https://www.youtube.com/c/AbemaTV/videos",
-          "https://times.abema.tv/en",
-          "https://ja.wikipedia.org/wiki/ABEMA"
-        ],
-        "candidates": [
-          "abema.tv",
-          "en.wikipedia.org",
-          "ja.wikipedia.org",
-          "times.abema.tv",
-          "www.abema-global.com",
-          "www.youtube.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "AbemaTV/AbemaTV.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
-        "name": "AbemaTV",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://abema.tv/",
-          "https://zh.wikipedia.org/wiki/ABEMA",
           "https://www.abema-global.com/en",
-          "https://abematv.co.jp/",
-          "https://ja.wikipedia.org/wiki/ABEMA",
-          "https://www.abema-global.com/zh-TW",
-          "https://baike.baidu.com/item/ABEMA/67125271",
+          "https://zh.wikipedia.org/wiki/ABEMA",
           "https://en.wikipedia.org/wiki/Abema",
-          "https://apkpure.com/cn/abema%EF%BC%88%E3%82%A2%E3%83%99%E3%83%9E%EF%BC%89%E3%83%86%E3%83%AC%E3%83%93%E3%82%84%E3%82%A2%E3%83%8B%E3%83%A1%E7%AD%89%E3%81%AE%E5%8B%95%E7%94%BB%E9%85%8D%E4%BF%A1%E3%82%A2%E3%83%97%E3%83%AA/tv.abema",
-          "https://play.google.com/store/apps/details?id=tv.abema&hl=en-US"
+          "https://x.com/ABEMA",
+          "https://baike.baidu.com/item/ABEMA/67125271",
+          "https://ja.wikipedia.org/wiki/ABEMA",
+          "https://abema.tv/video/genre/drama",
+          "https://www.youtube.com/@prime_ABEMA"
         ],
         "candidates": [
           "abema.tv",
-          "abematv.co.jp",
-          "apkpure.com",
           "baike.baidu.com",
           "en.wikipedia.org",
           "ja.wikipedia.org",
-          "play.google.com",
           "www.abema-global.com",
+          "www.youtube.com",
+          "x.com",
           "zh.wikipedia.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
+      "AbemaTV/AbemaTV.yaml": {
+        "checked_at": "2026-12-03 14:24 UTC",
+        "name": "AbemaTV",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://unifiedportal-emp.epfindia.gov.in/epfo?accesscheck=/employer_home.php",
+          "https://unifiedportal-emp.epfindia.gov.in/publicPortal/no-auth/misReport/home/loadEstSearchHome",
+          "https://unifiedportal-emp.epfindia.gov.in/publicPortal/",
+          "https://unifiedportal-emp.epfindia.gov.in/publicPortal/no-auth/misReport/home/loadSearchTrrnHome",
+          "https://unifiedportal-emp.epfindia.gov.in/epfo/uanmember/viewRegistraton?_HDIV_STATE_=7-9-63E8511D6970C13304F52522FDF63FC0"
+        ],
+        "candidates": [
+          "unifiedportal-emp.epfindia.gov.in"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
       "AcFun/AcFun.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AcFun",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.acfun.cn/",
           "https://tv.yandex.com/search?text=Acfun&lr=21206",
-          "https://acfun.my/",
-          "https://www.acfun.cn/?lang=zh",
           "https://www.aacfun.cn/",
+          "https://acfun.my/",
+          "https://acfun.sh.cn/",
+          "https://ac-fun.hl.cn/",
           "https://www.acfanapp.cn/",
-          "https://www.acfunpl.com.cn/",
-          "https://www.aacfun.cloud/",
-          "https://m.acfun.hi.cn/",
-          "https://m.acfun.cn/"
+          "https://www.acfungf.cn/",
+          "https://m.acfun.cn/",
+          "https://www.aacfun.online/"
         ],
         "candidates": [
+          "ac-fun.hl.cn",
           "acfun.my",
+          "acfun.sh.cn",
+          "acfun.tv",
           "m.acfun.cn",
-          "m.acfun.hi.cn",
           "tv.yandex.com",
-          "www.aacfun.cloud",
           "www.aacfun.cn",
+          "www.aacfun.online",
           "www.acfanapp.cn",
           "www.acfun.cn",
-          "www.acfunpl.com.cn"
+          "www.acfungf.cn"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Accuweather/Accuweather.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Accuweather",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.accuweather.com/",
-          "https://wwwl.accuweather.com/",
-          "https://granite.accuweather.com/hosted/granite/index.asp",
-          "https://wwwl.accuweather.com/premium_login.php",
           "https://en.wikipedia.org/wiki/AccuWeather",
-          "https://www.accuweather.com/en/browse-locations",
-          "https://wwwl.accuweather.com/pro_login.php",
-          "https://www.facebook.com/AccuWeather/"
+          "https://www.facebook.com/AccuWeather/",
+          "https://www.youtube.com/accuweather",
+          "https://granite.accuweather.com/hosted/granite/index.asp",
+          "https://business.accuweather.com/"
         ],
         "candidates": [
           "accuweather.com",
+          "business.accuweather.com",
           "en.wikipedia.org",
           "granite.accuweather.com",
+          "wonders.download",
           "www.accuweather.com",
           "www.facebook.com",
-          "wwwa.accuweather.com",
-          "wwwl.accuweather.com"
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Acer/Acer.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Acer",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.acer.com/us-en/",
           "https://store.acer.com/en-us/",
+          "https://www.acer.com/us-en/laptops",
+          "https://en.m.wikipedia.org/wiki/Acer_Inc.",
+          "https://store.acer.com/en-us/sale",
           "https://www.acer.com/us-en/support/drivers-and-manuals",
-          "https://en.wikipedia.org/wiki/Acer_Inc.",
-          "https://store.acer.com/en-in/",
-          "https://community.acer.com/en",
+          "https://store.acer.com/en-us/laptops",
+          "https://www.acer.com/support/",
           "https://www.bestbuy.com/site/acer/acer-laptops/pcmcat1602772370014.c?id=pcmcat1602772370014",
-          "https://blog.acer.com/en",
-          "https://service.acer.com/chat/support/en/US/",
-          "https://www.acer.com/us-en/laptops"
+          "https://store.acer.com/en-us/homepage-featured-products"
         ],
         "candidates": [
-          "blog.acer.com",
-          "community.acer.com",
-          "en.wikipedia.org",
-          "service.acer.com",
+          "en.m.wikipedia.org",
           "store.acer.com",
           "www.acer.com",
           "www.bestbuy.com"
@@ -169139,160 +169110,172 @@
         "ownership_evidence": []
       },
       "Acplay/Acplay.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Acplay",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.datalounge.com/thread/36376608-what-was-your-first-car-",
-          "https://www.datalounge.com/thread/32890916-rfk-jr.-claims-cia-killed-jfk",
-          "https://www.datalounge.com/thread/35798717-the-increasingly-complex-billy-porter-%E2%80%9Ccabaret%E2%80%9D-controversy-explained"
+          "https://www.fastenal.com/",
+          "https://www.fastenal.com/locations/search?searchBy=city",
+          "https://www.fastenal.ca/fast/catalogs",
+          "https://beta.www.fastenal.com/fast/services-and-solutions",
+          "https://beta.www.fastenal.com/fast/services-and-solutions/industrial-services",
+          "https://en.wikipedia.org/wiki/Fastenal",
+          "https://careers.fastenal.com/",
+          "https://fastweb.stg.fastenal.com/APEX-Login/login.jsp",
+          "https://www.fastenal.com/locations",
+          "https://www.fastenal.com/logon/sign-in"
         ],
         "candidates": [
-          "www.datalounge.com"
+          "beta.www.fastenal.com",
+          "careers.fastenal.com",
+          "en.wikipedia.org",
+          "fastweb.stg.fastenal.com",
+          "stores.fastenal.com",
+          "www.fastenal.ca",
+          "www.fastenal.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Actalis/Actalis.yaml": {
-        "checked_at": "2026-11-17 06:19 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Actalis",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.zhihu.com/question/42052000",
-          "https://www.zhihu.com/question/348533063",
-          "https://www.zhihu.com/question/30167755",
-          "https://www.zhihu.com/question/23765832",
-          "https://www.zhihu.com/question/310088012",
-          "https://www.zhihu.com/question/25261569",
-          "https://www.zhihu.com/question/47607044",
-          "https://www.zhihu.com/question/347553093",
-          "https://www.zhihu.com/question/457016305",
-          "https://www.zhihu.com/question/413563083"
+          "https://www.actalis.com/",
+          "https://www.actalis.com/s-mime-certificates",
+          "https://www.lactalisusa.com/",
+          "https://guide.actalis.com/ssl/activation/installation",
+          "https://actylis.com/",
+          "https://guide.actalis.com/smime/documentation",
+          "https://extrassl.actalis.it/portal/uapub/doProcess?lang=en",
+          "https://actelis.com/",
+          "https://certimanager.actalis.com/portal/login?lang=en",
+          "https://extwebra.actalis.com/portal/?lang=en"
         ],
         "candidates": [
-          "bed.room",
-          "www.zhihu.com"
+          "actalis.com",
+          "actelis.com",
+          "actylis.com",
+          "certimanager.actalis.com",
+          "extrassl.actalis.it",
+          "extwebra.actalis.com",
+          "guide.actalis.com",
+          "www.actalis.com",
+          "www.lactalisusa.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AdColony/AdColony.yaml": {
-        "checked_at": "2026-11-17 20:25 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AdColony",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.hotels.com/",
-          "https://www.booking.com/hotel/index.html",
-          "https://www.booking.com/city/us/new-york.html",
-          "https://www.expedia.com/Hotels",
-          "https://www.trivago.com/",
-          "https://www.kayak.com/hotels",
-          "https://www.priceline.com/hotels",
-          "https://www.hotels.com/de1401516/hotels-boston-massachusetts/",
-          "https://www.marriott.com/default.mi",
-          "https://ca.hotels.com/"
+          "https://www.rnz.co.nz/news/regions/298890/why-did-the-kestrel-sink",
+          "https://www.rnz.co.nz/tags/Kestrel",
+          "https://www.newstalkzb.co.nz/news/emergency/historic-auckland-kestral-ferry-sinks/",
+          "https://www.nzherald.co.nz/nz/historic-auckland-ferry-the-kestrel-sinks/YL4MHQ3TZF2OOOSCXN5ZWEQGCQ/",
+          "https://www.fluidswitch.com/2016/03/18/new-zealand-maritime-icon-sinks-due-to-float-switch-alarm-failure/",
+          "https://www.inkl.com/news/kestrel-sinking-a-loss-for-auckland",
+          "https://www.nzherald.co.nz/nz/raw-historic-ferry-the-kestrel-sinks/6YCXR5CPKW2JTO5NLYLH2NHWCU/"
         ],
         "candidates": [
-          "booking.com",
-          "ca.hotels.com",
-          "hotels.com",
-          "trivago.com",
-          "www.booking.com",
-          "www.expedia.com",
-          "www.hotels.com",
-          "www.kayak.com",
-          "www.marriott.com",
-          "www.priceline.com",
-          "www.trivago.com"
+          "www.fluidswitch.com",
+          "www.inkl.com",
+          "www.newstalkzb.co.nz",
+          "www.nzherald.co.nz",
+          "www.rnz.co.nz"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AdGuardSDNSFilter/Direct/Direct.yaml": {
-        "checked_at": "2026-11-17 20:25 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Direct",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.directv.com/directv-login/",
           "https://www.directv.com/",
-          "https://www.merriam-webster.com/dictionary/direct",
-          "https://direct4b.com/signin",
-          "https://identity.directv.com/login/signin",
           "https://www.directauto.com/",
+          "https://www.merriam-webster.com/dictionary/direct",
+          "https://www.usdirect.com/packages",
           "https://www.directauto.com/welcome",
-          "https://www.directvonline.com/channels/",
-          "https://www.microsoft.com/en-US/download/details.aspx?id=35",
-          "https://www.usdirect.com/packages"
+          "https://www.allconnect.com/providers/directv",
+          "https://en.wikipedia.org/wiki/DirecTV",
+          "https://dictionary.cambridge.org/dictionary/english/direct",
+          "https://direct4b.com/signin"
         ],
         "candidates": [
+          "dictionary.cambridge.org",
           "direct4b.com",
-          "directv.com",
-          "identity.directv.com",
+          "en.wikipedia.org",
+          "www.allconnect.com",
           "www.directauto.com",
           "www.directv.com",
-          "www.directvonline.com",
           "www.merriam-webster.com",
-          "www.microsoft.com",
           "www.usdirect.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AddToAny/AddToAny.yaml": {
-        "checked_at": "2026-11-17 20:25 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "AddToAny",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://notebooklm.google.com/?authuser=3",
-          "https://notebooklm.google.com/notebook/868b6a38-5191-4756-84c0-e10fbe7bc259/artifact/f2658070-dba6-4784-9144-84db52811e20",
-          "https://notebooklm.google.com/notebook/51cb7013-3d9b-417c-9ff0-853d882e1320/artifact/58a2ff4f-62ec-4208-b478-a0cfc983dfde",
-          "https://notebooklm.google.com/notebook/9555fef4-1187-40cc-b955-023b204aa680/artifact/bdae2080-ece1-4e95-b20a-ade53208a3c4",
-          "https://notebooklm.google.com/notebook/86fe4dcc-892f-4aeb-8dfc-a59cb26b67f8/artifact/ee820421-8091-44a5-b12f-fcb90593a57f",
-          "https://notebooklm.google.com/notebook/cf0ce2c4-1f09-40a7-a424-e937571d224c/artifact/6c2608bd-cb54-4f2e-acec-d88961aa1b0d",
-          "https://notebooklm.google.com/notebook/52d2b880-b9b8-476f-9e19-64355f65c240/artifact/5d22d59b-ddc6-4099-928d-519844e2a12e",
-          "https://notebooklm.google.com/notebook/b26e7db4-8bad-474e-8131-6523f9bc58f8/artifact/bf9bad47-cf44-4298-a58f-e32b90a380e4",
-          "https://notebooklm.google.com/notebook/62897080-5719-48da-8a23-52868f34febb/artifact/c43397b6-2149-4dd2-8afd-edd9eba1c36f",
-          "https://notebooklm.google.com/notebook/02eed051-b142-4a76-9313-abb77f37fc4f/artifact/d3756b8b-996e-47bd-a535-497894926bf0"
+          "https://github.com/pionxzh/chatgpt-exporter",
+          "https://github.com/ai-shifu/ChatALL",
+          "https://www.reddit.com/r/AnarchyChess/comments/10ydnbb/i_placed_stockfish_white_against_chatgpt_black/",
+          "https://www.zhihu.com/question/2102508937723565758",
+          "https://www.reddit.com/r/ChatGPT/comments/14ryh15/card_declined_issue_while_renewing_chatgpt_plus/",
+          "https://www.zhihu.com/question/2100261640252006984",
+          "https://github.com/zhayujie/CowAgent",
+          "https://github.com/topics/openai-chatgpt",
+          "https://www.zhihu.com/question/2031417809914312562",
+          "https://github.com/bramses/chatgpt-md"
         ],
         "candidates": [
-          "notebooklm.google.com"
+          "github.com",
+          "www.reddit.com",
+          "www.zhihu.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Addthis/Addthis.yaml": {
-        "checked_at": "2026-11-17 20:25 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Addthis",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://people.com/nick-cannon-narcissistic-personality-disorder-diagnosis-need-help-exclusive-8753228",
-          "https://www.understandnarcissism.com/post/nick-cannon-s-candid-revelation-living-with-narcissistic-personality-disorder",
-          "https://www.blackenterprise.com/nick-cannon-opens-up-about-narcissistic-personality-disorder-diagnosis/",
-          "https://www.comingsoon.net/guides/features/1886729-nick-cannon-narcissistic-personality-disorder-what-is-npd",
-          "https://blavity.com/nick-cannon-reveals-narcissistic-personality-disorder-diagnosis",
-          "https://blackhealthmatters.com/nick-cannon-has-narcissistic-personality-disorder/",
-          "https://www.revolt.tv/article/nick-cannon-opens-up-about-his-narcissistic-personality-disorder",
-          "https://www.wcvb.com/article/nick-cannon-narcissistic-personality-disorder/63052500",
-          "https://www.buzzfeed.com/stephaniesoteriou/nick-cannon-on-narcissistic-personality-disorder-diagnosis",
-          "https://www.distractify.com/p/nick-cannon-diagnosis"
+          "https://en.wikipedia.org/wiki/AddThis",
+          "https://www-phx.addthis.com/",
+          "https://addthis.co/home/",
+          "https://sharethis.com/support/faq/how-to-migrate-from-addthis-to-sharethis/",
+          "https://www.youtube.com/@addthis",
+          "https://www.wocode.com/addthis-is-terminating-its-services-this-month-heres-what-you-need-to-know",
+          "https://sharethis.com/vs-addthis/",
+          "https://www.computerhope.com/jargon/a/addthis.htm",
+          "https://www.linkedin.com/company/addthis",
+          "https://www.addtoany.com/ext/addthis/"
         ],
         "candidates": [
-          "blackhealthmatters.com",
-          "blavity.com",
-          "people.com",
-          "www.blackenterprise.com",
-          "www.buzzfeed.com",
-          "www.comingsoon.net",
-          "www.distractify.com",
-          "www.revolt.tv",
-          "www.understandnarcissism.com",
-          "www.wcvb.com"
+          "addthis.co",
+          "addthis.com",
+          "en.wikipedia.org",
+          "sharethis.com",
+          "www-phx.addthis.com",
+          "www.addtoany.com",
+          "www.computerhope.com",
+          "www.linkedin.com",
+          "www.wocode.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Adidas/Adidas.yaml": {
-        "checked_at": "2026-11-17 20:25 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Adidas",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -169301,48 +169284,51 @@
           "https://en.wikipedia.org/wiki/Adidas",
           "https://www.adidas.co.uk/",
           "https://www.dickssportinggoods.com/s/brand-shop/adidas",
-          "https://www.amazon.com/adidas/s?k=adidas",
-          "https://www.adidas-group.com/en/",
+          "https://company.adidas.com/en",
           "https://www.adidas.ca/en",
-          "https://www.adidas.com/us/shoes",
-          "https://www.adidas.com/us/sale"
+          "https://www.adidas-group.com/en/",
+          "https://www.adidas.com.hk/en",
+          "https://www.adidas.co.th/en"
         ],
         "candidates": [
-          "amazon.com",
+          "company.adidas.com",
           "en.wikipedia.org",
           "www.adidas-group.com",
           "www.adidas.ca",
+          "www.adidas.co.th",
           "www.adidas.co.uk",
           "www.adidas.com",
-          "www.amazon.com",
+          "www.adidas.com.hk",
           "www.dickssportinggoods.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Adobe/Adobe.yaml": {
-        "checked_at": "2026-11-17 20:25 UTC",
+        "checked_at": "2026-12-03 14:24 UTC",
         "name": "Adobe",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.adobe.com/",
           "https://account.adobe.com/",
           "https://get.adobe.com/reader/",
-          "https://www.adobe.com/acrobat/pdf-reader.html",
           "https://acrobat.adobe.com/us/en/",
-          "https://account.adobe.com/security",
+          "https://www.adobe.com/creativecloud.html",
           "https://photoshop.adobe.com/?promoid=DZTGZS8L&mv=other&mv2=unav&lang=en",
-          "https://en.wikipedia.org/wiki/Adobe_Inc.",
-          "https://get.adobe.com/reader/enterprise/",
-          "https://helpx.adobe.com/account/individual/sign-in-and-security/sign-in-methods/sign-in-to-adobe-account.html"
+          "https://stock.adobe.com/",
+          "https://premiere.adobe.com/",
+          "https://helpx.adobe.com/support.html",
+          "https://aqua.adobe.com/"
         ],
         "candidates": [
           "account.adobe.com",
           "acrobat.adobe.com",
-          "en.wikipedia.org",
+          "aqua.adobe.com",
           "get.adobe.com",
           "helpx.adobe.com",
           "photoshop.adobe.com",
+          "premiere.adobe.com",
+          "stock.adobe.com",
           "www.adobe.com"
         ],
         "accepted": [],
