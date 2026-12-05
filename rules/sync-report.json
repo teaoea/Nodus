@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-04 12:46 UTC",
+  "date": "2026-12-05 05:50 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-04 12:46 UTC",
-    "next_index": 69,
+    "checked_at": "2026-12-05 05:50 UTC",
+    "next_index": 93,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -169979,83 +169979,85 @@
         "ownership_evidence": []
       },
       "AnandTech/AnandTech.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AnandTech",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://forums.anandtech.com/",
-          "https://en.wikipedia.org/wiki/AnandTech",
-          "https://arstechnica.com/gadgets/2024/08/anandtech-mainstay-of-computer-hardware-reviews-closes-after-27-years/",
-          "https://en.wikipedia.org/wiki/Anand_Lal_Shimpi",
-          "https://www.techpowerup.com/326107/anandtech-shuts-down-an-icon-of-tech-news-and-reviews-rides-into-the-sunset",
-          "https://www.tomshardware.com/",
-          "https://forums.anandtech.com/forums/politics-and-news.24/",
-          "https://www.theverge.com/2024/8/30/24232171/anandtech-tech-journalism-hardware",
-          "https://www.techspot.com/news/108967-anandtech-27-year-archive-has-vanished-but-someone.html"
+          "https://thelandinginrenton.com/pages/directions/",
+          "https://thelandinginrenton.com/pages/location/",
+          "https://moovitapp.com/index/en/public_transit-The_Landing_In_Renton-Seattle_Tacoma_Bellevue_WA-site_12279447-522",
+          "https://kingcounty.gov/en/dept/metro/routes-and-service/schedules-and-maps/boarding-maps/renton-transit-center",
+          "https://transitapp.com/en/region/seattle/metro-transit/rapidride-f",
+          "https://www.communitytransit.org/maps-and-schedules/maps-and-schedules-by-route",
+          "https://transitapp.com/en/region/seattle/metro-transit/bus-160",
+          "https://maps.google.com/",
+          "https://kingcounty.gov/en/dept/metro/routes-and-service/schedules-and-maps",
+          "https://rideschedules.com/f-line-king-county-metro-bus-5406.html"
         ],
         "candidates": [
-          "arstechnica.com",
-          "en.wikipedia.org",
-          "forums.anandtech.com",
-          "it.anandtech.com",
-          "www.techpowerup.com",
-          "www.techspot.com",
-          "www.theverge.com",
-          "www.tomshardware.com"
+          "kingcounty.gov",
+          "maps.google.com",
+          "moovitapp.com",
+          "rideschedules.com",
+          "thelandinginrenton.com",
+          "transitapp.com",
+          "www.communitytransit.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Android/Android.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Android",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.android.com/",
-          "https://en.m.wikipedia.org/wiki/Android_(operating_system)",
-          "https://www.android.com/intl/en_in/",
-          "https://developer.android.com/",
+          "https://en.wikipedia.org/wiki/Android_(operating_system)",
           "https://developer.android.com/studio",
+          "https://www.android.com/phones/",
+          "https://play.google.com/",
+          "https://developer.android.com/",
           "https://www.androidcentral.com/apps-software/android-os/android-17-is-finally-here",
-          "https://www.androidcentral.com/",
-          "https://en.m.wikipedia.org/wiki/Android_version_history",
-          "https://www.androidauthority.com/what-is-android-328076/",
-          "https://support.google.com/android/?hl=en"
+          "https://en.wikipedia.org/wiki/Android",
+          "https://support.google.com/android/?hl=en",
+          "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/"
         ],
         "candidates": [
+          "blog.google",
           "developer.android.com",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
+          "play.google.com",
           "support.google.com",
           "www.android.com",
-          "www.androidauthority.com",
           "www.androidcentral.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Anime/Anime.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Anime",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.anime-planet.com/anime/watch-online/",
           "https://www.crunchyroll.com/videos/popular",
           "https://www.anime.com/shows",
-          "https://www.aniwatchtv.com/",
+          "https://en.m.wikipedia.org/wiki/Anime",
           "https://www.hidive.com/home",
-          "https://en.wikipedia.org/wiki/Anime",
-          "https://www.1234anime.com/",
-          "https://anihub.cc/",
           "https://www.anime-planet.com/anime/all",
-          "https://tubitv.com/category/anime"
+          "https://tubitv.com/category/anime",
+          "https://watch.plex.tv/on-demand/category/anime",
+          "https://www.aniwatchtv.com/",
+          "https://www.anisearch.com/anime/streams"
         ],
         "candidates": [
-          "anihub.cc",
-          "en.wikipedia.org",
+          "anisearch.com",
+          "en.m.wikipedia.org",
           "tubitv.com",
-          "www.1234anime.com",
+          "watch.plex.tv",
           "www.anime-planet.com",
           "www.anime.com",
+          "www.anisearch.com",
           "www.aniwatchtv.com",
           "www.crunchyroll.com",
           "www.hidive.com"
@@ -170064,112 +170066,113 @@
         "ownership_evidence": []
       },
       "Anjuke/Anjuke.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Anjuke",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.anjuke.com/",
-          "https://anjuke.com/sy-city.html?from=HomePage_City",
-          "https://hf.anjuke.com/",
-          "https://km.anjuke.com/",
-          "https://vip.anjuke.com/portal/login?type=2",
-          "https://cz.anjuke.com/",
-          "https://zhengzhou.anjuke.com/",
-          "https://m.anjuke.com/sz/",
-          "https://m.anjuke.com/"
+          "https://en.wikipedia.org/wiki/Disturbia_(song)",
+          "https://www.youtube.com/watch?v=E1mU6h4Xdxc",
+          "https://www.youtube.com/watch?v=IijQkeXl3nc",
+          "https://genius.com/Rihanna-disturbia-lyrics",
+          "https://music.youtube.com/watch?v=eRcLxQocTfY",
+          "https://www.azlyrics.com/lyrics/rihanna/disturbia.html",
+          "https://soundcloud.com/rihanna/disturbia",
+          "https://genius.com/albums/Rihanna/Disturbia",
+          "https://explainsong.com/songs/rihanna-disturbia.html",
+          "https://www.imdb.com/title/tt6723088/"
         ],
         "candidates": [
-          "58.com",
-          "58ganji.com",
-          "anjuke.brand.anjuke.com",
-          "anjuke.com",
-          "cz.anjuke.com",
-          "hf.anjuke.com",
-          "km.anjuke.com",
-          "m.anjuke.com",
-          "vip.anjuke.com",
-          "www.anjuke.com",
-          "zhengzhou.anjuke.com"
+          "azlyrics.com",
+          "en.wikipedia.org",
+          "explainsong.com",
+          "genius.com",
+          "music.youtube.com",
+          "smarturl.it",
+          "soundcloud.com",
+          "www.azlyrics.com",
+          "www.imdb.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Anonv/Anonv.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Anonv",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us/",
-          "https://www.microsoft.com/",
-          "https://account.microsoft.com/account",
-          "https://apps.microsoft.com/",
-          "https://myaccount.microsoft.com/login",
-          "https://myaccount.microsoft.com/",
-          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-          "https://en.wikipedia.org/wiki/Microsoft",
-          "https://m365.cloud.microsoft/",
-          "https://account.microsoft.com/account-checkup"
+          "https://www.netflix.com",
+          "https://stackoverflow.com/questions/35853908/how-to-set-custom-jackson-objectmapper-with-spring-cloud-netflix-feign",
+          "https://stackoverflow.com/questions/46884362/what-are-the-advantages-and-disadvantages-of-using-feign-over-resttemplate",
+          "https://stackoverflow.com/questions/42845084/cannot-find-discoveryclient-bean-error-in-spring-boot",
+          "https://stackoverflow.com/questions/41401009/load-balancer-does-not-have-available-server-for-client",
+          "https://stackoverflow.com/questions/63175756/how-does-netflix-prevent-users-from-taking-screenshots-of-chrome-browser",
+          "https://stackoverflow.com/questions/46131196/com-netflix-discovery-shared-transport-transportexception-cannot-execute-reques",
+          "https://stackoverflow.com/questions/32337821/replicate-netflix-login-and-generate-cookie",
+          "https://stackoverflow.com/questions/51368809/eureka-client-exception-com-netflix-discovery-shared-transport-transportexceptio",
+          "https://stackoverflow.com/questions/18217559/launching-android-netflix-app-and-passing-video-id"
         ],
         "candidates": [
-          "account.microsoft.com",
-          "apps.microsoft.com",
-          "en.wikipedia.org",
-          "m365.cloud.microsoft",
-          "myaccount.microsoft.com",
-          "support.microsoft.com",
-          "www.microsoft.com"
+          "application.yml",
+          "com.netflix.discovery.discoveryclient",
+          "com.netflix.discovery.shared.transport",
+          "com.netflix.discovery.shared.transport.transportexception",
+          "org.springframework.cloud.client.discovery.discoveryclient",
+          "stackoverflow.com",
+          "www.netflix.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Anthropic/Anthropic.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Anthropic",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.anthropic.com/",
-          "https://baike.baidu.com/item/Anthropic/62639515",
-          "https://zh.wikipedia.org/wiki/Anthropic",
-          "https://claude.com/",
           "https://en.wikipedia.org/wiki/Anthropic",
-          "https://www.anthropic.com/company",
-          "https://portal.anthropic.com/login",
-          "https://baike.baidu.com/item/%E8%BE%BE%E9%87%8C%E5%A5%A5%C2%B7%E9%98%BF%E8%8E%AB%E8%BF%AA/63446539",
-          "https://zhuanlan.zhihu.com/p/13568558856",
-          "https://cn.nytimes.com/business/20261027/anthropic-going-public-stakes/"
+          "https://claude.com/",
+          "https://www.anthropic.com/news",
+          "https://www.zacks.com/featured-articles/761/anthropic-ipo",
+          "https://www.fool.com/investing/2026/11/27/prediction-this-will-be-anthropic-s-stock-price-by-the-end-of-2026/",
+          "https://finance.yahoo.com/quote/ANTH.PVT/",
+          "https://stockanalysis.com/stocks/ant/",
+          "https://claude.ai/",
+          "https://en.wikipedia.org/wiki/Anthropic%E2%80%93United_States_Department_of_Defense_dispute"
         ],
         "candidates": [
-          "baike.baidu.com",
+          "claude.ai",
           "claude.com",
-          "cn.nytimes.com",
           "en.wikipedia.org",
-          "portal.anthropic.com",
+          "finance.yahoo.com",
+          "stockanalysis.com",
           "www.anthropic.com",
-          "zh.wikipedia.org",
-          "zhuanlan.zhihu.com"
+          "www.fool.com",
+          "www.zacks.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Antutu/Antutu.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Antutu",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.antutu.com/web",
           "https://www.antutu.com/web/ranking",
-          "https://www.kimovil.com/pt/melhores-celulares-antutu",
           "https://en.wikipedia.org/wiki/AnTuTu",
-          "https://antuscore.com/",
           "https://nanoreview.net/en/phone-list/antutu-rating",
+          "https://antuscore.com/",
+          "https://www.kimovil.com/en/best-smartphones-antutu",
           "https://www.antutu.com/web/download",
           "https://www.antutu.com/",
-          "https://www.antutu.com/web/pt",
-          "https://www.antutu.com/download"
+          "https://www.antutu.com/download",
+          "https://www.antutu.com/ranking"
         ],
         "candidates": [
           "antuscore.com",
           "en.wikipedia.org",
+          "kimovil.com",
           "nanoreview.net",
           "www.antutu.com",
           "www.kimovil.com"
@@ -170178,26 +170181,27 @@
         "ownership_evidence": []
       },
       "Apifox/Apifox.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Apifox",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://apifox.com/",
-          "https://app.apifox.com/main",
-          "https://docs.apifox.com/download",
-          "https://docs.apifox.com/apifox-mcp-server",
-          "https://app.apifox.com/user/login",
+          "https://docs.apifox.com/download/",
           "https://apifox.com/api-design/",
-          "https://github.com/apifox",
           "https://apifox.aiproducthub.cn/",
-          "https://apidog.com/",
-          "https://github.com/apifox/apifox"
+          "https://app.apifox.com/user/login",
+          "https://blog.csdn.net/m0_66929468/article/details/169268508",
+          "https://blog.csdn.net/m0_74907886/article/details/149811716",
+          "https://docs.apifox.com/",
+          "https://developer.aliyun.com/article/1754311",
+          "https://github.com/apifox"
         ],
         "candidates": [
-          "apidog.com",
           "apifox.aiproducthub.cn",
           "apifox.com",
           "app.apifox.com",
+          "blog.csdn.net",
+          "developer.aliyun.com",
           "docs.apifox.com",
           "github.com"
         ],
@@ -170205,45 +170209,48 @@
         "ownership_evidence": []
       },
       "Apkpure/Apkpure.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Apkpure",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://apkpure.com/",
           "https://apkpure.com/apkpure/com.apkpure.aegon",
           "https://apkpure.net/apkpure/com.apkpure.aegon",
-          "https://apkpure.en.uptodown.com/android",
           "https://apkpure.net/",
+          "https://apkpure.en.uptodown.com/android",
+          "https://m.apkpure.com/category",
           "https://apkpure.en.softonic.com/android"
         ],
         "candidates": [
           "apkpure.com",
           "apkpure.en.softonic.com",
           "apkpure.en.uptodown.com",
-          "apkpure.net"
+          "apkpure.net",
+          "m.apkpure.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AppLovin/AppLovin.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppLovin",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.applovin.com/",
-          "https://en.wikipedia.org/wiki/AppLovin",
+          "https://en.m.wikipedia.org/wiki/AppLovin",
           "https://finance.yahoo.com/quote/APP/",
           "https://max.applovin.com/login",
-          "https://support.applovin.com/en/growth/introduction/creating-an-account",
+          "https://www.applovin.com/en/blog/applovin-business-model",
           "https://ads.applovin.com/auth/signin",
           "https://support.applovin.com/en",
-          "https://www.applovin.com/en/blog/applovin-business-model",
-          "https://finance.yahoo.com/quote/APP/news/",
-          "https://investors.applovin.com/overview/default.aspx"
+          "https://max.applovin.com/signup",
+          "https://investors.applovin.com/",
+          "https://de.wikipedia.org/wiki/AppLovin"
         ],
         "candidates": [
           "ads.applovin.com",
-          "en.wikipedia.org",
+          "de.wikipedia.org",
+          "en.m.wikipedia.org",
           "finance.yahoo.com",
           "investors.applovin.com",
           "max.applovin.com",
@@ -170254,26 +170261,28 @@
         "ownership_evidence": []
       },
       "AppStore/AppStore.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppStore",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.apple.com/app-store/",
           "https://apps.apple.com/us/iphone/search",
-          "https://play.google.com/store/apps?hl=en-us",
-          "https://www.amazon.com/b?node=77179530011",
           "https://apps.apple.com/us/iphone/apps",
-          "https://play.google.com/store/apps/developer?id=App+Store.&hl=en-US",
-          "https://www.amazon.com/appstore/s?k=appstore",
+          "https://play.google.com/store/apps?hl=en-us",
           "https://www.apple.com/store",
+          "https://appstoreconnect.apple.com/",
+          "https://www.amazon.com/appstore/s?k=appstore",
+          "https://apps.microsoft.com/",
           "https://developer.apple.com/app-store/",
-          "https://apps.microsoft.com/home?hl=en-US&gl=US"
+          "https://en.wikipedia.org/wiki/App_Store_(Apple)"
         ],
         "candidates": [
           "amazon.com",
           "apps.apple.com",
           "apps.microsoft.com",
+          "appstoreconnect.apple.com",
           "developer.apple.com",
+          "en.wikipedia.org",
           "play.google.com",
           "www.amazon.com",
           "www.apple.com"
@@ -170282,7 +170291,7 @@
         "ownership_evidence": []
       },
       "Apple/Apple.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Apple",
         "status": "checked",
         "sources": [
@@ -170290,21 +170299,21 @@
           "https://www.apple.com/store",
           "https://account.apple.com/",
           "https://asw.apple.com/home",
-          "https://www.icloud.com/",
-          "https://account.apple.com/sign-in",
-          "https://music.apple.com/us/new",
+          "https://tv.apple.com/",
           "https://support.apple.com/",
-          "https://support.apple.com/en-us/111001",
-          "https://tv.apple.com/"
+          "https://account.apple.com/account",
+          "https://music.apple.com/us/new",
+          "https://en.wikipedia.org/wiki/Apple_Inc.",
+          "https://support.apple.com/en-us/111001"
         ],
         "candidates": [
           "account.apple.com",
           "asw.apple.com",
+          "en.wikipedia.org",
           "music.apple.com",
           "support.apple.com",
           "tv.apple.com",
-          "www.apple.com",
-          "www.icloud.com"
+          "www.apple.com"
         ],
         "accepted": [
           "account.apple.com",
@@ -170319,303 +170328,309 @@
         ]
       },
       "AppleDaily/AppleDaily.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppleDaily",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.paypal-community.com/t5/Payments-Archives/Payments-from-Venmo-to-PayPal/td-p/1983189",
-          "https://www.paypal-community.com/t5/Advantage-Program-Suggestions/legacy/td-p/416415",
-          "https://www.paypal-community.com/t5/C%C3%B3mo-abrir-una-cuenta/Nombre-Secundario/td-p/443125",
-          "https://www.paypal-community.com/t5/About-Products/PayPal-Here-Questions-and-Troubleshooting/td-p/488886/page/44",
-          "https://www.paypal-community.com/t5/Les-Archives/Pr%C3%A9l%C3%A8vement-inconnu-et-fr%C3%A9quent/td-p/715275",
-          "https://www.paypal-community.com/t5/Disputes-and-claims-Archive/Chargeback-for-a-monthly-subscription/td-p/309428",
-          "https://www.paypal-community.com/t5/Les-Archives/Annulation-d-autorisation-de-paiement/td-p/267834",
-          "https://www.paypal-community.com/t5/Restrictions-et-v%C3%A9rifications/Changement-de-nom-et-de-pr%C3%A9nom/td-p/1529919",
-          "https://www.paypal-community.com/t5/Selling-on-eBay/Granting-a-partial-refund-during-a-dispute/td-p/330276",
-          "https://www.paypal-community.com/t5/Apresente-se/Inserir-novo-numero-de-celular-dos-EUA/td-p/1447124"
+          "https://www.sarkariresult.com/",
+          "https://www.sarkariexam.com/",
+          "https://www.sarkariresult.com/latestjob/",
+          "https://sarkarialert.net/",
+          "https://www.sarkariresult.app/",
+          "https://www.sarkariresult.co/",
+          "https://sarkariresult.cool/"
         ],
         "candidates": [
-          "grailed.com",
-          "www.paypal-community.com"
+          "sarkarialert.net",
+          "sarkariresult.app",
+          "sarkariresult.com",
+          "sarkariresult.cool",
+          "www.sarkariexam.com",
+          "www.sarkariresult.app",
+          "www.sarkariresult.co",
+          "www.sarkariresult.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AppleDev/AppleDev.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppleDev",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://blog.adeccousa.com/ceo-one-month-boosted-confidence/20150715_154248/",
-          "https://blog.adeccousa.com/meet-our-summer-2018-interns/rodney-josue-escobar/",
-          "https://www.adeccousa.com/es-es/job/material-handler-memphis-tenesi/?ID=US_EN_99_020070_2317623",
-          "https://www.adeccousa.com/es-es/jobs/job-search/cat-industrial-manufactura-cat-call-center-customer-service-cat-operaciones-comerciales-y-gerencia-cat-centro-de-llamadas-y-servicio-al-cliente-c-columbus/?cityfacet=Charlotte%7CWilliamsville%7C",
-          "https://blog.adeccousa.com/2015-street-day-success/",
-          "https://www.adeccousa.com/es-es/jobs/job-search/cat-tecnolog%C3%ADas-de-la-informaci%C3%B3n-cat-business-operations-and-management-cat-ingenieria-cat-legal-cat-ingenieria-c-jayuya/",
-          "https://www.adeccousa.com/es-es/jobs/job-search/cat-oficinista-clerical-y-administrativo-cat-information-technology-cat-industrial-manufactura-c-barceloneta/?cityfacet=Branchburg%7CTwinsburg%7CCrozet%7CParsippany%7C",
-          "https://www.adeccousa.com/es-es/jobs/job-search/cat-tecnolog%C3%ADas-de-la-informaci%C3%B3n-cat-business-operations-and-management-cat-mercadeo-y-creativo-cat-ventas-al-por-menor-c-winchester/",
-          "https://www.adeccousa.com/es-es/jobs/job-search/cat-industrial-manufactura-cat-industrial-manufacturing-cat-ingenieria-cat-ingenieria-cat-contabilidad-finanzas-cat-operaciones-comerciales-y-gerencia-cat-contabilidad-finanzas-c-templeton/?cityfacet=Globe%7C",
-          "https://www.adeccousa.com/es-es/jobs/job-search/cat-oficinista-clerical-y-administrativo-cat-medical-science-cat-industrial-manufactura-cat-industrial-manufactura-c-arlington/?cityfacet=Bohemia%7CBrandywine%7C"
+          "https://www.webmd.com/drugs/butenafine-topical-lotrimin-ultra",
+          "https://www.drugs.com/mtm/butenafine-topical.html",
+          "https://en.wikipedia.org/wiki/Butenafine",
+          "https://www.nbinno.com/article/active-pharmaceutical-ingredients-apis/comparing-antifungal-treatments-butenafine-hydrochloride-vs-other-options",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9781035/",
+          "https://www.mayoclinic.org/drugs-supplements/butenafine-topical-route/description/drg-20062392",
+          "https://www.goodrx.com/butenafine/what-is"
         ],
         "candidates": [
-          "blog.adeccousa.com",
-          "www.adeccousa.com"
+          "drugs.com",
+          "en.wikipedia.org",
+          "pmc.ncbi.nlm.nih.gov",
+          "www.drugs.com",
+          "www.goodrx.com",
+          "www.mayoclinic.org",
+          "www.nbinno.com",
+          "www.webmd.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AppleFirmware/AppleFirmware.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppleFirmware",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.oranum.com/en/",
-          "https://www.oranum.com/en/auth/login",
-          "https://about.oranum.com/",
-          "https://broadcaster.oranum.com/login",
-          "https://oraside.com/",
-          "https://about.oranum.com/intro1",
-          "https://tarot.oranum.com/",
-          "https://broadcaster.oranum.com/",
-          "https://love.oranum.com/",
-          "https://cam.oranum.com/"
+          "https://www.webmd.com/drugs/butenafine-topical-lotrimin-ultra",
+          "https://www.drugs.com/mtm/butenafine-topical.html",
+          "https://en.wikipedia.org/wiki/Butenafine",
+          "https://www.nbinno.com/article/active-pharmaceutical-ingredients-apis/comparing-antifungal-treatments-butenafine-hydrochloride-vs-other-options",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9781035/",
+          "https://www.mayoclinic.org/drugs-supplements/butenafine-topical-route/description/drg-20062392",
+          "https://www.goodrx.com/butenafine/what-is"
         ],
         "candidates": [
-          "about.oranum.com",
-          "broadcaster.oranum.com",
-          "cam.oranum.com",
-          "love.oranum.com",
-          "oranum.com",
-          "oraside.com",
-          "tarot.oranum.com",
-          "www.oranum.com"
+          "drugs.com",
+          "en.wikipedia.org",
+          "pmc.ncbi.nlm.nih.gov",
+          "www.drugs.com",
+          "www.goodrx.com",
+          "www.mayoclinic.org",
+          "www.nbinno.com",
+          "www.webmd.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AppleHardware/AppleHardware.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppleHardware",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.wikipedia.org/wiki/Colorado_Rockies",
-          "https://www.mlb.com/rockies",
-          "https://www.mlb.com/rockies/roster/",
-          "https://www.baseball-reference.com/teams/COL/index.shtml",
-          "https://en.wikipedia.org/wiki/History_of_the_Colorado_Rockies",
-          "https://www.espn.com/mlb/team/_/name/col/colorado-rockies",
-          "https://www.baseball-reference.com/teams/COL/2026.shtml"
+          "https://en.m.wikipedia.org/wiki/Mike_Waltz",
+          "https://usun.usmission.gov/ambassador-michael-waltz/",
+          "https://simple.wikipedia.org/wiki/Mike_Waltz",
+          "https://www.britannica.com/biography/Mike-Waltz",
+          "https://www.politico.com/news/magazine/2025/05/18/mike-waltz-firing-signalgate-history-00355605",
+          "https://x.com/michaelgwaltz",
+          "https://abcnews.com/Politics/america-mike-waltz-cuban-delegation-shouting-match/story?id=137618594",
+          "https://www.politico.com/news/magazine/2026/09/19/mike-waltz-trump-un-ambition-01083731",
+          "https://thehill.com/policy/defense/4986351-trump-waltz-national-security/",
+          "https://es.m.wikipedia.org/wiki/Michael_Waltz"
         ],
         "candidates": [
-          "baseball-reference.com",
-          "en.wikipedia.org",
-          "mlb.com",
-          "www.baseball-reference.com",
-          "www.espn.com",
-          "www.mlb.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "AppleID/AppleID.yaml": {
-        "checked_at": "2026-11-18 05:44 UTC",
-        "name": "AppleID",
-        "status": "checked",
-        "sources": [
-          "https://appleid.apple.com/",
-          "https://account.apple.com/account",
-          "https://www.icloud.com/",
-          "https://support.apple.com/en-us/111001",
-          "https://asw.apple.com/home",
-          "https://support.apple.com/apple-account",
-          "https://iforgot.apple.com/"
-        ],
-        "candidates": [
-          "account.apple.com",
-          "appleid.apple.com",
-          "asw.apple.com",
-          "iforgot.apple.com",
-          "support.apple.com",
-          "www.icloud.com"
-        ],
-        "accepted": [
-          "account.apple.com"
-        ],
-        "ownership_evidence": [
-          "https://support.apple.com/en-ca/109353"
-        ]
-      },
-      "AppleMail/AppleMail.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "AppleMail",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://finance.yahoo.com/quote/IBM/",
-          "https://stockanalysis.com/stocks/ibm/",
-          "https://www.google.com/finance/beta/quote/IBM:NYSE",
-          "https://www.google.com/finance/quote/IBM:NYSE?hl=en",
-          "https://stockanalysis.com/stocks/ibm/history/",
-          "https://www.marketwatch.com/investing/stock/ibm",
-          "https://www.investing.com/equities/ibm",
-          "https://finance.yahoo.com/quote/IBM/history/",
-          "https://www.marketbeat.com/stocks/NYSE/IBM/",
-          "https://markets.businessinsider.com/stocks/ibm-stock"
-        ],
-        "candidates": [
-          "finance.yahoo.com",
-          "investing.com",
-          "markets.businessinsider.com",
-          "stockanalysis.com",
-          "www.google.com",
-          "www.investing.com",
-          "www.marketbeat.com",
-          "www.marketwatch.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "AppleMedia/AppleMedia.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "AppleMedia",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.kroger.com/savings/cl/coupons/",
-          "https://www.kroger.com/hc/help/faqs/ways-to-save/coupons",
-          "https://kroger.softcoin.com/programs/kroger/dcp/?banner=Kroger&origin=yt&assettag=ATHSFTBL25&filtertag=FTBLHSFTBL25",
-          "https://krogerweekly.com/kroger-digital-coupons/",
-          "https://windowsreport.com/how-to-get-kroger-digital-coupons/",
-          "https://kroger.softcoin.com/programs/kroger/fb/",
-          "https://www.wcpo.com/money/consumer/dont-waste-your-money/how-to-use-kroger-digital-coupons-a-step-by-step-guide-for-shoppers",
-          "https://www.krogerkrazy.com/digital-coupons-kroger/",
-          "https://www.ilovefreebies.com/kroger-digital-coupons/",
-          "https://www.youtube.com/watch?v=PlsjD7MaYKc"
-        ],
-        "candidates": [
-          "kroger.com",
-          "kroger.softcoin.com",
-          "krogerweekly.com",
-          "windowsreport.com",
-          "www.ilovefreebies.com",
-          "www.kroger.com",
-          "www.krogerkrazy.com",
-          "www.wcpo.com",
-          "www.youtube.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "AppleMusic/AppleMusic.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "AppleMusic",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://music.apple.com/us/new",
-          "https://music.apple.com/us/login",
-          "https://www.apple.com/apple-music/",
-          "https://replay.music.apple.com/",
-          "https://music.apple.com/us/artist/login/439834157",
-          "https://music.apple.com/cn/new",
-          "https://apps.microsoft.com/detail/9pfhdd62mxs1",
-          "https://music.apple.com/us/search",
-          "https://www.apple.com.cn/apple-music/",
-          "https://www.apple.com/uk/apple-music/"
-        ],
-        "candidates": [
-          "apps.microsoft.com",
-          "music.apple.com",
-          "replay.music.apple.com",
-          "www.apple.com",
-          "www.apple.com.cn"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "AppleNews/AppleNews.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "AppleNews",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.apple.com/apple-news/",
-          "https://news.apple.com/magazines",
-          "https://www.apple.com/apple-news/publications/",
-          "https://news.apple.com/TqT-jfrI0QXaYqGoz68HYeQ",
-          "https://x.com/AppleNews",
-          "https://apps.apple.com/us/app/apple-news/id1066498020",
-          "https://www.macrumors.com/",
-          "https://9to5mac.com/",
-          "https://www.macworld.com/apple/news",
-          "https://offers.applenews.apple/en-us/three-month-offer-enca"
-        ],
-        "candidates": [
-          "9to5mac.com",
-          "apps.apple.com",
-          "news.apple.com",
-          "offers.applenews.apple",
-          "www.apple.com",
-          "www.macrumors.com",
-          "www.macworld.com",
+          "abcnews.com",
+          "en.m.wikipedia.org",
+          "es.m.wikipedia.org",
+          "on.wsj.com",
+          "simple.wikipedia.org",
+          "thehill.com",
+          "usun.usmission.gov",
+          "www.britannica.com",
+          "www.politico.com",
           "x.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
+      "AppleID/AppleID.yaml": {
+        "checked_at": "2026-12-05 05:50 UTC",
+        "name": "AppleID",
+        "status": "checked",
+        "sources": [
+          "https://appleid.apple.com/",
+          "https://support.apple.com/en-us/111001",
+          "https://support.apple.com/apple-account",
+          "https://asw.apple.com/home",
+          "https://iforgot.apple.com/",
+          "https://www.icloud.com/",
+          "https://www.apple.com/",
+          "https://appleid.apple.com/cn/",
+          "https://baseline.apple.com/sessions/new",
+          "https://idmsa.apple.com/appleauth/signout"
+        ],
+        "candidates": [
+          "appleid.apple.com",
+          "asw.apple.com",
+          "baseline.apple.com",
+          "idmsa.apple.com",
+          "iforgot.apple.com",
+          "support.apple.com",
+          "www.apple.com",
+          "www.icloud.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": [
+          "https://support.apple.com/en-ca/109353"
+        ]
+      },
+      "AppleMail/AppleMail.yaml": {
+        "checked_at": "2026-12-05 05:50 UTC",
+        "name": "AppleMail",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.icloud.com/mail",
+          "https://account.apple.com/sign-in",
+          "https://www.icloud.com/",
+          "https://asw.apple.com/home",
+          "https://support.apple.com/mail",
+          "https://en.m.wikipedia.org/wiki/Apple_Mail",
+          "https://support.apple.com/en-us/111001",
+          "https://account.apple.com/",
+          "https://apps.apple.com/us/app/mail/id1108187098",
+          "https://www.apple.com/icloud/"
+        ],
+        "candidates": [
+          "account.apple.com",
+          "apps.apple.com",
+          "asw.apple.com",
+          "en.m.wikipedia.org",
+          "icloud.com",
+          "support.apple.com",
+          "www.apple.com",
+          "www.icloud.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "AppleMedia/AppleMedia.yaml": {
+        "checked_at": "2026-12-05 05:50 UTC",
+        "name": "AppleMedia",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://nam.powerbi.microsoft.com/de-ch/blog/7-12-webinar-text-analysis-in-power-bi-with-cognitive-services-with-leila-etaati/",
+          "https://australia.powerbi.microsoft.com/en-us/blog/analyze-your-personal-activity-in-microsoft-teams-with-power-bi/",
+          "https://nam.powerbi.microsoft.com/zh-tw/blog/r-in-pbie/",
+          "https://mea.powerbi.microsoft.com/zh-tw/blog/power-bi-gateways-march-update/?cdn=disable",
+          "https://mea.powerbi.microsoft.com/zh-cn/blog/visual-awesomeness-unlocked-waffle-chart/",
+          "https://australia.powerbi.microsoft.com/zh-tw/blog/where-do-turkeys-come-from-let-s-find-out-using-power-bi/",
+          "https://powerbi.microsoft.com/ja-jp/blog/better-insights-into-your-zendesk-customer-support-with-power-bi/?cdn=disable",
+          "https://powerbi.microsoft.com/tr-tr/guidedtour/power-platform/power-bi-and-modern-workplace/5/1",
+          "https://nam.powerbi.microsoft.com/zh-tw/blog/quickly-create-infographics-with-the-infographic-designer-custom-visual-for-power-bi/",
+          "https://powerbi.microsoft.com/en-us/guided-learning/%C2%A0"
+        ],
+        "candidates": [
+          "australia.powerbi.microsoft.com",
+          "mea.powerbi.microsoft.com",
+          "nam.powerbi.microsoft.com",
+          "powerbi.microsoft.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "AppleMusic/AppleMusic.yaml": {
+        "checked_at": "2026-12-05 05:50 UTC",
+        "name": "AppleMusic",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://music.apple.com/us/new",
+          "https://www.apple.com/apple-music/",
+          "https://music.apple.com/ca/login",
+          "https://music.apple.com/mx/new",
+          "https://music.apple.com/us/artist/login/439834157",
+          "https://music.apple.com/cn/new",
+          "https://music.apple.com/us/library/songs/",
+          "https://music.apple.com/us/radio",
+          "https://apps.microsoft.com/detail/9pfhdd62mxs1",
+          "https://www.apple.com/es/apple-music/"
+        ],
+        "candidates": [
+          "apps.microsoft.com",
+          "music.apple.com",
+          "www.apple.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "AppleNews/AppleNews.yaml": {
+        "checked_at": "2026-12-05 05:50 UTC",
+        "name": "AppleNews",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.microsoft.com/en-us/",
+          "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+          "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+          "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+          "https://support.microsoft.com/en-gb/contactus"
+        ],
+        "candidates": [
+          "support.microsoft.com",
+          "techcommunity.microsoft.com",
+          "www.microsoft.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
       "AppleProxy/AppleProxy.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppleProxy",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.talkjesus.com/threads/seeing-11-11-and-its-meaning-in-the-bible.35456/",
-          "https://www.talkjesus.com/threads/numbers-in-the-bible-50.31326/",
-          "https://www.talkjesus.com/threads/opening-the-bible-at-random.37556/",
-          "https://www.talkjesus.com/threads/depart-from-me-i-never-knew-you-meaning-of-matthew-7-21-23.49818/",
-          "https://www.talkjesus.com/threads/yearnment-is-that-a-word-p.44974/",
-          "https://www.talkjesus.com/threads/marriage-in-the-days-of-jesus.80003/",
-          "https://www.talkjesus.com/threads/hebrews-8-10-12-for-the-shall-all-know-me.50874/",
-          "https://www.talkjesus.com/threads/word-4u-2day-prayer-doesnt-work.28460/",
-          "https://www.talkjesus.com/threads/word-4-u-2day-stop-comparing-yourself-with-others.48387/",
-          "https://www.talkjesus.com/threads/psalm-119-the-law-of-the-spirit-of-life-in-jesus-the-messiah.49944/"
+          "https://cyclones.com/",
+          "https://cyclones.com/sports/football",
+          "https://en.wikipedia.org/wiki/Iowa_State_Cyclones",
+          "https://en.wikipedia.org/wiki/Iowa_State_Cyclones_football",
+          "https://big12.co/team/iowa-state",
+          "https://www.espn.com/college-football/team/roster/_/id/66/iowa-state-cyclones",
+          "https://www.espn.com/college-football/team/_/id/66/iowa-state-cyclones"
         ],
         "candidates": [
-          "www.talkjesus.com"
+          "big12.co",
+          "cyclones.com",
+          "en.wikipedia.org",
+          "www.espn.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "AppleTV/AppleTV.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "AppleTV",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://tv.apple.com/",
           "https://www.apple.com/apple-tv/",
           "https://tv.apple.com/us/search",
-          "https://tv.apple.com/gb",
-          "https://www.apple.com/apple-tv-app/",
-          "https://tv.apple.com/us/home",
-          "https://apps.microsoft.com/detail/9nm4t8b9jqz1",
           "https://www.apple.com/home/",
-          "https://tv.apple.com/mx",
-          "https://www.tvguide.com/news/best-apple-tv-shows-movies/"
+          "https://support.apple.com/tv",
+          "https://tv.apple.com/us/channel/apple-tv/tvs.sbd.4000",
+          "https://tv.apple.com/us/home"
         ],
         "candidates": [
-          "apps.microsoft.com",
+          "support.apple.com",
           "tv.apple.com",
-          "www.apple.com",
-          "www.tvguide.com"
+          "www.apple.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Arphic/Arphic.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 05:50 UTC",
         "name": "Arphic",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://shop.nordstrom.com/",
-          "https://shop.nordstrom.com/sr?keyword=ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì¶œìž¥ìƒµ%20ìƒë‹´í†¡%20B%20E%20E%20C%201%20ì£¼ì†Œâ˜›ã€Žsosï¼˜ï¼˜ï¼˜ï¼˜.t0pã€%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì¶œìž¥ë§Œë‚¨%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì¶œìž¥ìƒµì¶”ì²œ%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì¶œìž¥ë§Œë‚¨í›„ê¸°%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì¶œìž¥ëŒ€í–‰%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì½œê±¸ì¶”ì²œ%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì½œê±¸í›„ê¸°%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì½œê±¸í›„ê¸°%20ë¶€ì²œì¢…í•©ìš´ë™ìž¥ì—­ì¶œìž¥ëŒ€í–‰ì¶”ì²œ"
+          "https://www.who.int/china/health-topics/influenza-seasonal",
+          "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON575",
+          "https://www.mayoclinic.org/drugs-supplements/influenza-virus-vaccine-live-nasal-route/description/drg-20066943",
+          "https://www.mayoclinic.org/healthy-lifestyle/childrens-health/in-depth/cold-medicines/art-20047855",
+          "https://www.who.int/westernpacific/health-topics/influenza-seasonal",
+          "https://www.who.int/news-room/questions-and-answers/item/influenza-avian",
+          "https://www.who.int/news-room/fact-sheets/detail/poliomyelitis",
+          "https://www.who.int/westernpacific/newsroom/feature-stories/item/six-steps-to-help-with-safe-home-based-recovery-for-covid-19",
+          "https://www.who.int/health-topics/dengue-and-severe-dengue",
+          "https://www.who.int/health-topics/hiv-aids/"
         ],
         "candidates": [
-          "shop.nordstrom.com"
+          "www.mayoclinic.org",
+          "www.who.int"
         ],
         "accepted": [],
         "ownership_evidence": []
