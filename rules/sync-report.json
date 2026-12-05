@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-05 05:50 UTC",
+  "date": "2026-12-05 19:49 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-05 05:50 UTC",
-    "next_index": 93,
+    "checked_at": "2026-12-05 19:49 UTC",
+    "next_index": 117,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -170636,26 +170636,27 @@
         "ownership_evidence": []
       },
       "Asahi/Asahi.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Asahi",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.asahi-america.com/",
           "https://www.asahibeerusa.com/",
-          "https://en.wikipedia.org/wiki/Asahi_Breweries",
           "https://www.asahi.com/",
+          "https://en.wikipedia.org/wiki/Asahi_Breweries",
           "https://www.asahi.com/ajw/",
-          "https://www.asahi-america.com/membership-login/",
+          "https://www.asahiallyoucaneat.com/",
           "https://www.asahigroup-holdings.com/en/",
-          "https://www.asahibeerusa.com/brands",
-          "https://en.wikipedia.org/wiki/Asahi",
-          "https://asahiimports.com/"
+          "https://www.asahibeer.co.jp/",
+          "https://www.asahi-america.com/membership-login/",
+          "https://www.asahigroup-holdings.com/"
         ],
         "candidates": [
-          "asahiimports.com",
           "en.wikipedia.org",
           "www.asahi-america.com",
           "www.asahi.com",
+          "www.asahiallyoucaneat.com",
+          "www.asahibeer.co.jp",
           "www.asahibeerusa.com",
           "www.asahigroup-holdings.com"
         ],
@@ -170663,29 +170664,41 @@
         "ownership_evidence": []
       },
       "AsianMedia/AsianMedia.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "AsianMedia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.imdb.com/title/tt0099088/trivia/",
-          "https://www.imdb.com/title/tt0088763/characters/nm0000708",
-          "https://www.imdb.com/title/tt1688659/",
-          "https://www.imdb.com/title/tt0088763/awards/",
-          "https://www.imdb.com/title/tt0099088/soundtrack/",
-          "https://www.imdb.com/title/tt5162276/",
-          "https://www.imdb.com/title/tt0096874/soundtrack/",
-          "https://www.imdb.com/title/tt0101042/",
-          "https://www.imdb.com/name/nm0110198/",
-          "https://www.imdb.com/title/tt0099088/characters/nm0164273"
+          "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/windows-setup-command-line-options?view=windows-11",
+          "https://learn.microsoft.com/en-us/answers/questions/1660313/in-place-upgrade-parameters-are-not-working-to-upg",
+          "https://woshub.com/upgrade-windows-10-build-setup-exe-cmd/",
+          "https://community.spiceworks.com/t/windows-setup-not-accepting-parameters/731899",
+          "https://superuser.com/questions/1681291/command-line-options-for-windows-11-installation-assistant",
+          "https://techcommunity.microsoft.com/discussions/windows11/windows11installationassistant-exe-command-line-options/3932100",
+          "https://appuals.com/fix-windows-setup-could-not-configure-windows-to-run-on-this-computer-hardware/",
+          "https://www.ghacks.net/2023/10/10/this-single-command-bypasses-windows-11-hardware-checks/",
+          "https://docs.revenera.com/installshield24helplib/helplibrary/IHelpSetup_EXECmdLine.htm",
+          "https://dtptips.com/install-windows-11-25h2-on-unsupported-pcs-using-one-cmd-command-keep-all-files-apps/"
         ],
         "candidates": [
-          "www.imdb.com"
+          "appuals.com",
+          "community.spiceworks.com",
+          "docs.revenera.com",
+          "dtptips.com",
+          "learn.microsoft.com",
+          "setup.exe",
+          "setupprep.exe",
+          "superuser.com",
+          "techcommunity.microsoft.com",
+          "update.exe",
+          "windows11installationassistant.exe",
+          "woshub.com",
+          "www.ghacks.net"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Assassin'sCreed/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Assassin'sCreed-Odyssey",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -170693,28 +170706,28 @@
           "https://www.merriam-webster.com/dictionary/assassin",
           "https://en.m.wikipedia.org/wiki/The_Assassin_(TV_series)",
           "https://m.imdb.com/title/tt33246591/",
+          "https://m.imdb.com/title/tt33246591/fullcredits/",
           "https://dictionary.cambridge.org/dictionary/english/assassin",
-          "https://m.imdb.com/title/tt0090666",
-          "https://www.merriam-webster.com/dictionary/assassinate",
-          "https://www.oed.com/dictionary/assassin_n",
           "https://www.dictionary.com/browse/assassin",
-          "https://www.rottentomatoes.com/m/assassin_2023"
+          "https://www.britannica.com/topic/assassination",
+          "https://www.oed.com/dictionary/assassin_n",
+          "https://www.merriam-webster.com/dictionary/assassinate"
         ],
         "candidates": [
           "dictionary.cambridge.org",
           "dictionary.com",
           "en.m.wikipedia.org",
           "m.imdb.com",
+          "www.britannica.com",
           "www.dictionary.com",
           "www.merriam-webster.com",
-          "www.oed.com",
-          "www.rottentomatoes.com"
+          "www.oed.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Assassin'sCreed/Assassin'sCreed-Origins/Assassin'sCreed-Origins.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Assassin'sCreed-Origins",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -170722,28 +170735,28 @@
           "https://www.merriam-webster.com/dictionary/assassin",
           "https://en.m.wikipedia.org/wiki/The_Assassin_(TV_series)",
           "https://m.imdb.com/title/tt33246591/",
+          "https://m.imdb.com/title/tt33246591/fullcredits/",
           "https://dictionary.cambridge.org/dictionary/english/assassin",
-          "https://m.imdb.com/title/tt0090666",
-          "https://www.merriam-webster.com/dictionary/assassinate",
-          "https://www.oed.com/dictionary/assassin_n",
           "https://www.dictionary.com/browse/assassin",
-          "https://www.rottentomatoes.com/m/assassin_2023"
+          "https://www.britannica.com/topic/assassination",
+          "https://www.oed.com/dictionary/assassin_n",
+          "https://www.merriam-webster.com/dictionary/assassinate"
         ],
         "candidates": [
           "dictionary.cambridge.org",
           "dictionary.com",
           "en.m.wikipedia.org",
           "m.imdb.com",
+          "www.britannica.com",
           "www.dictionary.com",
           "www.merriam-webster.com",
-          "www.oed.com",
-          "www.rottentomatoes.com"
+          "www.oed.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Atlassian/Atlassian.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Atlassian",
         "status": "checked",
         "sources": [
@@ -170751,14 +170764,15 @@
           "https://id.atlassian.com/login",
           "https://www.atlassian.com/software/jira",
           "https://en.wikipedia.org/wiki/Atlassian",
-          "https://www.atlassian.com/company",
-          "https://www.atlassian.com/software",
           "https://home.atlassian.com/",
           "https://start.atlassian.com/",
-          "https://www.atlassian.com/ja",
-          "https://support.atlassian.com/"
+          "https://admin.atlassian.com/",
+          "https://support.atlassian.com/",
+          "https://id.atlassian.com/manage-profile/security/api-tokens",
+          "https://support.atlassian.com/atlassian-account/docs/log-in-to-your-atlassian-account/"
         ],
         "candidates": [
+          "admin.atlassian.com",
           "en.wikipedia.org",
           "home.atlassian.com",
           "id.atlassian.com",
@@ -170772,130 +170786,146 @@
         ]
       },
       "Atomdata/Atomdata.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Atomdata",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://climate.nasa.gov/images-of-change?id=504&source=post_page---------------------------"
+          "https://www.youtube.com/",
+          "https://support.google.com/youtube/answer/6361049?hl=en",
+          "https://support.google.com/youtube/threads?hl=en",
+          "https://obsproject.com/forum/threads/youtube-need-to-setup-broadcast-before-you-can-stream.149849/",
+          "https://obsproject.com/tr",
+          "https://support.google.com/youtube/workflow/12501482?hl=en",
+          "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/youtube/answer/3227660?hl=en&co=GENIE.Platform%3DAndroid",
+          "https://support.google.com/youtube/answer/174084?hl=en&co=GENIE.Platform%3Ddesktop",
+          "https://support.google.com/youtube/answer/7361503?hl=en&co=GENIE.Platform%3DAndroid"
         ],
         "candidates": [
-          "climate.nasa.gov"
+          "obsproject.com",
+          "support.google.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BBC/BBC.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BBC",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.bbc.com/",
-          "https://en.wikipedia.org/wiki/BBC_News",
-          "https://x.com/BBC",
-          "https://www.facebook.com/bbc/",
-          "https://www.facebook.com/bbcnews/",
+          "https://www.bbc.co.uk/",
           "https://www.bbc.com/news",
-          "https://en.wikipedia.org/wiki/BBC",
+          "https://en.m.wikipedia.org/wiki/BBC",
+          "https://www.bbc.co.uk/news/uk",
+          "https://www.bbc.com/news/1",
           "https://player.bbc.com/en/live",
-          "https://www.youtube.com/channel/UC16niRr50-MSBwiO3YDb3RA",
-          "https://www.youtube.com/channel/UCCj956IF62FbT7Gouszaj9w"
+          "https://en.m.wikipedia.org/wiki/BBC_News",
+          "https://www.youtube.com/@bbc",
+          "https://apnews.com/hub/bbc"
         ],
         "candidates": [
-          "bbc.com",
-          "en.wikipedia.org",
-          "facebook.com",
+          "apnews.com",
+          "en.m.wikipedia.org",
           "player.bbc.com",
+          "www.bbc.co.uk",
           "www.bbc.com",
-          "www.facebook.com",
-          "www.youtube.com",
-          "x.com"
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BMW/BMW.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BMW",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.bmwusa.com/",
           "https://www.bmwusa.com/all-bmws.html",
           "https://mybmw.bmwusa.com/",
-          "https://www.bmw.cc/en/catalog.html",
-          "https://www.bmwofannarbor.com/",
           "https://en.wikipedia.org/wiki/BMW",
+          "https://www.bmw.cc/en/catalog.html",
           "https://www.bmwgroup.com/en.html",
-          "https://www.bmwfarmingtonhills.com/",
-          "https://www.bmwbloomfieldhills.com/",
+          "https://en.wikipedia.org/wiki/History_of_BMW",
+          "https://bmwusaservice.com/",
+          "https://shop.bmwusa.com/",
           "https://www.bmwusa.com/build-your-own.html"
         ],
         "candidates": [
+          "bmwusaservice.com",
           "en.wikipedia.org",
           "mybmw.bmwusa.com",
+          "shop.bmwusa.com",
           "www.bmw.cc",
-          "www.bmwbloomfieldhills.com",
-          "www.bmwfarmingtonhills.com",
           "www.bmwgroup.com",
-          "www.bmwofannarbor.com",
           "www.bmwusa.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BOC/BOC.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BOC",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://bocatc.org/",
-          "https://www.boc.cn/en/",
-          "https://www.bocusa.com/",
-          "https://www.bocusa.org/",
+          "https://myboc.bocusa.org/app/my_account.ssp",
           "https://bocfootwear.com/",
-          "https://www.boc.cn/",
-          "https://www.boc.lk/",
-          "https://ebanking.bocusa.com/ibank/user/login",
-          "https://www.bocgases.co.uk/"
+          "https://www.bocbanking.com/",
+          "https://www.bocbanking.com/boc-online",
+          "https://en.wikipedia.org/wiki/Blue_%C3%96yster_Cult",
+          "https://my.bocbanking.com/account/login",
+          "https://at.bocatc.org/users/sign_in",
+          "https://www.boc.cn/en/",
+          "https://www.bocusa.org/"
         ],
         "candidates": [
+          "at.bocatc.org",
           "bocatc.org",
           "bocfootwear.com",
-          "ebanking.bocusa.com",
-          "www.blueoystercult.com",
+          "en.wikipedia.org",
+          "my.bocbanking.com",
+          "myboc.bocusa.org",
           "www.boc.cn",
-          "www.boc.lk",
-          "www.bocgases.co.uk",
-          "www.bocusa.com",
+          "www.bocbanking.com",
           "www.bocusa.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BOCOM/BOCOM.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BOCOM",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://forums.realgm.com/boards/viewtopic.php?t=1466872",
-          "https://forums.realgm.com/boards/viewtopic.php?t=1413138",
-          "https://forums.realgm.com/boards/viewtopic.php?t=2376731&start=400",
-          "https://forums.realgm.com/boards/viewtopic.php?t=1308145",
-          "https://forums.realgm.com/boards/viewtopic.php?t=990051",
-          "https://forums.realgm.com/boards/viewtopic.php?t=2403136",
-          "https://forums.realgm.com/boards/viewtopic.php?t=2417584",
-          "https://forums.realgm.com/boards/viewtopic.php?t=2312397",
-          "https://forums.realgm.com/boards/viewtopic.php?t=2397352",
-          "https://forums.realgm.com/boards/viewtopic.php?t=2443552"
+          "https://www.google.com/",
+          "https://accounts.google.com/",
+          "https://www.google.com.nf/webhp?gl=nf&hl=en&gws_rd=cr&pws=0",
+          "https://maps.google.com/",
+          "https://www.google.com/chrome/",
+          "https://search.google/",
+          "https://en.wikipedia.org/wiki/Google",
+          "https://www.google.co.uk/chrome/",
+          "https://accounts.google.com/?authuser=1",
+          "https://mail.google.com/"
         ],
         "candidates": [
-          "d.brasco",
-          "forums.realgm.com"
+          "accounts.google.com",
+          "en.wikipedia.org",
+          "google.com",
+          "mail.google.com",
+          "maps.google.com",
+          "search.google",
+          "www.google.co.uk",
+          "www.google.com",
+          "www.google.com.nf"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Bahamut/Bahamut.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Bahamut",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -170904,158 +170934,70 @@
           "https://finalfantasy.fandom.com/wiki/Bahamut",
           "https://en.wikipedia.org/wiki/Bahamut_(Dungeons_%26_Dragons)",
           "https://godsandmonsters.info/bahamut/",
-          "https://www.gamer.com.tw/",
           "https://mythology.net/mythical-creatures/bahamut/",
+          "https://cryptidz.fandom.com/wiki/Bahamut",
           "https://mythicalcreatures.info/characters/bahamut/",
           "https://mythus.fandom.com/wiki/Bahamut",
-          "https://greyhawkonline.com/greyhawkwiki/Bahamut"
+          "https://allaboutdragons.com/dragons/Bahamut"
         ],
         "candidates": [
+          "allaboutdragons.com",
+          "cryptidz.fandom.com",
           "en.wikipedia.org",
           "finalfantasy.fandom.com",
           "forgottenrealms.fandom.com",
           "godsandmonsters.info",
-          "greyhawkonline.com",
           "mythicalcreatures.info",
           "mythology.net",
-          "mythus.fandom.com",
-          "www.gamer.com.tw"
+          "mythus.fandom.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BaiDuTieBa/BaiDuTieBa.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BaiDuTieBa",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.autotrader.com/cars-for-sale/chevrolet/hhr/ss",
-          "https://en.wikipedia.org/wiki/Chevrolet_HHR",
-          "https://www.edmunds.com/used-chevrolet-hhr-ss/",
-          "https://www.cargurus.com/Cars/t-Used-Chevrolet-HHR-SS-FWD-t35727",
-          "https://www.carfax.com/Used-Chevrolet-HHR-SS_t3679",
-          "https://www.carfax.com/Used-Chevrolet-HHR-Chicago-IL_w147_c11479",
-          "https://www.cargurus.com/Cars/l-Used-Chevrolet-HHR-Illinois-d716_L7246",
-          "https://www.chevyhhr.net/forums/hhr-ss-45/",
-          "https://www.autotrader.com/cars-for-sale/chevrolet/hhr/chicago-il",
-          "https://motogallery.com/blogs/automotive-resource-guide/2008-2010-chevrolet-hhr-ss"
+          "https://www.yelp.com/search?cflt=othersalons&find_loc=Seattle%2C+WA",
+          "https://www.yelp.com/search?find_desc=nail+salon&find_loc=Seattle%2C+WA",
+          "https://www.bestprosintown.com/wa/seattle/nail-salons/",
+          "https://seattlesecrets.org/best-nail-salons-in-seattle",
+          "https://www.urbannailbox.com/",
+          "https://ascendnails.com/",
+          "https://booksy.com/en-us/s/nail-salon/39211_seattle",
+          "https://apollonailsandspa.com/",
+          "https://booksy.com/en-us/s/nail-salon/130670_downtown",
+          "https://thecatnailsspaseattle.com/"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "motogallery.com",
-          "www.autotrader.com",
-          "www.carfax.com",
-          "www.cargurus.com",
-          "www.chevyhhr.net",
-          "www.edmunds.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "BaiFenDian/BaiFenDian.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "BaiFenDian",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.kristamoser.com/",
-          "https://www.imdb.com/name/nm1233561/",
-          "https://www.kristamoser.com/blog/categories/free-pattern",
-          "https://www.tiktok.com/@krista_morgan",
-          "https://en.wikipedia.org/wiki/Christa_Pike",
-          "https://news.berkeley.edu/2026/11/17/she-felt-her-latino-community-was-sidelined-now-her-scholarship-centers-it/",
-          "https://www.theologymom.com/about",
-          "https://www.peoplefinders.com/name/krista-mor/sd",
-          "https://www.kristamoser.com/free-patterns",
-          "https://www.youtube.com/@kristamoser"
-        ],
-        "candidates": [
-          "en.wikipedia.org",
-          "kristamoser.com",
-          "news.berkeley.edu",
-          "www.imdb.com",
-          "www.kristamoser.com",
-          "www.peoplefinders.com",
-          "www.theologymom.com",
-          "www.tiktok.com",
-          "www.youtube.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "BaiShanYunKeJi/BaiShanYunKeJi.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "BaiShanYunKeJi",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.yelp.com/search?find_desc=Comedy+Shows&find_loc=Huntsville%2C+AL",
-          "https://comedy.tickets/city/huntsville/",
-          "https://levitylive.com/huntsville/",
-          "https://allevents.in/huntsville/comedy",
-          "https://stayhappening.com/huntsville--comedy",
-          "https://levitylive.com/huntsville/calendar/",
-          "https://www.eventbrite.com/d/al--huntsville/comedy-show/",
-          "https://comedy.tickets/venue/huntsville-levity-live/",
-          "https://www.bandsintown.com/c/huntsville-al/all-dates/genre/comedy",
-          "https://www.huntsvillelaughs.com/"
-        ],
-        "candidates": [
-          "allevents.in",
-          "comedy.tickets",
-          "levitylive.com",
-          "stayhappening.com",
-          "www.bandsintown.com",
-          "www.eventbrite.com",
-          "www.huntsvillelaughs.com",
+          "apollonailsandspa.com",
+          "ascendnails.com",
+          "booksy.com",
+          "seattlesecrets.org",
+          "thecatnailsspaseattle.com",
+          "www.bestprosintown.com",
+          "www.urbannailbox.com",
           "www.yelp.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
-      "Baidu/Baidu.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "Baidu",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.baidu.com/",
-          "https://wap.baidu.com/",
-          "https://tieba.baidu.com/index.html?menu=true",
-          "https://www.baidu.com/?wd=0",
-          "https://pan.baidu.com/",
-          "https://www7.baidu.com/s",
-          "https://www1.baidu.com/s",
-          "https://baike.baidu.com/",
-          "https://map.baidu.com/",
-          "https://haokan.baidu.com/"
-        ],
-        "candidates": [
-          "baike.baidu.com",
-          "haokan.baidu.com",
-          "map.baidu.com",
-          "pan.baidu.com",
-          "tieba.baidu.com",
-          "wap.baidu.com",
-          "www.baidu.com",
-          "www1.baidu.com",
-          "www7.baidu.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "BaoFengYingYin/BaoFengYingYin.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
-        "name": "BaoFengYingYin",
+      "BaiFenDian/BaiFenDian.yaml": {
+        "checked_at": "2026-12-05 19:49 UTC",
+        "name": "BaiFenDian",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.microsoft.com/en-us/",
-          "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+          "https://techcommunity.microsoft.com/category/microsoft365",
           "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://support.microsoft.com/en-gb/accounts-billing/",
-          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
-          "https://support.microsoft.com/en-gb/outlook/install-or-reinstall-classic-outlook-on-a-windows-pc",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/verifying-your-identity-when-signing-in",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
-          "https://techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614",
-          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram"
+          "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+          "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+          "https://support.microsoft.com/en-gb/contactus",
+          "https://techcommunity.microsoft.com/category/Azure"
         ],
         "candidates": [
           "support.microsoft.com",
@@ -171065,32 +171007,117 @@
         "accepted": [],
         "ownership_evidence": []
       },
+      "BaiShanYunKeJi/BaiShanYunKeJi.yaml": {
+        "checked_at": "2026-12-05 19:49 UTC",
+        "name": "BaiShanYunKeJi",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.reddit.com/r/Aruba/comments/14fdyu5/red_light_district_recommendations/",
+          "https://www.reddit.com/r/ottawa/comments/7h956z/st_nicholas_adult_high_school_experiences/",
+          "https://www.reddit.com/r/TheStrokes/",
+          "https://www.reddit.com/r/OrthodoxChristianity/comments/e5n4ul/st_nicholas_likely_didnt_slap_arius_at_the/",
+          "https://www.reddit.com/r/Aruba/comments/1b2lall/hotel_help_cant_decide_marriott_resort_and/",
+          "https://www.reddit.com/r/movies/comments/4pkf5g/official_discussion_independence_day_resurgence/",
+          "https://www.reddit.com/r/germany/comments/18cvm8t/do_germans_still_celebrate_st_nicholas_day/",
+          "https://www.reddit.com/r/OrthodoxChristianity/comments/prk9u7/holy_icons_of_saintemperor_tsar_nicholas_ii/",
+          "https://www.reddit.com/r/Catholicism/comments/ra4sea/december_6th_is_the_feast_of_saint_nicholas/",
+          "https://www.reddit.com/r/Catholicism/comments/a3e5bc/does_anyone_else_celebrate_saint_nicholas_day/"
+        ],
+        "candidates": [
+          "www.reddit.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "Baidu/Baidu.yaml": {
+        "checked_at": "2026-12-05 19:49 UTC",
+        "name": "Baidu",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.baidu.com/",
+          "https://www.baidu.com/Index.htm",
+          "https://wap.baidu.com/",
+          "https://tieba.baidu.com/index.html?menu=true",
+          "https://map.baidu.com/",
+          "https://pan.baidu.com/",
+          "https://www6.baidu.com/s",
+          "https://finance.yahoo.com/quote/BIDU/",
+          "https://en.wikipedia.org/wiki/Baidu",
+          "https://haokan.baidu.com/"
+        ],
+        "candidates": [
+          "en.wikipedia.org",
+          "finance.yahoo.com",
+          "haokan.baidu.com",
+          "map.baidu.com",
+          "pan.baidu.com",
+          "tieba.baidu.com",
+          "wap.baidu.com",
+          "www.baidu.com",
+          "www6.baidu.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "BaoFengYingYin/BaoFengYingYin.yaml": {
+        "checked_at": "2026-12-05 19:49 UTC",
+        "name": "BaoFengYingYin",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://pocketmags.com/us/maclife-magazine",
+          "https://en.m.wikipedia.org/wiki/MacLife",
+          "https://themaclife.com/",
+          "https://www.maclife.de/",
+          "https://maclifeboise.com/",
+          "https://www.facebook.com/maclife/",
+          "https://www.zinio.com/publications/maclife/2625",
+          "https://maclife.vn/maclife",
+          "https://apps.apple.com/us/app/mac-life-magazine/id469917012",
+          "https://www.magazinecafestore.com/products/maclife"
+        ],
+        "candidates": [
+          "apps.apple.com",
+          "en.m.wikipedia.org",
+          "maclife.vn",
+          "maclifeboise.com",
+          "pocketmags.com",
+          "themaclife.com",
+          "www.facebook.com",
+          "www.maclife.de",
+          "www.magazinecafestore.com",
+          "www.zinio.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
       "BardAI/BardAI.yaml": {
-        "checked_at": "2026-11-18 19:54 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BardAI",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.ezcater.com/catering/MD/BALTIMORE",
-          "https://www.ezcater.com/catering/NC/RALEIGH",
-          "https://mealprogram.ezcater.com/home/",
-          "https://driver.ezcater.com/sign_in",
-          "https://driver.ezcater.com/request_sign_in_link",
-          "https://mealprogram.ezcater.com/register",
-          "https://www.ezcater.com/company/about-us/careers/",
-          "https://www.ezcater.com/sign_in",
-          "https://www.ezcater.com/",
-          "https://www.ezcater.com/company/catering-growth-platform/delivery-solutions/dispatch/"
+          "https://www.ancestry.com/",
+          "https://www.ancestry.com/search/categories/43",
+          "https://support.ancestry.com/s/article/AncestryDNA-ThruLines?language=en_US",
+          "https://search.ancestry.com/search/obit/",
+          "https://careers.ancestry.com/",
+          "https://www.ancestry.com/offers/subscribe",
+          "https://www.ancestry.com/search?searchOrigin=navigation_header",
+          "https://www.ancestry.com/search/categories/37",
+          "https://www.ancestry.com/c/ancestry-blog/ancestry-news/ancestry-brings-family-history-to-life-with-new-ai-powered-stori",
+          "https://www.ancestry.com/c/explore/irish-heritage"
         ],
         "candidates": [
-          "driver.ezcater.com",
-          "mealprogram.ezcater.com",
-          "www.ezcater.com"
+          "ancestry.com",
+          "careers.ancestry.com",
+          "search.ancestry.com",
+          "support.ancestry.com",
+          "www.ancestry.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Battle/Battle.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Battle",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -171098,12 +171125,12 @@
           "https://download.battle.net/en-us/desktop",
           "https://www.blizzard.com/login",
           "https://battlesports.com/",
-          "https://en.wikipedia.org/wiki/Battle",
+          "https://account.battle.net/en-us/signup",
           "https://www.merriam-webster.com/dictionary/battle",
-          "https://us.account.battle.net/?locale=en-us",
-          "https://us.shop.battle.net/en-us/family/world-of-warcraft",
-          "https://account.battle.net/?gameRegion=NA&lang=en-US&platform=win",
-          "https://www.blizzard.com/"
+          "https://en.wikipedia.org/wiki/Battle",
+          "https://www.blizzard.com/",
+          "https://us.account.battle.net/login?theme=blizzard&app=s1&flowTrackingId=a9723167-875e-4e9e-8b03-01b8ef0692a0&continuation-type=DOWNLOAD_PHOENIX&client-environment=STANDALONE_BROWSER",
+          "https://us.shop.battle.net/en-us/family/world-of-warcraft"
         ],
         "candidates": [
           "account.battle.net",
@@ -171121,161 +171148,172 @@
         "ownership_evidence": []
       },
       "BeStore/BeStore.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BeStore",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.espn.com/nba/scoreboard",
-          "https://www.espn.com/nba-summer-league/scoreboard",
-          "https://espndeportes.espn.com/basquetbol/nba/resultados",
-          "https://espndeportes.espn.com/basquetbol/",
-          "https://www.espn.com/nba/boxscore/_/gameId/401909094",
-          "https://www.espn.com/nba/story/_/id/48419498/nba-playoffs-2026-play-finals-schedule-scores-news-highlights-bracket-dates",
-          "https://www.espn.com/nba/boxscore/_/gameId/401909089",
-          "https://www.espn.com/nba/odds",
-          "https://www.espn.com/nba/lite/scoreboard",
-          "https://www.espn.com/nba/team/_/name/ind/indiana-pacers"
+          "https://www.eatingwell.com/highly-rated-easy-vegetarian-dinner-recipes-11943784",
+          "https://www.eatingwell.com/best-one-pot-vegetarian-dinner-recipes-11871638",
+          "https://www.foodnetwork.com/recipes/photos/favorite-vegetarian-recipes",
+          "https://www.southernliving.com/vegetarian-dinner-ideas-11906401",
+          "https://www.acouplecooks.com/vegetarian-dinner-recipes/",
+          "https://www.tasteofhome.com/collection/vegetarian-dinners/",
+          "https://www.thepioneerwoman.com/food-cooking/meals-menus/g46806064/vegetarian-dinner-recipes/",
+          "https://pinchofyum.com/actually-delicious-vegetarian-dinner-recipes",
+          "https://www.101cookbooks.com/vegetarian-dinner-recipes/",
+          "https://www.themediterraneandish.com/vegetarian-dinner-recipes/"
         ],
         "candidates": [
-          "espndeportes.espn.com",
-          "www.espn.com"
+          "pinchofyum.com",
+          "www.101cookbooks.com",
+          "www.acouplecooks.com",
+          "www.eatingwell.com",
+          "www.foodnetwork.com",
+          "www.southernliving.com",
+          "www.tasteofhome.com",
+          "www.themediterraneandish.com",
+          "www.thepioneerwoman.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Beats/Beats.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Beats",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.beatsbydre.com/",
           "https://www.beatsbydre.com/products",
-          "https://www.bestbuy.com/site/beats-headphones/beats-wireless-headphones/pcmcat748300634768.c?id=pcmcat748300634768",
           "https://www.target.com/b/beats/-/N-s64q0",
-          "https://en.m.wikipedia.org/wiki/Beats_(brand)",
-          "https://www.bestbuy.com/site/brands/beats-headphones/pcmcat315600050036.c?id=pcmcat315600050036",
-          "https://www.apple.com/shop/accessories/all/headphones-speakers/beats",
-          "https://www.apple.com/shop/beats/accessories",
-          "https://www.amazon.com/Headphones-Earbuds-Beats-Accessories/s?rh=n%3A172541%2Cp_89%3ABeats",
-          "https://www.amazon.com/beats/s?k=beats"
+          "https://www.bestbuy.com/site/beats-headphones/beats-wireless-headphones/pcmcat748300634768.c?id=pcmcat748300634768",
+          "https://www.amazon.com/beats/s?k=beats",
+          "https://en.wikipedia.org/wiki/Beats_(brand)",
+          "https://www.amazon.com/stores/Beats/page/3F0A1B65-35CF-4D9A-9B81-E2DAEB64FA74",
+          "https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&st=beats",
+          "https://www.walmart.com/browse/electronics/beats-by-dr-dre-headphones/3944_133251_1095191_1231498_1231499",
+          "https://www.target.com/c/headphones-electronics-tech/beats/-/N-5xtegZs64q0"
         ],
         "candidates": [
           "amazon.com",
-          "apple.com",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
+          "walmart.com",
           "www.amazon.com",
-          "www.apple.com",
           "www.beatsbydre.com",
           "www.bestbuy.com",
-          "www.target.com"
+          "www.target.com",
+          "www.walmart.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BesTV/BesTV.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BesTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.reddit.com/r/yesband/",
-          "https://www.detroityes.com/mb/index.php?forums/discuss-detroit.3/",
-          "https://www.reddit.com/r/HazbinBrothel/comments/dz1fhn/yes/",
-          "https://www.reddit.com/r/YesYourGrace/",
-          "https://www.reddit.com/r/copypasta/comments/i4z6lh/yesno/",
-          "https://www.detroityes.com/mb/index.php",
-          "https://www.reddit.com/r/Scams/comments/5so2l0/i_accidentally_said_yes_to_one_of_those_phone/",
-          "https://www.detroityes.com/",
-          "https://www.detroityes.com/search.php",
-          "https://www.detroityes.com/index.php"
+          "https://www.bestv.com.cn/",
+          "https://www.bestbuy.com/site/tv-home-theater/tvs/abcat0101000.c?id=abcat0101000",
+          "https://baike.baidu.com/en/item/BesTV/950265",
+          "https://app.bestv.cn/",
+          "https://www.linkedin.com/company/bestv/",
+          "https://play.google.com/store/apps/details?id=com.besttvzero.besttviptvbox&hl=en-US",
+          "https://www.crunchbase.com/organization/bestv",
+          "https://zh.m.wikipedia.org/wiki/%E7%99%BE%E8%A7%86%E9%80%9A",
+          "https://bb-media.com/platform-essentials/bestv/",
+          "https://bestvdirect.com/"
         ],
         "candidates": [
-          "www.detroityes.com",
-          "www.reddit.com"
+          "app.bestv.cn",
+          "baike.baidu.com",
+          "bb-media.com",
+          "bestvdirect.com",
+          "play.google.com",
+          "www.bestbuy.com",
+          "www.bestv.com.cn",
+          "www.crunchbase.com",
+          "www.linkedin.com",
+          "zh.m.wikipedia.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Bestbuy/Bestbuy.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "Bestbuy",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.bestbuy.com/",
+          "https://en.wikipedia.org/wiki/Best_Buy",
+          "https://www.facebook.com/bestbuy/",
           "https://www.bestbuy.com/site/store-locator",
-          "https://www.bestbuy.ca/en-ca",
           "https://citiretailservices.citibankonline.com/RSauth/signon?pageName=signon&siteId=PLCN_BESTBUY&langId=en_US",
           "https://stores.bestbuy.com/",
-          "https://en.wikipedia.org/wiki/Best_Buy",
-          "https://www.bestbuy.com/%22",
-          "https://www.bestbuy.com/site/electronics/computers-pcs/abcat0500000.c?id=abcat0500000",
-          "https://www.bestbuy.com/customer/myaccount",
-          "https://www.bestbuy.com/top-deals"
+          "https://www.wired.com/story/early-black-friday-best-buy-deals-11-5-26/",
+          "https://www.yelp.com/biz/best-buy-new-york-new-york?start=40",
+          "https://stores.bestbuy.com/ny/new-york/52-e-14th-st-1531.html",
+          "https://www.cnet.com/deals/best-early-black-friday-best-buy-deals-2026/"
         ],
         "candidates": [
           "citiretailservices.citibankonline.com",
           "en.wikipedia.org",
+          "secretlab.co",
           "stores.bestbuy.com",
-          "www.bestbuy.ca",
-          "www.bestbuy.com"
+          "www.bestbuy.com",
+          "www.cnet.com",
+          "www.facebook.com",
+          "www.wired.com",
+          "www.yelp.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BianFeng/BianFeng.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BianFeng",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.aramco.com/en/careers",
-          "https://careers.aramco.com/",
-          "https://www.aramco.com/en/careers/for-international-applicants",
-          "https://careers.aramco.com/viewalljobs/",
-          "https://americas.aramco.com/en/careers",
-          "https://americas.aramco.com/en/careers/aramco-americas",
-          "https://www.linkedin.com/company/aramco/jobs",
-          "https://jobsataramco.eu/",
-          "https://www.aramco.jobs/hiring",
-          "https://www.naukrigulf.com/aramco-jobs"
+          "https://www.espn.com/mens-college-basketball/",
+          "https://www.espn.com/mens-college-basketball/rankings",
+          "https://www.espn.com/mens-college-basketball/team/stats/_/id/164/rutgers-scarlet-knights",
+          "https://www.espn.com/mens-college-basketball/team/stats/_/id/275",
+          "https://www.espn.com/mens-college-basketball/standings",
+          "https://www.espn.com/womens-college-basketball/schedule",
+          "https://www.espn.com/mens-college-basketball/team/stats/_/id/2/auburn-tigers",
+          "https://www.espn.com/college-football/rankings",
+          "https://www.espn.com/mens-college-basketball/teams",
+          "https://www.espn.com/college-football/"
         ],
         "candidates": [
-          "americas.aramco.com",
-          "careers.aramco.com",
-          "jobsataramco.eu",
-          "www.aramco.com",
-          "www.aramco.jobs",
-          "www.linkedin.com",
-          "www.naukrigulf.com"
+          "www.espn.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BiliBili/BiliBili.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-05 19:49 UTC",
         "name": "BiliBili",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.bilibili.com/",
-          "https://www.bilibili.com/v/popular/rank/all/",
-          "https://app.bilibili.com/",
-          "https://t.bilibili.com/index.html",
-          "https://www.bilibili.tv/en",
-          "https://search.bilibili.com/special/",
           "https://tv.bilibili.tv/",
-          "https://h.bilibili.com/ywh/h5/home",
-          "https://big.bilibili.com/pc/video",
-          "https://live.bilibili.com/"
+          "https://www.bilibili.tv/en",
+          "https://bilibili.en.softonic.com/android",
+          "https://www.bilibili.com/c/home/",
+          "https://search.bilibili.com/video",
+          "https://www.bilibili.tv/vip/en",
+          "https://app.bilibili.com/",
+          "https://www.facebook.com/bilibiliofficial/",
+          "https://www.bilibili.com/v/popular/rank/all/"
         ],
         "candidates": [
           "app.bilibili.com",
-          "big.bilibili.com",
           "bilibili.com",
-          "h.bilibili.com",
-          "live.bilibili.com",
+          "bilibili.en.softonic.com",
           "search.bilibili.com",
-          "t.bilibili.com",
           "tv.bilibili.tv",
           "www.bilibili.com",
-          "www.bilibili.tv"
+          "www.bilibili.tv",
+          "www.facebook.com"
         ],
         "accepted": [],
         "ownership_evidence": []
