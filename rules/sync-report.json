@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-06 05:36 UTC",
+  "date": "2026-12-06 19:49 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-06 05:36 UTC",
-    "next_index": 141,
+    "checked_at": "2026-12-06 19:49 UTC",
+    "next_index": 165,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -153422,78 +153422,77 @@
         "ownership_evidence": []
       },
       "ChinaIPs/ChinaIPs.list": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "ChinaIPs",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.malco.com/cinemas/columbus-cinema/",
-          "https://www.malco.com/listing/spider-man-brand-new-day/",
-          "https://www.malco.com/content/malco-rewards-program/",
-          "https://www.malco.com/nowplaying/the-transformers-the-movie-40th-anniversary/",
-          "https://www.malco.com/nowplaying/verity/2026-10-01/",
-          "https://www.malco.com/content/marquee-rewards/",
-          "https://www.malco.com/cinemas/corinth-cinema/",
-          "https://www.malco.com/listing/imax-showtimes/",
-          "https://www.malco.com/nowplaying/verity/",
-          "https://www.malco.com/listing/the-odyssey/"
+          "https://online.citi.com/US/ag/dashboard/credit-card",
+          "https://www.citi.com/citi-partner/ngadeepdrop/login",
+          "https://online.citi.com/US/ag/cards/app-status",
+          "https://www.citi.com/banking/",
+          "https://citicards.citi.com/crs/Citipay/default.htm?ProspectID=21043ED0CA7246FB8073BDD388716790",
+          "https://www.citi.com/credit-cards/savings-and-cash-back-credit-cards",
+          "https://citicards.citi.com/usc/flexpay/costco/Default.htm?ProspectID=B39C5F81BE6F4FB6BFD69D3EA040689F",
+          "https://www.citi.com/credit-cards/citi-home-depot-consumer-credit-card",
+          "https://www.citi.com/online-services/bill-payment",
+          "https://www.citi.com/credit-cards/citi-simplicity-credit-card"
         ],
         "candidates": [
-          "www.malco.com"
+          "citi.com",
+          "citicards.citi.com",
+          "online.citi.com",
+          "www.citi.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChinaIPs/ChinaIPsTest/ChinaIPsTest.list": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "ChinaIPsTest",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.britannica.com/event/Dred-Scott-decision",
-          "https://www.history.com/articles/dred-scott-case",
-          "https://www.pbs.org/wgbh/aia/part4/4p2932.html",
-          "https://www.digitalhistory.uh.edu/disp_textbook.cfm?smtID=2&psid=3282",
-          "https://nmaahc.si.edu/explore/stories/human-factor-history-dred-scott-and-roger-b-taney",
-          "https://www.archives.gov/milestone-documents/dred-scott-v-sandford",
-          "https://www.sos.mo.gov/archives/resources/africanamerican/scott/scott.asp?hl=en-US"
+          "https://en.m.wikipedia.org/wiki/Godzilla_Minus_Zero",
+          "https://www.fandango.com/godzilla-minus-zero-2026-243973/movie-overview",
+          "https://www.rottentomatoes.com/m/godzilla_minus_zero",
+          "https://m.imdb.com/title/tt34384661/",
+          "https://wikizilla.org/wiki/Godzilla_Minus_Zero",
+          "https://www.rogerebert.com/reviews/godzilla-minus-zero-toho-film-review-2026",
+          "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/",
+          "https://www.fandango.com/godzilla-minus-zerominus-color-2026-248744/movie-overview",
+          "https://godzilla.com/pages/godzilla-minus-zero",
+          "https://m.imdb.com/title/tt34384661/?_ssoLoop=1"
         ],
         "candidates": [
-          "nmaahc.si.edu",
-          "www.archives.gov",
-          "www.britannica.com",
-          "www.digitalhistory.uh.edu",
-          "www.history.com",
-          "www.pbs.org",
-          "www.sos.mo.gov"
+          "en.m.wikipedia.org",
+          "godzilla.com",
+          "m.imdb.com",
+          "wikizilla.org",
+          "www.fandango.com",
+          "www.polygon.com",
+          "www.rogerebert.com",
+          "www.rottentomatoes.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChinaIPsBGP/ChinaIPsBGP.list": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "ChinaIPsBGP",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://sciencenotes.org/protons-stick-to-electrons/",
-          "https://van.physics.illinois.edu/ask/listing/1195",
-          "https://physics.stackexchange.com/questions/60848/why-is-the-charge-transferred-by-electrons-and-not-by-protons",
-          "https://www.thenakedscientists.com/articles/questions/why-dont-protons-stick-electrons",
-          "https://www.bu.edu/gk12/jeff/Unit/Lesson3.htm",
-          "https://www.scienceabc.com/pure-sciences/protons-and-electrons-have-opposite-charges-then-how-do-they-not-end-up-pulling-on-each-other",
-          "https://physics.stackexchange.com/questions/94153/why-dont-the-positive-charges-in-a-conductor-move",
-          "https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Supplemental_Modules_(Physical_and_Theoretical_Chemistry)/Quantum_Mechanics/09._The_Hydrogen_Atom/Atomic_Theory/Why_atoms_do_not_Collapse",
-          "https://support.apologia.com/kb/article/228-why-don-t-the-electrons-in-an-atom-just-fall-into-the-nucleus-since-they-are-attracted-by-the-positive-charge/",
-          "https://www.classace.io/answers/why-do-electrons-move-and-protons-dont-move"
+          "https://twitchy.com/warren-squire/2026/09/12/old-karen-falls-out-of-her-chair-after-storming-off-during-debate-with-content-creator-fred-beyer-n2432239",
+          "https://twitchy.com/samj/2026/10/22/abdul-el-sayed-loses-temper-during-debate-has-awkward-kamala-harris-moment-n2433598",
+          "https://twitchy.com/justmindy/2026/09/19/angie-nixon-el-sayed-picture-n2432501",
+          "https://twitchy.com/justmindy/2026/10/18/flashback-to-susan-rice-elissa-slotkin-n2433449",
+          "https://twitchy.com/justmindy/2026/10/23/brett-baier-abdul-el-sayed-exchange-n2433677",
+          "https://twitchy.com/",
+          "https://twitchy.com/page/about/",
+          "https://twitchy.com/media/",
+          "https://twitchy.com/watch",
+          "https://twitchy.com/politics/"
         ],
         "candidates": [
-          "chem.libretexts.org",
-          "physics.stackexchange.com",
-          "sciencenotes.org",
-          "support.apologia.com",
-          "van.physics.illinois.edu",
-          "www.bu.edu",
-          "www.classace.io",
-          "www.scienceabc.com",
-          "www.thenakedscientists.com"
+          "twitchy.com"
         ],
         "accepted": [],
         "ownership_evidence": []
@@ -171957,561 +171956,547 @@
         "ownership_evidence": []
       },
       "CNKI/CNKI.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CNKI",
         "status": "needs_ownership_evidence",
         "sources": [
+          "https://chnbeta.oversea.cnki.net/index/",
           "https://c61.oversea.cnki.net/",
-          "https://cnki.net/",
-          "https://en.oversea.cnki.net/index/",
-          "https://www.cnki.net/index",
           "https://tra.oversea.cnki.net/index/",
-          "https://www.gszyy.com/upload/history/main/lzzgxslp/2022/7/202207131740133334.pdf",
-          "https://member.cnki.net/kcenter/user",
-          "https://github.com/cmeister2/dauntless/blob/master/results/top100000_count"
+          "https://en.wikipedia.org/wiki/CNKI",
+          "https://search.cnki.net/",
+          "https://scholar.oversea.cnki.net/home/index",
+          "https://casrai.org/guides/cnki-china-national-knowledge-infrastructure-explained"
         ],
         "candidates": [
           "c61.oversea.cnki.net",
-          "cnki.net",
-          "en.oversea.cnki.net",
-          "github.com",
-          "member.cnki.net",
-          "scans.io",
-          "tra.oversea.cnki.net",
-          "www.cjihod.com",
-          "www.cnki-net.com.cn",
-          "www.cnki.net",
-          "www.gszyy.com"
+          "casrai.org",
+          "chnbeta.oversea.cnki.net",
+          "en.wikipedia.org",
+          "scholar.oversea.cnki.net",
+          "search.cnki.net",
+          "tra.oversea.cnki.net"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CNN/CNN.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CNN",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cnn.com/",
           "https://www.cnn.com/us",
           "https://cnnespanol.cnn.com/",
-          "https://us.cnn.com/video/live/live.html",
           "https://en.wikipedia.org/wiki/CNN",
+          "https://www.youtube.com/cnn",
+          "https://newsource.ns.cnn.com/",
           "https://www.cnn.com/world",
           "https://www.cnn.com/politics",
-          "https://www.cnn.com/videos/live",
-          "https://www.facebook.com/cnn/",
-          "https://edition.cnn.com/cnn10."
+          "https://www.cnn.com/shows/newsroom",
+          "https://www.cnn.com/videos/live"
         ],
         "candidates": [
           "cnn.com",
           "cnnespanol.cnn.com",
-          "edition.cnn.com",
           "en.wikipedia.org",
-          "us.cnn.com",
+          "newsource.ns.cnn.com",
           "www.cnn.com",
-          "www.facebook.com"
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CNNIC/CNNIC.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CNNIC",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cnnic.com.cn/",
-          "https://www.cnnic.com.cn/AU/Introduction/Introduction/201208/t20120815_33295.htm",
+          "https://www.cnnic.com.cn/PublicS/fwzx/",
           "https://en.wikipedia.org/wiki/China_Internet_Network_Information_Center",
-          "https://baike.baidu.com/item/%E4%B8%AD%E5%9B%BD%E4%BA%92%E8%81%94%E7%BD%91%E7%BB%9C%E4%BF%A1%E6%81%AF%E4%B8%AD%E5%BF%83/781301",
-          "https://www.cnnic.net.cn/108/index.html?t=%E4%B8%AD%E5%9B%BD%E4%BA%92%E8%81%94%E7%BD%91%E7%BB%9C%E5%8F%91%E5%B1%95%E7%8A%B6%E5%86%B5%E7%BB%9F%E8%AE%A1%E6%8A%A5%E5%91%8A",
-          "https://baike.baidu.com/en/item/China%20Internet%20Network%20Information%20Center/1522042"
+          "https://www.cnnic.com.cn/AU/Introduction/Introduction/201208/t20120815_33295.htm",
+          "https://www.cnnic.com.cn/Operations/domainservice/Introduction/202006/t20200618_71048.htm",
+          "https://www.cnnic.com.cn/IDR/",
+          "https://www.cnnic.com.cn/Operations/",
+          "https://tsi.cnnic.cn/cnnic/"
         ],
         "candidates": [
-          "baike.baidu.com",
+          "cnnic.cn",
           "en.wikipedia.org",
+          "jubao.cnnic.cn",
           "tsi.cnnic.cn",
           "whois.cnnic.cn",
           "www.cnnic.com.cn",
-          "www.cnnic.net.cn",
           "www2.cnnic.cn"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CSDN/CSDN.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CSDN",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.csdn.net/",
+          "https://blog.csdn.net/",
           "https://www.csdn.net/i/",
-          "https://zhuanlan.zhihu.com/p/30898724519",
-          "https://play.google.com/store/apps/details?id=net.csdn.csdnplus&hl=zh",
           "https://activity.csdn.net/china_index.html",
-          "https://blog.csdn.net/nav/main",
-          "https://en.wikipedia.org/wiki/Chinese_Software_Developer_Network"
+          "https://blog.csdn.net/csdnnews",
+          "https://i.csdn.net/",
+          "https://baike.baidu.com/item/CSDN/172150",
+          "https://i.csdn.net/?radios=0",
+          "https://forum.csdn.net/",
+          "https://passport.csdn.net/"
         ],
         "candidates": [
           "activity.csdn.net",
+          "baike.baidu.com",
           "blog.csdn.net",
-          "en.wikipedia.org",
-          "play.google.com",
-          "www.csdn.net",
-          "zhuanlan.zhihu.com"
+          "csdn.net",
+          "forum.csdn.net",
+          "i.csdn.net",
+          "passport.csdn.net",
+          "www.csdn.net"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CWSeed/CWSeed.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CWSeed",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.espn.com/",
-          "https://www.espn.com/nfl/",
-          "https://plus.espn.com/",
-          "https://m.espn.com/general/index",
-          "https://global.espn.com/football/",
-          "https://www.espn.com.au/",
-          "https://espnpressroom.com/",
-          "https://x.com/espn",
-          "https://secure.web.plus.espn.com/identity/login"
+          "https://www.amazon.com/",
+          "https://www.amazon.com/stores/Homepage/page/1C97BE5A-7354-49E3-828D-1A49B8513E5E",
+          "https://amc.amazon.com/",
+          "https://music.amazon.com/",
+          "https://pharmacy.amazon.com/",
+          "https://hiring.amazon.com/",
+          "https://www.amazon.jobs/",
+          "https://en.wikipedia.org/wiki/Amazon_(company)",
+          "https://hiring.amazon.com/locations",
+          "https://www.facebook.com/Amazon/"
         ],
         "candidates": [
-          "espnpressroom.com",
-          "global.espn.com",
-          "guia.espn.com",
-          "m.espn.com",
-          "plus.espn.com",
-          "secure.web.plus.espn.com",
-          "t.co",
-          "www.espn.com",
-          "www.espn.com.au",
-          "x.com"
+          "amazon.com",
+          "amc.amazon.com",
+          "en.wikipedia.org",
+          "hiring.amazon.com",
+          "music.amazon.com",
+          "pharmacy.amazon.com",
+          "www.amazon.com",
+          "www.amazon.jobs",
+          "www.facebook.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CableTV/CableTV.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CableTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://3dproducts.com/",
-          "https://3dproducts.com/products/3d-waterless-car-wash",
-          "https://3dproducts.com/products/3d-pink-car-soap",
-          "https://3dproducts.com/collections/exterior-auto-detailing-products",
-          "https://3dproducts.com/collections/car-wash-soap",
-          "https://3dproducts.com/pages/store-locator",
-          "https://3dproducts.com/products/glw-series-car-wash-soap",
-          "https://3dproducts.com/products/3d-wash-n-wax-car-wash-soap",
-          "https://3dproducts.com/products/glw-series-ceramic-car-wash-soap",
-          "https://3dproducts.com/products/3d-final-touch-quick-detailer-spray"
+          "https://worldofsolitaire.com/",
+          "https://worldofsolitaire.com/hu/",
+          "https://worldofsolitaire.com/es/",
+          "https://worldofsolitaire.com/sv/",
+          "https://worldofsolitaire.com/sr/",
+          "https://worldofsolitaire.com/fi/",
+          "https://worldofsolitaire.com/sl/",
+          "https://worldofsolitaire.com/bg/",
+          "https://worldofsolitaire.com/ro/"
         ],
         "candidates": [
-          "3dproducts.com"
+          "legacy.worldofsolitaire.com",
+          "worldofsolitaire.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CaiNiao/CaiNiao.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CaiNiao",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://global.cainiao.com/",
           "https://www.cainiao.com/en/index.html",
           "https://en.wikipedia.org/wiki/Cainiao",
-          "https://gpn.cainiao.com/home",
           "https://global.cainiao.com/detail.htm",
-          "https://pbc.cainiao.com/hk",
-          "https://page.cainiao.com/mcn/actpc/cnindexpc.html",
-          "https://globalexpress.cainiao.com/br/home"
+          "https://www.17track.net/en/carriers/cainiao",
+          "https://globalexpress.cainiao.com/br/home",
+          "https://gpn.cainiao.com/home"
         ],
         "candidates": [
           "en.wikipedia.org",
           "global.cainiao.com",
           "globalexpress.cainiao.com",
           "gpn.cainiao.com",
-          "i.cainiao.com",
-          "page.cainiao.com",
-          "pbc.cainiao.com",
+          "www.17track.net",
           "www.cainiao.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CaiXinChuanMei/CaiXinChuanMei.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "CaiXinChuanMei",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://finance.yahoo.com/markets/article/trump-administration-adds-6-chipmakers-to-the-governments-stock-portfolio-which-now-spans-30-companies-140535555.html",
-          "https://ca.finance.yahoo.com/quote/ABTC/",
-          "https://finance.yahoo.com/news/consumer-reports-grounding-mats-2025-195200900.html",
-          "https://sg.finance.yahoo.com/quote/AMAT/",
-          "https://uk.finance.yahoo.com/quote/ALIBR.PA/",
-          "https://ca.finance.yahoo.com/quote/NANO.TO/",
-          "https://uk.finance.yahoo.com/quote/AVCT.L/",
-          "https://finance.yahoo.com/economy/policy/articles/social-security-capped-50-000-165700573.html",
-          "https://finance.yahoo.com/quote/NPKI/",
-          "https://finance.yahoo.com/quote/CSR/"
+          "https://www.valiantbricks.com/",
+          "https://www.valiantbricks.com/shop",
+          "https://de.valiantbricks.com/",
+          "https://de.valiantbricks.com/shop",
+          "https://www.valiantbricks.com/kits",
+          "https://www.valiantbricks.com/instructions",
+          "https://www.valiantbricks.com/helmets",
+          "https://www.valiantbricks.com/bodies",
+          "https://www.valiantbricks.com/accessories",
+          "https://www.valiantbricks.com/printed-bricks"
         ],
         "candidates": [
-          "alibr.pa",
-          "ca.finance.yahoo.com",
-          "finance.yahoo.com",
-          "nano.to",
-          "sg.finance.yahoo.com",
-          "uk.finance.yahoo.com"
+          "de.valiantbricks.com",
+          "www.valiantbricks.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cake/Cake.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "Cake",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.allrecipes.com/recipes/276/desserts/cakes/",
-          "https://www.facebook.com/p/Alley-Cakes-61563496155649/",
+          "https://en.wikipedia.org/wiki/Cake",
           "https://www.walmart.com/order-ahead/cake",
-          "https://www.marthastewart.com/274319/easy-cake-recipes",
+          "https://cakemassachusetts.com/",
+          "https://www.westfordbakery.com/",
           "https://www.bbc.co.uk/food/cake",
-          "https://www.yelp.com/search?find_desc=Custom+Cakes&find_loc=Pikeville%2C+KY+41501",
-          "https://www.yelp.com/search?cflt=bakeries&find_loc=Pikeville%2C+KY+41501",
-          "https://www.walmart.com/store/1505-pikeville-ky/bakery",
-          "https://www.tasteofhome.com/collection/classic-cake-recipes-made-from-scratch/",
-          "https://pikevillefreshmarket.com/"
+          "https://www.yelp.com/search?cflt=bakeries&find_loc=Westford%2C+MA+01886",
+          "https://www.marthastewart.com/274319/easy-cake-recipes",
+          "https://www.tasteofhome.com/recipes/dishes-beverages/cakes/",
+          "https://www.allrecipes.com/recipe/17481/simple-white-cake/"
         ],
         "candidates": [
-          "pikevillefreshmarket.com",
+          "cakemassachusetts.com",
+          "en.wikipedia.org",
           "www.allrecipes.com",
           "www.bbc.co.uk",
-          "www.facebook.com",
           "www.marthastewart.com",
           "www.tasteofhome.com",
           "www.walmart.com",
+          "www.westfordbakery.com",
           "www.yelp.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Camera360/Camera360.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "Camera360",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.reddit.com/r/OpenAI/comments/11dqs3a/turn_chat_gpt_into_your_personal_coach/",
-          "https://www.reddit.com/r/premed/comments/11vviex/chatgpt_on_applications/",
-          "https://github.com/evyatar9/GptHidra",
-          "https://github.com/SudoHopeX/KaliGPT",
-          "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/chat-with-copilot/change-the-chat-model",
-          "https://www.zhihu.com/question/1936601885311239615",
-          "https://www.zhihu.com/tardis/bd/ans/3594614505",
-          "https://docs.github.com/en/copilot/reference/ai-models/supported-models",
-          "https://www.reddit.com/r/jobsearchhacks/comments/12ex4v0/can_i_use_chat_gpt_to_write_cover_letters/",
-          "https://www.reddit.com/r/ChatGPTCoding/comments/11uo0th/how_to_use_chat_gpt_4_or_others_to_create_a_web/"
+          "https://www.camera360.com/",
+          "https://play.google.com/store/apps/details?id=vStudio.Android.Camera360&hl=en-US",
+          "https://www.camera360.com/cameraDownload.html",
+          "https://www.insta360.com/download",
+          "https://www.techspot.com/downloads/6052-camera360.html",
+          "https://play.google.com/store/apps/details?id=com.shahi.camera_360&hl=en-US",
+          "https://apkpure.com/camera360-photo-editor-selfie/vStudio.Android.Camera360",
+          "https://apps.apple.com/us/app/camera360-selfie-editor/id443354861",
+          "https://www.bluestacks.com/apps/photography/camera360-photo-editor-selfie-on-pc.html",
+          "https://apkpure.com/camera360/com.shahi.camera_360"
         ],
         "candidates": [
-          "docs.github.com",
-          "github.com",
-          "www.reddit.com",
-          "www.zhihu.com"
+          "apkpure.com",
+          "apps.apple.com",
+          "play.google.com",
+          "www.bluestacks.com",
+          "www.camera360.com",
+          "www.insta360.com",
+          "www.techspot.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Canon/Canon.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "Canon",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.usa.canon.com/",
           "https://www.usa.canon.com/support/software-and-drivers",
-          "https://myprofile.americas.canon.com/us/",
+          "https://support.usa.canon.com/kb/s/article/ART137999",
           "https://global.canon/en/",
-          "https://cnaprd.cusa.canon.com/CNA/homepage/homepageFrame.action",
-          "https://en.wikipedia.org/wiki/Canon_Inc.",
-          "https://global.canon/en/support/",
-          "https://canon.jp/en",
+          "https://global.canon/cpis/",
+          "https://en.m.wikipedia.org/wiki/Canon_Inc.",
           "https://www.usa.canon.com/digital-cameras",
-          "https://www.usa.canon.com/printers"
+          "https://www.usa.canon.com/printers",
+          "https://www.usa.canon.com/contact-us/support",
+          "https://www.usa.canon.com/support/service-and-repair"
         ],
         "candidates": [
-          "canon.jp",
-          "cnaprd.cusa.canon.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "global.canon",
-          "myprofile.americas.canon.com",
+          "support.usa.canon.com",
           "www.usa.canon.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChengTongWangPan/ChengTongWangPan.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "ChengTongWangPan",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us/",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://support.microsoft.com/en-gb/accounts-billing/",
-          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
-          "https://support.microsoft.com/en-gb/edge/print-in-microsoft-edge",
-          "https://support.microsoft.com/en-gb/outlook/install-or-reinstall-classic-outlook-on-a-windows-pc",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/verifying-your-identity-when-signing-in",
-          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
-          "https://techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614"
+          "https://www.brightonandhovealbion.com/",
+          "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C.",
+          "https://www.brightonandhovealbion.com/first-team-men-squad",
+          "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/overview",
+          "https://www.youtube.com/watch?v=a9pbKXyZZC4",
+          "https://www.premierleague.com/en/clubs/36/brighton-and-hove-albion/matches",
+          "https://www.espn.com/soccer/team/_/id/331/brighton-",
+          "https://en.wikipedia.org/wiki/2026%E2%80%9327_Brighton_%26_Hove_Albion_F.C._season",
+          "https://de.wikipedia.org/wiki/Brighton_%26_Hove_Albion",
+          "https://www.youtube.com/watch?v=syrmsHOA1lE"
         ],
         "candidates": [
-          "support.microsoft.com",
-          "techcommunity.microsoft.com",
-          "www.microsoft.com"
+          "de.wikipedia.org",
+          "en.wikipedia.org",
+          "www.brightonandhovealbion.com",
+          "www.espn.com",
+          "www.premierleague.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "China/China.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "China",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.wikipedia.org/wiki/China",
-          "https://www.state.gov/countries-areas/china/",
-          "https://ontheworldmap.com/china/",
-          "https://www.lonelyplanet.com/destinations/china",
+          "https://en.m.wikipedia.org/wiki/China",
           "https://www.britannica.com/place/China",
+          "https://www.worldometers.info/countries/china/",
+          "https://theworldfactbook.org/country/china.html",
           "https://www.reuters.com/world/china/",
-          "https://www.scmp.com/news/china",
-          "https://travel.state.gov/en/international-travel/travel-advisories/china.html",
-          "https://english.china.com/",
-          "https://www.worldatlas.com/maps/china"
+          "https://www.state.gov/countries-areas/china/",
+          "https://www.britannica.com/place/China/State-and-society",
+          "https://www.newworldencyclopedia.org/entry/China",
+          "https://en.m.wikipedia.org/wiki/Shanghai",
+          "https://www.scmp.com/news/china"
         ],
         "candidates": [
-          "china.com",
-          "en.wikipedia.org",
-          "english.china.com",
-          "ontheworldmap.com",
+          "en.m.wikipedia.org",
           "reuters.com",
-          "travel.state.gov",
+          "theworldfactbook.org",
           "www.britannica.com",
-          "www.lonelyplanet.com",
+          "www.newworldencyclopedia.org",
           "www.reuters.com",
           "www.scmp.com",
           "www.state.gov",
-          "www.worldatlas.com"
+          "www.worldometers.info"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChinaDNS/ChinaDNS.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "ChinaDNS",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.rockauto.com/",
-          "https://www.rockauto.com/orderstatus/",
-          "https://www1.rockauto.com/help/?page=1",
-          "https://www3.rockauto.com/help/?page=1",
-          "https://www3.rockauto.com/Newsletter/",
-          "https://www1.rockauto.com/help/?page=2",
-          "https://www4.rockauto.com/help/?page=6",
-          "https://www.rockauto.com/en/catalog/chevrolet,2022",
-          "https://www.rockauto.com/en/catalog/chevrolet,2005,silverado+1500",
-          "https://www.rockauto.com/en/catalog/audi"
-        ],
-        "candidates": [
-          "rockauto.com",
-          "www.rockauto.com",
-          "www1.rockauto.com",
-          "www3.rockauto.com",
-          "www4.rockauto.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "ChinaMax/ChinaMax.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
-        "name": "ChinaMax",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.razer.com/",
-          "https://www.razer.com/affiliate",
-          "https://www.razer.com/about-razer",
-          "https://www.razer.com/latam-es",
-          "https://www.razer.com/newsroom",
-          "https://www.razer.com/hk-en",
-          "https://www.razer.com/sg-en/pc/gaming-pc-components",
-          "https://www.razer.com/es-es/about-razer",
-          "https://www.razer.com/ca-en/razerstores",
-          "https://www.razer.com/ap-en/store"
-        ],
-        "candidates": [
-          "www.razer.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "ChinaMaxNoIP/ChinaMaxNoIP.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
-        "name": "ChinaMaxNoIP",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.nbcnews.com/pop-culture/pop-culture-news/larry-poindexter-days-lives-swt-actor-dies-hit-car-crossing-street-rcna610214",
-          "https://ew.com/larry-poindexter-dead-days-of-our-lives-12264176",
-          "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/19/larry-poindexter-dies-days-of-our-lives/92867572007/",
-          "https://people.com/larry-poindexter-swat-days-of-our-lives-character-actor-dies-66-report-12264356",
-          "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/actor-larry-poindexter-dies-being-104304175.html",
-          "https://www.tmz.com/2026/11/19/larry-poindexter-dead/",
-          "https://www.legacy.com/legacy/notable-deaths/larry-poindexter",
-          "https://en.m.wikipedia.org/wiki/Larry_Poindexter",
-          "https://www.latimes.com/entertainment-arts/tv/story/2026-11-19/larry-poindexter-dead-days-of-our-lives-actor",
-          "https://www.msn.com/en-us/entertainment/general/larry-poindexter-general-hospital-days-of-our-lives-actor-dies-at-66-after-being-struck-by-car/ar-AA2hMA14"
-        ],
-        "candidates": [
-          "en.m.wikipedia.org",
-          "ew.com",
-          "legacy.com",
-          "people.com",
-          "www.latimes.com",
-          "www.legacy.com",
-          "www.msn.com",
-          "www.nbcnews.com",
-          "www.tmz.com",
-          "www.usatoday.com",
-          "www.yahoo.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "ChinaMaxNoMedia/ChinaMaxNoMedia.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
-        "name": "ChinaMaxNoMedia",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.amazon.com/your-account",
-          "https://www.amazon.com/gp/css/homepage.html",
-          "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_aws_my-sec-creds-self-manage-mfa-only.html",
-          "https://developer.amazon.com/docs/app-submission/manage-account-and-permissions.html",
-          "https://sellercentral.amazon.com/help/hub/reference/external/G20191",
-          "https://read.amazon.com/kindle-library",
-          "https://www.amazon.com/gp/help/customer/display.html?nodeId=GAM5QWMWMTFCHEQT",
-          "https://business.amazon.com/en/login",
-          "https://business.amazon.com/en/solutions/payment-options",
-          "https://selection.amazon.com/sign-in?redirect_to=%2F&mons_redirect=sign_in"
-        ],
-        "candidates": [
-          "amazon.com",
-          "business.amazon.com",
-          "developer.amazon.com",
-          "docs.aws.amazon.com",
-          "read.amazon.com",
-          "selection.amazon.com",
-          "sellercentral.amazon.com",
-          "www.amazon.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "ChinaMedia/ChinaMedia.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
-        "name": "ChinaMedia",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.ties.com/v/a/necktie-accessories-electronic-closet-rack-silver-tie-rack",
-          "https://www.ties.com/how-to-tie-a-tie",
-          "https://www.ties.com/infectious-awareables-ties",
-          "https://www.ties.com/extra-long-ties",
-          "https://www.ties.com/self-tie-bow-ties",
-          "https://www.ties.com/how-to-tie-a-tie/kelvin",
-          "https://www.ties.com/geek-ties",
-          "https://www.ties.com/military-ties",
-          "https://www.ties.com/how-to-tie-a-tie/eldredge",
-          "https://www.ties.com/bow-ties"
-        ],
-        "candidates": [
-          "ties.com",
-          "ties.comgives",
-          "www.ties.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "ChinaMobile/ChinaMobile.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
-        "name": "ChinaMobile",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.microsoft.com/en-us/",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://support.microsoft.com/en-gb/accounts-billing/",
-          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
-          "https://support.microsoft.com/en-gb/edge/print-in-microsoft-edge",
-          "https://support.microsoft.com/en-gb/outlook/install-or-reinstall-classic-outlook-on-a-windows-pc",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/verifying-your-identity-when-signing-in",
-          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
-          "https://techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614"
-        ],
-        "candidates": [
-          "support.microsoft.com",
-          "techcommunity.microsoft.com",
-          "www.microsoft.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "ChinaNews/ChinaNews.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
-        "name": "ChinaNews",
-        "status": "needs_ownership_evidence",
-        "sources": [
           "https://www.facebook.com/",
+          "https://l.facebook.com/facebook/",
           "https://www.facebook.com/login.php/",
           "https://upload.facebook.com/login/identify/",
-          "https://l.facebook.com/facebook/",
-          "https://secure.facebook.com/login/",
           "https://l.facebook.com/r.php/?display=page",
-          "https://en.wikipedia.org/wiki/Facebook",
           "https://www.meta.com/en-gb/facebook-app/",
-          "https://m.me/login/",
-          "https://apps.facebook.com/marketplace/"
+          "https://watch.facebook.com/"
         ],
         "candidates": [
-          "apps.facebook.com",
-          "en.wikipedia.org",
           "l.facebook.com",
-          "m.me",
-          "secure.facebook.com",
           "upload.facebook.com",
+          "watch.facebook.com",
           "www.facebook.com",
           "www.meta.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
+      "ChinaMax/ChinaMax.yaml": {
+        "checked_at": "2026-12-06 19:49 UTC",
+        "name": "ChinaMax",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.pornhub.com/",
+          "https://www.pornhub.com/video",
+          "https://es.pornhub.com/",
+          "https://www.porn.com/",
+          "https://www.xvideos.com/tags/pornhub",
+          "https://en-pornhub.com/sites/pornhub/",
+          "https://en-pornhub.com/categories/"
+        ],
+        "candidates": [
+          "en-pornhub.com",
+          "es.pornhub.com",
+          "porn.com",
+          "www.porn.com",
+          "www.pornhub.com",
+          "www.xvideos.com",
+          "xvideos.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "ChinaMaxNoIP/ChinaMaxNoIP.yaml": {
+        "checked_at": "2026-12-06 19:49 UTC",
+        "name": "ChinaMaxNoIP",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.bartleby.com/essay/",
+          "https://www.bartleby.com/essay/The-Constitution-and-Literature-of-the-Gangster-P3ECDCE36YZA",
+          "https://www.bartleby.com/subject/science/physics",
+          "https://www.bartleby.com/writing/sign-in",
+          "https://www.bartleby.com/topics/Essay-on-Leadership-Styles",
+          "https://www.bartleby.com/essay/Sharks-FKJ8FLFYVC",
+          "https://www.bartleby.com/subject/engineering/computer-science",
+          "https://www.bartleby.com/topics/Malcolm-X-Essay",
+          "https://www.bartleby.com/writing/",
+          "https://www.bartleby.com/textbooks/mechanics-of-materials-11th-edition/9780137605460/solutions"
+        ],
+        "candidates": [
+          "www.bartleby.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "ChinaMaxNoMedia/ChinaMaxNoMedia.yaml": {
+        "checked_at": "2026-12-06 19:49 UTC",
+        "name": "ChinaMaxNoMedia",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://uk.linkedin.com/in/mjoiner",
+          "https://joiner-app.com/our-community-values/",
+          "https://ng.linkedin.com/in/ashley-joiner-396206125",
+          "https://joinerservices.io/",
+          "https://www.linkedin.com/in/everett-joiner-08931b203",
+          "https://ca.linkedin.com/in/keith-joiner-82935530",
+          "https://www.linkedin.com/in/paul-joiner-838b306"
+        ],
+        "candidates": [
+          "ca.linkedin.com",
+          "joiner-app.com",
+          "joinerservices.io",
+          "ng.linkedin.com",
+          "uk.linkedin.com",
+          "www.linkedin.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "ChinaMedia/ChinaMedia.yaml": {
+        "checked_at": "2026-12-06 19:49 UTC",
+        "name": "ChinaMedia",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://translate.google.com/?hl=es&sl=auto&tl=es&op=images",
+          "https://translate.yandex.com/es/ocr",
+          "https://image-translate.com/english-spanish",
+          "https://imagetranslate.ai/traductor-de-ingles-a-espanol-por-foto",
+          "https://traductor-ingles-espanol.com/traductor-de-imagenes/",
+          "https://imagetranslate.ai/es/traductor-de-ingles-a-espanol-por-foto",
+          "https://translate.google.com.mx/"
+        ],
+        "candidates": [
+          "image-translate.com",
+          "imagetranslate.ai",
+          "traductor-ingles-espanol.com",
+          "translate.google.com",
+          "translate.google.com.mx",
+          "translate.yandex.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "ChinaMobile/ChinaMobile.yaml": {
+        "checked_at": "2026-12-06 19:49 UTC",
+        "name": "ChinaMobile",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.flyfrontier.com/",
+          "https://flights.flyfrontier.com/en/",
+          "https://www.facebook.com/flyfrontier/",
+          "https://apps.apple.com/us/app/frontier-airlines/id1041410548",
+          "https://www.expedia.com/Frontier-Airlines-Flights.cF9.Travel-Guide-Airlines",
+          "https://booking.flyfrontier.com/",
+          "https://upgradedpoints.com/travel/airlines/frontier-airlines-review/",
+          "https://www.flyfrontier.com/travel/book",
+          "https://www.yelp.com/brands/frontier-airlines",
+          "https://flights.flyfrontier.com/en/flights-from-united-states"
+        ],
+        "candidates": [
+          "apps.apple.com",
+          "booking.flyfrontier.com",
+          "flights.flyfrontier.com",
+          "upgradedpoints.com",
+          "www.expedia.com",
+          "www.facebook.com",
+          "www.flyfrontier.com",
+          "www.yelp.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "ChinaNews/ChinaNews.yaml": {
+        "checked_at": "2026-12-06 19:49 UTC",
+        "name": "ChinaNews",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.reddit.com/r/GirlsFinishingTheJob/about/",
+          "https://www.reddit.com/r/DataHoarder/comments/1byp3ur/auto_download_xnxx_xvideos_porn_videos/",
+          "https://www.typologycentral.com/threads/candy-mountain.13040/",
+          "https://www.typologycentral.com/threads/world-of-warcraft-classes-matching-archetypes-with-archetypes.21665/",
+          "https://www.reddit.com/r/BigAss/about/",
+          "https://www.reddit.com/r/movies/comments/odyy8g/where_can_i_watch_love_by_gaspar_noe_2015_movie/",
+          "https://www.reddit.com/r/HungTwinks/top/",
+          "https://www.reddit.com/r/Scams/comments/wip14o/unsolicited_your_new_account_on_xnxx_gold_email/",
+          "https://www.reddit.com/r/sex/comments/2yates/are_xnxxcom_and_xvideoscom_the_same_thing/",
+          "https://www.reddit.com/r/NoStupidQuestions/comments/4zs8g2/is_xnxx_safe_i_may_have_accidentally_viewed/"
+        ],
+        "candidates": [
+          "www.reddit.com",
+          "www.typologycentral.com",
+          "xnxx.com",
+          "xvideos.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
       "ChinaNoMedia/ChinaNoMedia.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-06 19:49 UTC",
         "name": "ChinaNoMedia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.urbanair.com/kids-birthday-parties/",
-          "https://www.urbanair.com/choosing-the-perfect-birthday-party-package/",
-          "https://smartpartyprep.com/articles/how-much-is-a-birthday-party-at-urban-air",
-          "https://www.groupon.com/deals/urban-air-adventure-park-orange",
-          "https://www.urbanair.com/",
-          "https://www.urbanair.com/offers/",
-          "https://www.urbanair.com/the-best-trampoline-park-birthday-party-much-more/",
-          "https://www.urbanair.com/birthday-party-central/",
-          "https://www.urbanair.com/about-urban-air/",
-          "https://www.urbanair.com/attractions/"
+          "https://ja.hinative.com/questions/9600412",
+          "https://hinative.com/questions/6326486",
+          "https://hinative.com/questions/2421377",
+          "https://tw.hinative.com/questions/272247",
+          "https://vi.hinative.com/questions/17749734",
+          "https://es.hinative.com/questions/3769169",
+          "https://de.hinative.com/questions/17749734",
+          "https://tw.hinative.com/questions/3769169",
+          "https://ja.hinative.com/questions/17869699",
+          "https://ko.hinative.com/questions/17749734"
         ],
         "candidates": [
-          "smartpartyprep.com",
-          "www.groupon.com",
-          "www.urbanair.com"
+          "de.hinative.com",
+          "es.hinative.com",
+          "hinative.com",
+          "ja.hinative.com",
+          "ko.hinative.com",
+          "tw.hinative.com",
+          "vi.hinative.com"
         ],
         "accepted": [],
         "ownership_evidence": []
