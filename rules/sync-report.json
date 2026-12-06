@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-05 19:49 UTC",
+  "date": "2026-12-06 05:36 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-05 19:49 UTC",
-    "next_index": 117,
+    "checked_at": "2026-12-06 05:36 UTC",
+    "next_index": 141,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -171319,90 +171319,90 @@
         "ownership_evidence": []
       },
       "BiliBiliIntl/BiliBiliIntl.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "BiliBiliIntl",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://terylloy.com/thread/",
-          "https://terylloy.com/1-4-templates-by-tle/",
-          "https://terylloy.com/",
-          "https://terylloy.com/marcus-prints/",
-          "https://terylloy.com/art-gallery-fabrics/?page=2",
-          "https://terylloy.com/glide-thread-1wg11-warm-grey-11/",
-          "https://terylloy.com/80000-colors-yellow-gold/",
-          "https://terylloy.com/3-8-template-s-curve-4/",
-          "https://terylloy.com/shipping-returns-refunds/",
-          "https://terylloy.com/glide-thread-10401-german-granite/"
+          "https://stackoverflow.com/questions/41852686/how-do-you-unit-test-python-dataframes",
+          "https://stackoverflow.com/questions/2678792/can-i-debug-with-python-debugger-when-using-py-test-somehow",
+          "https://www.cdc.gov/covid/es/testing/pruebas-de-covid-19.html",
+          "https://www.cdc.gov/lab-quality/docs/waived-tests/ReadySetTest_2024_Final.pdf",
+          "https://stackoverflow.com/questions/37752273/how-do-i-run-specific-tests-using-dotnet-test",
+          "https://stackoverflow.com/questions/39405701/regression-test-vs-non-regression-test",
+          "https://stackoverflow.com/questions/450027/uninstalling-an-msi-file-from-the-command-line-without-using-msiexec",
+          "https://stackoverflow.com/questions/22627659/run-code-before-and-after-each-test-in-py-test",
+          "https://www.cdc.gov/lab-quality/docs/ReadySetTest_2025_final_508c.pdf",
+          "https://stackoverflow.com/questions/2313704/is-there-a-social-security-number-reserved-for-testing-examples"
         ],
         "candidates": [
-          "terylloy.com",
-          "www.terylloy.com"
+          "instructions.you",
+          "py.test",
+          "stackoverflow.com",
+          "www.cdc.gov"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Binance/Binance.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "Binance",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.binance.com/",
-          "https://accounts.binance.com/en/login",
-          "https://www.binance.com/es",
-          "https://www.binance.bh/en-BH",
-          "https://play.google.com/store/apps/details?id=com.binance.dev&hl=en-US",
           "https://www.binance.us/",
-          "https://www.binance.bh/en-AE/about",
-          "https://en.wikipedia.org/wiki/Binance",
+          "https://www.binance.com/en/markets/overview/",
+          "https://accounts.binance.com/en/login",
+          "https://en.m.wikipedia.org/wiki/Binance",
           "https://web3.binance.com/",
-          "https://accounts.binance.com/es/login"
+          "https://www.binance.us/login",
+          "https://www.forbes.com/sites/digital-assets/2026/10/30/binances-63-billion-hack-started-with-one-engineers-laptop/",
+          "https://support.binance.us/en/articles/9842963-about-binance-us",
+          "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack"
         ],
         "candidates": [
           "accounts.binance.com",
-          "binance.bh",
           "binance.us",
-          "en.wikipedia.org",
-          "play.google.com",
+          "en.m.wikipedia.org",
+          "support.binance.us",
           "web3.binance.com",
-          "www.binance.bh",
           "www.binance.com",
-          "www.binance.us"
+          "www.binance.us",
+          "www.fbi.gov",
+          "www.forbes.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Bing/Bing.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "Bing",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.bing.com/",
-          "https://x.com/bing",
-          "https://www.facebook.com/Bing/",
-          "https://en.wikipedia.org/wiki/Microsoft_Bing",
           "https://www.bing.com/webhp",
-          "https://www.youtube.com/bing",
-          "https://explore.microsoft.com/en-us/bing/features/bing-image-creator",
-          "https://get.bing.com/",
+          "https://in.bing.com/",
           "https://www.microsoft.com/en-ca/bing/",
-          "https://www.microsoft.com/en-ph/bing/"
+          "https://bingapp.microsoft.com/bing",
+          "https://global.bing.com/maps/",
+          "https://get.bing.com/",
+          "https://explore.microsoft.com/en-us/bing",
+          "https://www.microsoft.com/en-my/bing/"
         ],
         "candidates": [
-          "en.wikipedia.org",
+          "bingapp.microsoft.com",
           "explore.microsoft.com",
           "get.bing.com",
+          "global.bing.com",
+          "in.bing.com",
           "microsoft.com",
           "www.bing.com",
-          "www.facebook.com",
-          "www.microsoft.com",
-          "www.youtube.com",
-          "x.com"
+          "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Blizzard/Blizzard.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "Blizzard",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -171411,17 +171411,13 @@
           "https://www.blizzard.com/login",
           "https://download.battle.net/en-us/desktop",
           "https://worldofwarcraft.blizzard.com/en-us/",
-          "https://account.blizzard.com/en-us/signup",
-          "https://overwatch.blizzard.com/en-us/",
           "https://en.wikipedia.org/wiki/Blizzard_Entertainment",
-          "https://account.blizzard.com/account"
+          "https://www.blizzard.com/en-us/company/contact"
         ],
         "candidates": [
-          "account.blizzard.com",
           "battle.net",
           "download.battle.net",
           "en.wikipedia.org",
-          "overwatch.blizzard.com",
           "us.shop.battle.net",
           "worldofwarcraft.blizzard.com",
           "www.blizzard.com"
@@ -171430,50 +171426,42 @@
         "ownership_evidence": []
       },
       "BlockHttpDNS/BlockHttpDNS.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "BlockHttpDNS",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://gptzero.me/",
-          "https://www.zerogpt.com/",
-          "https://gpt-zero.com/",
-          "https://gptzero.me/machine-learning",
-          "https://www.zerogpt.com/ai-humanizer",
-          "https://join.gptzero.me/",
-          "https://zerogpt.net/",
-          "https://gptzero.me/chrome",
-          "https://gptzero.me/pricing"
+          "https://www.disneyplus.com/identity/login",
+          "https://help.disneyplus.com/es/",
+          "https://www.disneyplus.com/commerce/gift",
+          "https://www.disneyplus.com/browse/entity-eaea3ecf-6636-4468-b777-54bb2aee5545",
+          "https://www.disneyplus.com/browse/entity-f7f12d79-cfbe-4eb4-b275-091fd34b6dde",
+          "https://www.disneyplus.com/browse/entity-5297bc1e-3377-496b-bd7f-dab6d86722eb",
+          "https://www.disneyplus.com/en-gb/browse/entity-0a35b05e-b39a-4d17-8786-263962268cbe",
+          "https://www.disneyplus.com/en-gb/commerce/change-subscription",
+          "https://www.disneyplus.com/identity/begin?cid=DSS-OFFDEVICE-LP",
+          "https://www.disneyplus.com/en-gb/identity/login"
         ],
         "candidates": [
-          "gpt-zero.com",
-          "gptzero.me",
-          "gptzero.us",
-          "join.gptzero.me",
-          "node.js",
-          "www.zerogpt.com",
-          "zerogpt.net"
+          "help.disneyplus.com",
+          "www.disneyplus.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Bloomberg/Bloomberg.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "Bloomberg",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.bloomberg.com/",
           "https://www.bloomberg.com/markets",
-          "https://en.wikipedia.org/wiki/Bloomberg_L.P.",
           "https://professional.bloomberg.com/products/bloomberg-terminal/",
-          "https://en.wikipedia.org/wiki/Michael_Bloomberg",
-          "https://www.bloomberg.com/markets/stocks",
+          "https://en.wikipedia.org/wiki/Bloomberg_L.P.",
           "https://www.bloomberg.com/live/us",
-          "https://www.bloomberg.com/canada",
-          "https://www.bloomberg.com/latest"
+          "https://www.bloomberg.com/markets/stocks"
         ],
         "candidates": [
-          "bba.bloomberg.net",
-          "bloomberg.com",
+          "data.bloomberg.com",
           "en.wikipedia.org",
           "professional.bloomberg.com",
           "www.bloomberg.com"
@@ -171482,331 +171470,328 @@
         "ownership_evidence": []
       },
       "Blued/Blued.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "Blued",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.blued.cn/",
           "https://en.wikipedia.org/wiki/Blued_(app)",
-          "https://play.google.com/store/apps/details?id=com.blued.international&hl=en&gl=vn",
-          "https://www.blued.cn/download.html",
           "https://apkpure.com/blued-gay-chat-social/com.soft.blued",
-          "https://blue-city-holdings-co-ltd-blued.en.aptoide.com/app",
-          "https://appsplayground.com/blued-pc-2/",
-          "https://www.browsercam.com/blued-pc-2/",
-          "https://international.blued.com/"
+          "https://mylive.blued.cn/",
+          "https://play.google.com/store/apps/details?id=com.blued.international&hl=en",
+          "https://www.merriam-webster.com/dictionary/blued",
+          "https://www.blued-gtv.online/",
+          "https://blued.com.in/",
+          "https://www.bluestacks.com/apps/social/blued-on-pc.html"
         ],
         "candidates": [
           "apkpure.com",
-          "appsplayground.com",
-          "blue-city-holdings-co-ltd-blued.en.aptoide.com",
+          "blued.com.in",
+          "blued.net",
           "en.wikipedia.org",
-          "international.blued.com",
+          "mylive.blued.cn",
           "play.google.com",
+          "www.blued-gtv.online",
           "www.blued.cn",
-          "www.blued.net",
-          "www.browsercam.com"
+          "www.bluestacks.com",
+          "www.merriam-webster.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "BoXun/BoXun.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "BoXun",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://x.com/TeXgallery",
-          "https://x.com/Latex247",
-          "https://www.instagram.com/lucyloveslatex/",
-          "https://tex.stackexchange.com/questions/691908/new-twitter-symbol",
-          "https://www.instagram.com/wearlatex/",
-          "https://www.instalker.org/tiashilatex",
-          "https://twstalker.com/Alex_Latex_",
-          "https://github.com/wilx/tweet2latex",
-          "https://github.com/bitzl/latex-twitter",
-          "https://ngntipkolamrenang.twstalker.com/LatexOverdose"
+          "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+          "https://apps.microsoft.com/detail/9mz95kl8mr0l?hl=en-US&gl=US",
+          "https://www.microsoft.com/en-us/windows/tips/snipping-tool",
+          "https://en.wikipedia.org/wiki/Snipping_Tool",
+          "https://snippingtool.dev/",
+          "https://apps.microsoft.com/detail/9nwjtlw0p3r9",
+          "https://www.digitalcitizen.life/open-snipping-tool/",
+          "https://snipping-tools.com/shortcuts/",
+          "https://www.microsoft.com/en-us/windows/learning-center/your-guide-snipping-tool",
+          "https://20418-4-78360520.en.softonic.com/"
         ],
         "candidates": [
-          "github.com",
-          "latex.org",
-          "ngntipkolamrenang.twstalker.com",
-          "tex.stackexchange.com",
-          "twstalker.com",
-          "www.instagram.com",
-          "www.instalker.org",
-          "x.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "Bootcss/Bootcss.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
-        "name": "Bootcss",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.houstongrandopera.org/",
-          "https://www.youtube.com/hgopera",
-          "https://en.m.wikipedia.org/wiki/Mercury%28II%29_oxide",
-          "https://dev.houstongrandopera.org/",
-          "https://www.houstongrandopera.org/plan-your-visit",
-          "https://en.m.wikipedia.org/wiki/Houston_Grand_Opera",
-          "https://my.houstongrandopera.org/",
-          "https://hgo.org.uk/",
-          "https://www.houstontheatre.com/hgopera/hgo2026.html",
-          "https://m.youtube.com/watch?v=kDqaXzRbU3A"
-        ],
-        "candidates": [
-          "dev.houstongrandopera.org",
-          "en.m.wikipedia.org",
-          "hgo.org.uk",
-          "m.youtube.com",
-          "my.houstongrandopera.org",
-          "ridealto.com",
-          "www.houstongrandopera.org",
-          "www.houstontheatre.com",
-          "www.youtube.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "BrightCove/BrightCove.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
-        "name": "BrightCove",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.google.com/flights/",
-          "https://www.google.com/travel/flights",
-          "https://www.google.com/travel/flights/flights-from-toronto.html",
-          "https://www.google.com/travel/flights/region/flights-to-united-states.html",
-          "https://www.google.com/travel/flights/flights-from-dublin.html",
-          "https://www.google.com/travel/flights/flights-from-dubai.html",
-          "https://www.google.com/travel/flights/flights-from-manila.html",
-          "https://www.google.com/travel/flights/flights-from-brussels.html",
-          "https://www.google.com/travel/flights/flights-from-bangkok.html",
-          "https://www.google.com/travel/flights/flights-from-oslo.html"
-        ],
-        "candidates": [
-          "www.google.com"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "BritboxUK/BritboxUK.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
-        "name": "BritboxUK",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.microsoft.com/en-us/",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://support.microsoft.com/en-gb/accounts-billing/",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
-          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
-          "https://support.microsoft.com/en-gb/edge/print-in-microsoft-edge",
-          "https://support.microsoft.com/en-gb/outlook/install-or-reinstall-classic-outlook-on-a-windows-pc",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/verifying-your-identity-when-signing-in",
-          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
-          "https://techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614"
-        ],
-        "candidates": [
+          "20418-4-78360520.en.softonic.com",
+          "apps.microsoft.com",
+          "en.wikipedia.org",
+          "snipping-tools.com",
+          "snippingtool.dev",
           "support.microsoft.com",
-          "techcommunity.microsoft.com",
+          "www.digitalcitizen.life",
           "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
+      "Bootcss/Bootcss.yaml": {
+        "checked_at": "2026-12-06 05:36 UTC",
+        "name": "Bootcss",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://support.google.com/googlehealth/answer/14237027?hl=en",
+          "https://support.google.com/android/answer/7664951?hl=en",
+          "https://www.tenforums.com/threads/open-settings-in-windows-10.3326/",
+          "https://www.tenforums.com/network-sharing/32314-updated-list-services-msc-settings-fixing-network.html",
+          "https://support.google.com/accounts/answer/3118621?hl=it",
+          "https://support.google.com/android/thread/304168807/cannot-access-settings-app-no-matter-what-its-like-its-gone-not-matter-how-you-try-to-access-it?hl=en",
+          "https://support.google.com/mail/answer/16789526?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/chrome/answer/95417?hl=en&co=GENIE.Platform%3DDesktop&open_embed_dialog=1&start_dialog_maximized=1&ai1hc=1",
+          "https://support.google.com/accounts/answer/3118621?hl=en-GB",
+          "https://support.google.com/websearch/answer/2839743?hl=en&co=GENIE.Platform=Android"
+        ],
+        "candidates": [
+          "services.msc",
+          "support.google.com",
+          "www.tenforums.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "BrightCove/BrightCove.yaml": {
+        "checked_at": "2026-12-06 05:36 UTC",
+        "name": "BrightCove",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.brightcove.com/",
+          "https://signin.brightcove.com/",
+          "https://en.m.wikipedia.org/wiki/Brightcove",
+          "https://free-trial.brightcove.com/",
+          "https://supportportal.brightcove.com/s/",
+          "https://kollective.brightcove.com/login",
+          "https://www.brightcove.com/products/host-and-stream",
+          "https://www.brightcove.com/products/live-streaming",
+          "https://www.linkedin.com/company/brightcove",
+          "https://trust.brightcove.com/"
+        ],
+        "candidates": [
+          "en.m.wikipedia.org",
+          "free-trial.brightcove.com",
+          "kollective.brightcove.com",
+          "signin.brightcove.com",
+          "supportportal.brightcove.com",
+          "trust.brightcove.com",
+          "www.brightcove.com",
+          "www.linkedin.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "BritboxUK/BritboxUK.yaml": {
+        "checked_at": "2026-12-06 05:36 UTC",
+        "name": "BritboxUK",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://www.maxpreps.com/ca/shafter/shafter-generals/football/",
+          "https://www.maxpreps.com/ca/shafter/shafter-generals/football/schedule/",
+          "https://www.maxpreps.com/ca/delano/delano-tigers/football/schedule/",
+          "https://www.maxpreps.com/ca/wasco/wasco-tigers/football/",
+          "https://www.maxpreps.com/ca/delano/kennedy-thunderbirds/football/",
+          "https://www.maxpreps.com/ca/bakersfield/independence-falcons/football/",
+          "https://www.maxpreps.com/ca/delano/chavez-titans/football/",
+          "https://www.maxpreps.com/ca/coalinga/coalinga-horned-toads/football/",
+          "https://www.maxpreps.com/ca/bakersfield/stockdale-mustangs/football/schedule/",
+          "https://www.maxpreps.com/ca/shafter/shafter-generals/football/roster/"
+        ],
+        "candidates": [
+          "maxpreps.com",
+          "www.maxpreps.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
       "Buypass/Buypass.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "Buypass",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.espn.com/",
-          "https://www.reddit.com/r/ESPN/comments/phys0e/extreme_buffering_on_espn/",
-          "https://www.reddit.com/r/ESPN/comments/1b3sqte/unsportsmanlike_conduct/",
-          "https://www.reddit.com/r/ESPN/comments/16drgvq/pat_mcafee_sucks/",
-          "https://www.reddit.com/r/ESPN/comments/173v8oy/how_can_you_add_a_player_to_a_bench_spot_without/",
-          "https://www.reddit.com/r/fantasyfootball/comments/3kocky/how_to_enable_espn_fractional_scoring/",
-          "https://www.reddit.com/r/ESPN/comments/x88uw6/banned_fantasy_names/",
-          "https://www.reddit.com/r/fantasyfootball/comments/5i75h8/how_do_waiver_priorities_work_for_multiple_claims/",
-          "https://www.reddit.com/r/fantasyfootball/comments/3ltqbc/question_about_espns_stuff_stat/",
-          "https://www.reddit.com/r/fantasyfootball/comments/wp5yvg/faab_settings_on_espn/"
+          "https://www.buypass.com/",
+          "https://www.buypass.com/login",
+          "https://www.buypass.no/",
+          "https://business.buypass.ai/login",
+          "https://www.buypass.no/logg-inn",
+          "https://support.payarc.com/hc/en-us/articles/37977720603799-Buypass-Fiserv",
+          "https://hub.buypass.no/",
+          "https://www.buypass.com/the-company",
+          "https://www.buypass.com/resources/downloads",
+          "https://www.buypass.com/products/buypass-id-smart-card"
         ],
         "candidates": [
-          "www.espn.com",
-          "www.reddit.com"
+          "business.buypass.ai",
+          "buypass.com",
+          "hub.buypass.no",
+          "support.payarc.com",
+          "www.buypass.com",
+          "www.buypass.no"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ByteDance/ByteDance.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "ByteDance",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.bytedance.com/en/",
-          "https://en.wikipedia.org/wiki/ByteDance",
-          "https://www.bytedance.com/en/products",
-          "https://seed.bytedance.com/en/",
+          "https://en.m.wikipedia.org/wiki/ByteDance",
+          "https://www.bytedance.com/en/products-services",
+          "https://seed.bytedance.com/en/seedance2_0",
           "https://joinbytedance.com/",
-          "https://www.britannica.com/money/ByteDance",
+          "https://seed.bytedance.com/en/",
           "https://jobs.bytedance.com/",
-          "https://seed.bytedance.com/en/models",
+          "https://www.britannica.com/money/ByteDance",
           "https://ai.byteplus.com/lumina/en",
-          "https://jobs.bytedance.com/en/login"
+          "https://www.linkedin.com/company/bytedance"
         ],
         "candidates": [
           "ai.byteplus.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "jobs.bytedance.com",
           "joinbytedance.com",
           "seed.bytedance.com",
           "www.britannica.com",
-          "www.bytedance.com"
+          "www.bytedance.com",
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CAS/CAS.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CAS",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cas.org/cas-data/cas-registry",
-          "https://www.cas.org/",
-          "https://go.utah.edu/cas/login",
+          "https://webbook.nist.gov/chemistry/cas-ser/",
+          "https://www.consolidatedadmin.com/",
+          "https://www.cas.org/cas-data",
           "https://www.casact.org/",
           "https://commonchemistry.cas.org/",
-          "https://en.wikipedia.org/wiki/Cas",
-          "https://en.wikipedia.org/wiki/Chemical_Abstracts_Service",
-          "https://www.consolidatedadmin.com/",
-          "https://annual.casact.org/",
-          "https://www.thoughtco.com/what-is-a-cas-number-3975940"
+          "https://en.wikipedia.org/wiki/CAS_Registry_Number",
+          "https://casrai.org/guides/cas-number",
+          "https://portal.app.utah.edu/",
+          "https://cas.pharmasources.com/"
         ],
         "candidates": [
-          "annual.casact.org",
+          "cas.pharmasources.com",
+          "casrai.org",
           "commonchemistry.cas.org",
           "en.wikipedia.org",
-          "go.utah.edu",
+          "information.such",
+          "portal.app.utah.edu",
+          "webbook.nist.gov",
           "www.cas.org",
           "www.casact.org",
-          "www.consolidatedadmin.com",
-          "www.thoughtco.com"
+          "www.consolidatedadmin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CBS/CBS.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CBS",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cbs.com/",
+          "https://gaithersburg.cbsclass.org/",
           "https://www.cbsnews.com/",
-          "https://www.cbs.com/schedule/",
+          "https://www.cbs.com/live-tv/stream/cbs-news/",
           "https://www.cbssports.com/",
-          "https://www.cbsnews.com/live/",
           "https://en.wikipedia.org/wiki/CBS",
-          "https://www.tvinsider.com/network/cbs/schedule/",
-          "https://en.wikipedia.org/wiki/List_of_programs_broadcast_by_CBS",
-          "https://www.cbs.com/shows/",
-          "https://www.cbs.com/shows/all/"
+          "https://www.cbsnews.com/live/"
         ],
         "candidates": [
-          "cbs.com",
           "en.wikipedia.org",
+          "gaithersburg.cbsclass.org",
           "www.cbs.com",
           "www.cbsnews.com",
-          "www.cbssports.com",
-          "www.tvinsider.com"
+          "www.cbssports.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CCB/CCB.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CCB",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.oregon.gov/CCB/Pages/default.aspx",
-          "https://www.corporatecompliance.org/certification",
-          "https://ccb.com/eng/home/index.shtml",
-          "https://ccb.gov/",
-          "https://www.ccbcreditservices.com/",
+          "https://www.bankccb.com/",
           "https://www.bankccb.com/digital-banking",
-          "https://www2.ccb.com/chn/home/ebank/new/intro/web/index.shtml",
-          "https://www.fnbo.com/pages/ccb",
-          "https://www.ccb.org.co/",
-          "https://ccb-inc.com/"
+          "https://www.oregon.gov/CCB/Pages/default.aspx",
+          "https://ccb.gov/",
+          "https://en.wikipedia.org/wiki/CCB",
+          "https://ccb.com/eng/home/index.shtml",
+          "https://ibsbjstar.ccb.com.cn/CCBIS/V6/STY1/CN/login.jsp"
         ],
         "candidates": [
-          "ccb-inc.com",
           "ccb.com",
           "ccb.gov",
-          "m.ccb.com",
+          "en.wikipedia.org",
+          "ibsbjstar.ccb.com.cn",
           "www.bankccb.com",
-          "www.ccb.org.co",
-          "www.ccbcreditservices.com",
-          "www.corporatecompliance.org",
-          "www.fnbo.com",
-          "www.oregon.gov",
-          "www2.ccb.com"
+          "www.oregon.gov"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CCTV/CCTV.yaml": {
-        "checked_at": "2026-11-19 05:43 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CCTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.wikipedia.org/wiki/Closed-circuit_television",
-          "https://tv.cctv.com/",
           "https://english.cctv.com/",
-          "https://www.amazon.com/cctv-systems/s?k=cctv+systems",
-          "https://tv.cctv.com/live/",
-          "https://www.britannica.com/technology/closed-circuit-television",
+          "https://tv.cctv.com/",
+          "https://en.wikipedia.org/wiki/Closed-circuit_television",
+          "https://tv.cctv.com/live/cctv4/",
           "https://opencctv.org/",
-          "https://en.wikipedia.org/wiki/Closed-circuit_television_camera",
-          "https://www.homedepot.com/b/Electrical-Home-Security-Security-Camera-Systems/CCTV/N-5yc1vZc1xvZ1z19vbo",
-          "https://www.verkada.com/blog/cctv-security-cameras/"
+          "https://www.cctv.com/english/live/",
+          "https://www.cctv.org/",
+          "https://www.cctvplus.com/",
+          "https://english.cctv.com/english/media/",
+          "https://www.amazon.com/Surveillance-Cameras/b?node=898400"
         ],
         "candidates": [
           "amazon.com",
           "cctv.com",
+          "cctvplus.com",
           "en.wikipedia.org",
           "english.cctv.com",
+          "ltd.all",
           "opencctv.org",
           "tv.cctv.com",
           "www.amazon.com",
-          "www.britannica.com",
-          "www.homedepot.com",
-          "www.verkada.com"
+          "www.cctv.com",
+          "www.cctv.org",
+          "www.cctvplus.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CEB/CEB.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CEB",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.ceb.com/",
-          "https://research.ceb.com/login",
           "https://www.ceb.org/",
-          "https://www.ceb.lk/",
-          "https://payment.ceb.lk/instantpay",
-          "https://www.ceb.com/products/onlaw-pro/",
+          "https://research.ceb.com/login",
+          "https://unsceb.org/",
           "https://store.ceb.com/",
-          "https://en.wikipedia.org/wiki/CEB_Inc.",
-          "https://store.ceb.com/pages/contact-us",
-          "https://ceb.mu/"
+          "https://www.ceb.lk/",
+          "https://www.ceb.org/conf2027/",
+          "https://www.ceb.com/resources/",
+          "https://payment.ceb.lk/instantpay",
+          "https://store.ceb.com/collections/all"
         ],
         "candidates": [
-          "ceb.mu",
-          "en.wikipedia.org",
           "payment.ceb.lk",
           "research.ceb.com",
           "store.ceb.com",
+          "unsceb.org",
           "www.ceb.com",
           "www.ceb.lk",
           "www.ceb.org"
@@ -171815,102 +171800,99 @@
         "ownership_evidence": []
       },
       "CETV/CETV.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CETV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://blaze-and-the-monster-machines.fandom.com/wiki/The_Pickle_Family_Campout",
-          "https://blaze-and-the-monster-machines.fandom.com/wiki/The_Pickle_Family_Campout/Trivia",
-          "https://blaze-and-the-monster-machines.fandom.com/wiki/The_Pickle_Family_Song",
-          "https://www.wcostream.tv/blaze-and-the-monster-machines-season-4-episode-2-the-pickle-family-campout",
-          "https://blaze-and-the-monster-machines.fandom.com/wiki/The_Pickle_Family_Campout/Transcript",
-          "https://blaze-and-the-monster-machines.fandom.com/wiki/Pickle",
-          "https://m.wcostream.tv/blaze-and-the-monster-machines-season-4-episode-2-the-pickle-family-campout",
-          "https://blaze-and-the-monster-machines.fandom.com/wiki/The_Pickle_Family_Campout/Gallery/1",
-          "https://nickstoryjr.fandom.com/wiki/Blaze_and_the_Monster_Machines/The_Pickle_Family_Campout",
-          "https://www.youtube.com/watch?v=baDX-tgT2Yg"
+          "https://www.youtube.com/",
+          "https://support.google.com/youtube/answer/6361049?hl=en",
+          "https://support.google.com/youtube/threads?hl=en",
+          "https://obsproject.com/tr",
+          "https://obsproject.com/forum/resources/youtube-chat-transparent-background-solely-css.486/",
+          "https://support.google.com/youtube/answer/174084?hl=en&co=GENIE.Platform%3Ddesktop",
+          "https://support.google.com/youtube/answer/157177?hl=en-gb&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/youtube/answer/3227660?hl=en&co=GENIE.Platform%3DAndroid",
+          "https://support.google.com/youtube/answer/7361503?hl=en&co=GENIE.Platform%3DAndroid",
+          "https://support.google.com/youtube/answer/2398242?hl=en-gb&co=GENIE.Platform%3DDesktop"
         ],
         "candidates": [
-          "blaze-and-the-monster-machines.fandom.com",
-          "m.wcostream.tv",
-          "nickstoryjr.fandom.com",
-          "www.nickjr.co.uk",
-          "www.wcostream.tv",
+          "obsproject.com",
+          "support.google.com",
           "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CGB/CGB.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CGB",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://cgbgrain.com/",
           "https://cgb.com/",
+          "https://cgbgrain.com/",
           "https://cgb.com/find-us/",
-          "https://www.youtube.com/@covertgoblue",
-          "https://www.eaton.com/content/dam/eaton/products/conduit-cable-and-wire-management/crouse-hinds/catalog-pages/crouse-hinds-cgb-cge-cgfp-catalog-page.pdf",
+          "https://www.cgbfr.com/",
+          "https://cgb.com.au/",
           "https://cgbgrain.com/cash-bids/",
-          "https://www.cgbfr.com/"
+          "https://www.eaton.com/content/dam/eaton/products/conduit-cable-and-wire-management/crouse-hinds/catalog-pages/crouse-hinds-cgb-cge-cgfp-catalog-page.pdf",
+          "https://www.linkedin.com/company/cgb-enterprises",
+          "https://www.cgbmentors.com/learn/account/signin",
+          "https://cgb.agricharts.com/"
         ],
         "candidates": [
+          "cgb.agricharts.com",
           "cgb.com",
+          "cgb.com.au",
           "cgb.fr",
           "cgbgrain.com",
           "www.cgbfr.com",
+          "www.cgbmentors.com",
           "www.eaton.com",
-          "www.youtube.com"
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CHT/CHT.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CHT",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://chatgpt.com/g/g-NiC7X4RdN-chatcgp",
-          "https://platform.openai.com/onboarding?app=chat",
-          "https://chatgpt.com/download/",
           "https://www.cht.com/en/",
-          "https://htcc.org/",
           "https://htcc.org/find-a-cht",
-          "https://www.getahome.org/",
-          "https://www.cht.com/",
-          "https://cht.gov.in/",
-          "https://cht.co.nz/"
+          "https://chatgpt.com/en-EN/overview/",
+          "https://htcc.org/user",
+          "https://www.chtgroup.com/",
+          "https://www.chthealthcare.com/"
         ],
         "candidates": [
           "chatgpt.com",
-          "cht.co.nz",
-          "cht.gov.in",
           "htcc.org",
-          "platform.openai.com",
           "www.cht.com",
-          "www.getahome.org"
+          "www.chtgroup.com",
+          "www.chthealthcare.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CIBN/CIBN.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CIBN",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cibng.org/",
           "https://portal.cibng.org/cb_login.asp",
-          "https://www.cibng.org/membership-categories/",
           "https://thecibn.com/",
           "https://cibnus.org/",
+          "https://portal.cibng.org/cb_apply.asp",
+          "https://new.cibng.org/",
           "https://cibnconnect.com/",
           "https://en.wikipedia.org/wiki/Chartered_Institute_of_Bankers_of_Nigeria",
-          "https://new.cibng.org/",
-          "https://backoffice.cibng.org/",
-          "https://portal.cibng.org/cb_syllabshop_login.asp"
+          "https://www.cibng.org/membership-categories/",
+          "https://en.wikipedia.org/wiki/CIBN"
         ],
         "candidates": [
-          "backoffice.cibng.org",
           "cibnconnect.com",
           "cibnus.org",
           "en.wikipedia.org",
@@ -171923,64 +171905,53 @@
         "ownership_evidence": []
       },
       "CKJR/CKJR.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CKJR",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.zillow.com/homedetails/343-Maple-Rd-Maple-NC-27956/81646775_zpid/",
-          "https://www.redfin.com/NC/Maple/343-Maple-Rd-27956/home/128430556",
-          "https://www.realtor.com/realestateandhomes-detail/343-Maple-Rd_Maple_NC_27956_M51712-70363",
-          "https://www.trulia.com/home/343-maple-rd-maple-nc-27956-81646775",
-          "https://www.homes.com/property/343-maple-rd-maple-nc/ywqfkp4fvw713/",
-          "https://www.spokeo.com/NC/Maple/343-Maple-Rd",
-          "https://www.propertyreach.com/nc/maple/343-maple-rd/98278107",
-          "https://maps.google.com/",
-          "https://www.realtor.com/realestateandhomes-detail/343-Padgett-Rd_Maple-Hill_NC_28454_M61828-64493",
-          "https://www.mapquest.com/us/north-carolina/maple-nc-283597555"
+          "https://www.thefalcoholic.com/atlanta-falcons-coaching-staff/90867/atlanta-falcons-head-coaching-search-2026-tracking-candidates-reports-and-rumors-klint-kubiak-anthony-weaver-kevin-stefanski",
+          "https://www.thefalcoholic.com/",
+          "https://www.thefalcoholic.com/atlanta-falcons-odds/97164/falcons-vs-bears-odds-week-6-opening-lines-point-spread-total",
+          "https://www.thefalcoholic.com/atlanta-falcons-draft/92419/falcons-2027-compensatory-picks-atlanta-set-to-have-three-additional-selections-next-year-nfl-draft",
+          "https://www.thefalcoholic.com/atlanta-falcons-odds/97354/falcons-vs-49ers-odds-week-7-opening-lines-point-spread-total",
+          "https://www.thefalcoholic.com/atlanta-falcons-training-camp/94932/practice-notes-kevin-stefanski-drake-london-cash-jones-defense-pads-tackling",
+          "https://www.thefalcoholic.com/atlanta-falcons-rumors",
+          "https://www.thefalcoholic.com/atlanta-falcons-analysis/98714/falcons-vs-vikings-what-will-week-12s-win-or-loss-mean-for-atlanta",
+          "https://www.thefalcoholic.com/atlanta-falcons-roster/94896/atlanta-falcons-roster-by-jersey-number-last-name-nfl-2026",
+          "https://www.thefalcoholic.com/atlanta-falcons-draft/98471/falcons-mock-draft-2027-who-will-atlanta-prioritize-with-a-top-10-pick"
         ],
         "candidates": [
-          "homes.com",
-          "maps.google.com",
-          "propertyreach.com",
-          "realtor.com",
-          "www.homes.com",
-          "www.mapquest.com",
-          "www.propertyreach.com",
-          "www.realtor.com",
-          "www.redfin.com",
-          "www.spokeo.com",
-          "www.trulia.com",
-          "www.zillow.com"
+          "www.thefalcoholic.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "CMB/CMB.yaml": {
-        "checked_at": "2026-11-19 19:54 UTC",
+        "checked_at": "2026-12-06 05:36 UTC",
         "name": "CMB",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://online.cmbnv.com/",
           "https://en.wikipedia.org/wiki/Cosmic_microwave_background",
           "https://www.coffeemeetsbagel.com/",
-          "https://www.custommadebetter.com/",
-          "https://www.cmbnv.com/personal/products/personal-banking/cmb-personal-online-banking",
           "https://cmbonline.org/",
+          "https://online.cmbnv.com/",
+          "https://www.custommadebetter.com/",
+          "https://cmbteam.com/",
+          "https://www.cmbnv.com/personal/products/personal-banking/cmb-personal-online-banking",
           "https://www.cmbnv.com/",
-          "https://www.cmb.fr/reseau-bancaire-cooperatif/web/accueil",
-          "https://english.cmbchina.com/"
+          "https://sciencenotes.org/cosmic-microwave-background-radiation-cmb-or-cmbr/",
+          "https://www.space.com/33892-cosmic-microwave-background.html"
         ],
         "candidates": [
-          "cmb.fr",
           "cmbonline.org",
+          "cmbteam.com",
           "en.wikipedia.org",
-          "english.cmbchina.com",
           "online.cmbnv.com",
-          "www.cmb.fr",
-          "www.cmblabs.com",
+          "sciencenotes.org",
           "www.cmbnv.com",
           "www.coffeemeetsbagel.com",
-          "www.custommadebetter.com"
+          "www.custommadebetter.com",
+          "www.space.com"
         ],
         "accepted": [],
         "ownership_evidence": []
