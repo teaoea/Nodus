@@ -1,6 +1,6 @@
 # name: 哔哩哔哩 App 去广告
 # category: 广告过滤
-# description: 清理 B 站 App 的开屏广告和首页、竖屏推荐中的明确广告卡片。
+# description: 拦截 B 站 App 开屏、首页/竖屏推荐流、视频详情、搜索、顶部活动、直播横幅与广告投放接口中的广告内容。
 # icon: https://raw.githubusercontent.com/teaoea/shell/main/plugins/Bilibili/assets/bilibili.png
 
 mitm:
@@ -8,14 +8,29 @@ mitm:
   hosts:
     - app.bilibili.com
     - app.biliapi.net
+    - app.biliapi.com
+    - api.bilibili.com
+    - api.biliapi.net
+    - api.biliapi.com
+    - api.live.bilibili.com
+    - cm.bilibili.com
 
 rewrites:
-  - name: 常规开屏
+  - name: 拦截广告投放与埋点接口
     url:
-      - '^https://app.bilibili.com/x/v2/splash/(?:list|show|event/list2)$'
-      - '^https://app.bilibili.com:443/x/v2/splash/(?:list|show|event/list2)$'
-      - '^https://app.biliapi.net/x/v2/splash/(?:list|show|event/list2)$'
-      - '^https://app.biliapi.net:443/x/v2/splash/(?:list|show|event/list2)$'
+      - 'https://cm.bilibili.com/cm/api/**'
+      - 'https://cm.bilibili.com:443/cm/api/**'
+    phase: request
+    action: abort
+
+  - name: 清除开屏与品牌闪屏广告
+    url:
+      - '^https://app.bilibili.com/x/v2/splash/(?:list|show|event/list2|brand/list|topview)$'
+      - '^https://app.bilibili.com:443/x/v2/splash/(?:list|show|event/list2|brand/list|topview)$'
+      - '^https://app.biliapi.net/x/v2/splash/(?:list|show|event/list2|brand/list|topview)$'
+      - '^https://app.biliapi.net:443/x/v2/splash/(?:list|show|event/list2|brand/list|topview)$'
+      - '^https://app.biliapi.com/x/v2/splash/(?:list|show|event/list2|brand/list|topview)$'
+      - '^https://app.biliapi.com:443/x/v2/splash/(?:list|show|event/list2|brand/list|topview)$'
     phase: request
     when:
       method: GET
@@ -29,31 +44,14 @@ rewrites:
       body:
         text: '{"code":0,"message":"0","ttl":1,"data":{"list":[],"show":[],"event_list":[],"keep_ids":[],"max_time":0}}'
 
-  - name: 品牌开屏
-    url:
-      - 'https://app.bilibili.com/x/v2/splash/brand/list'
-      - 'https://app.bilibili.com:443/x/v2/splash/brand/list'
-      - 'https://app.biliapi.net/x/v2/splash/brand/list'
-      - 'https://app.biliapi.net:443/x/v2/splash/brand/list'
-    phase: request
-    when:
-      method: GET
-    action: respond
-    response:
-      status: 200
-      headers:
-        set:
-          Content-Type: application/json; charset=utf-8
-          Cache-Control: no-store
-      body:
-        text: '{"code":0,"message":"0","ttl":1,"data":{"list":[],"show":[],"event_list":[]}}'
-
-  - name: 明确标记的推荐流广告
+  - name: 过滤首页与竖屏推荐流广告
     url:
       - '^https://app.bilibili.com/x/v2/feed/index(?:/story)?$'
       - '^https://app.bilibili.com:443/x/v2/feed/index(?:/story)?$'
       - '^https://app.biliapi.net/x/v2/feed/index(?:/story)?$'
       - '^https://app.biliapi.net:443/x/v2/feed/index(?:/story)?$'
+      - '^https://app.biliapi.com/x/v2/feed/index(?:/story)?$'
+      - '^https://app.biliapi.com:443/x/v2/feed/index(?:/story)?$'
     phase: response
     when:
       method: GET
@@ -73,41 +71,198 @@ rewrites:
             test: any
             conditions:
               - {test: in, field: /is_ad, values: [true, 1, '1']}
+              - {test: in, field: /is_ad_loc, values: [true, 1, '1']}
               - {test: non-empty-object, field: /ad_info}
-              - test: all
-                conditions:
-                  - {test: in, field: /card_type, values: [cm_v2, cm_double_v9]}
-                  - test: in
-                    field: /card_goto
-                    values: [ad_web_s, ad_av, ad_web_gif, ad_player, ad_inline_3d, ad_inline_eggs, ad_inline_av]
-        # 横幅只处理已确认的类型；缺失或形状不明的 banner_item 保留。
+              - {test: in, field: /card_type, values: [cm_v1, cm_v2, cm_double_v7, cm_double_v9, cm_single_v9]}
+              - test: in
+                field: /card_goto
+                values:
+                  - ad_web_s
+                  - ad_web
+                  - ad_av
+                  - ad_web_gif
+                  - ad_player
+                  - ad_large
+                  - ad_ogv
+                  - ad_live
+                  - ad_dynamic
+                  - ad_story
+                  - ad_inline_3d
+                  - ad_inline_eggs
+                  - ad_inline_av
+                  - ad_inline_live
+                  - ad_inline_ogv
+                  - ad_inline_choose
+                  - ad_inline_choose_team
         - op: filter-nested
           path: /data/items
           within: /banner_item
           when:
-            test: all
+            test: in
+            field: /card_goto
+            values: [banner]
+          predicate:
+            test: any
             conditions:
-              - {test: in, field: /card_type, values: [banner_v8]}
-              - {test: in, field: /card_goto, values: [banner]}
-          predicate: {test: in, field: /type, values: [ad]}
+              - {test: in, field: /type, values: [ad]}
+              - {test: in, field: /is_ad, values: [true, 1, '1']}
+              - {test: non-empty-object, field: /ad_info}
         - op: filter-where
           path: /data/items
           predicate:
             test: all
             conditions:
-              - {test: in, field: /card_type, values: [banner_v8]}
               - {test: in, field: /card_goto, values: [banner]}
               - {test: empty-array, field: /banner_item}
 
-  # 对应 BilibiliEnhance.plugin 的 hide_search_discovery 参数，默认关闭。
-  # 启用后只删除搜索发现页的两类已知模块，保留历史和未知模块。
-  - name: 隐藏搜索发现页的热搜和推荐
+  - name: 清理视频详情页广告与商业推荐
+    url:
+      - '^https://app.bilibili.com/x/v2/view(?:/detail)?$'
+      - '^https://app.bilibili.com:443/x/v2/view(?:/detail)?$'
+      - '^https://app.biliapi.net/x/v2/view(?:/detail)?$'
+      - '^https://app.biliapi.net:443/x/v2/view(?:/detail)?$'
+      - '^https://app.biliapi.com/x/v2/view(?:/detail)?$'
+      - '^https://app.biliapi.com:443/x/v2/view(?:/detail)?$'
+      - '^https://api.bilibili.com/x/v2/view(?:/detail)?$'
+      - '^https://api.bilibili.com:443/x/v2/view(?:/detail)?$'
+      - '^https://api.biliapi.net/x/v2/view(?:/detail)?$'
+      - '^https://api.biliapi.net:443/x/v2/view(?:/detail)?$'
+      - '^https://api.biliapi.com/x/v2/view(?:/detail)?$'
+      - '^https://api.biliapi.com:443/x/v2/view(?:/detail)?$'
+    phase: response
+    when:
+      method: GET
+      status: 200
+      content-type: application/json
+    action: modify-response
+    response:
+      json:
+        - op: require-equals
+          path: /code
+          equals: 0
+        - op: remove
+          path: /data/cms
+        - op: remove
+          path: /data/cm_config
+        - op: remove
+          path: /data/cm_ipad
+        - op: filter-where
+          path: /data/relates
+          predicate:
+            test: any
+            conditions:
+              - {test: in, field: /is_ad, values: [true, 1, '1']}
+              - {test: in, field: /is_ad_loc, values: [true, 1, '1']}
+              - {test: non-empty-object, field: /ad_info}
+              - {test: in, field: /goto, values: [cm, ad, special_s]}
+
+  - name: 清理搜索框推广词
+    url:
+      - 'https://app.bilibili.com/x/v2/search/defaultwords'
+      - 'https://app.bilibili.com:443/x/v2/search/defaultwords'
+      - 'https://app.biliapi.net/x/v2/search/defaultwords'
+      - 'https://app.biliapi.net:443/x/v2/search/defaultwords'
+      - 'https://app.biliapi.com/x/v2/search/defaultwords'
+      - 'https://app.biliapi.com:443/x/v2/search/defaultwords'
+    phase: request
+    when:
+      method: GET
+    action: respond
+    response:
+      status: 200
+      headers:
+        set:
+          Content-Type: application/json; charset=utf-8
+          Cache-Control: no-store
+      body:
+        text: '{"code":0,"message":"0","ttl":1,"data":{"trackid":"","param":"","show":"","word":"","show_front":0,"exp_str":""}}'
+
+  - name: 过滤搜索结果中的推广卡片
+    url:
+      - '^https://app.bilibili.com/x/v2/search(?:/type)?$'
+      - '^https://app.bilibili.com:443/x/v2/search(?:/type)?$'
+      - '^https://app.biliapi.net/x/v2/search(?:/type)?$'
+      - '^https://app.biliapi.net:443/x/v2/search(?:/type)?$'
+      - '^https://app.biliapi.com/x/v2/search(?:/type)?$'
+      - '^https://app.biliapi.com:443/x/v2/search(?:/type)?$'
+    phase: response
+    when:
+      method: GET
+      status: 200
+      content-type: application/json
+    action: modify-response
+    response:
+      json:
+        - op: require-equals
+          path: /code
+          equals: 0
+        - op: filter-where
+          path: /data/item
+          predicate:
+            test: any
+            conditions:
+              - {test: in, field: /is_ad, values: [true, 1, '1']}
+              - {test: in, field: /is_ad_loc, values: [true, 1, '1']}
+              - {test: non-empty-object, field: /ad_info}
+              - {test: in, field: /linktype, values: [esports, game_ad, ad]}
+
+  - name: 清除顶部活动弹窗与推广皮肤
+    url:
+      - '^https://app.bilibili.com/x/resource/(?:top/activity|show/skin)$'
+      - '^https://app.bilibili.com:443/x/resource/(?:top/activity|show/skin)$'
+      - '^https://app.biliapi.net/x/resource/(?:top/activity|show/skin)$'
+      - '^https://app.biliapi.net:443/x/resource/(?:top/activity|show/skin)$'
+      - '^https://app.biliapi.com/x/resource/(?:top/activity|show/skin)$'
+      - '^https://app.biliapi.com:443/x/resource/(?:top/activity|show/skin)$'
+    phase: response
+    when:
+      method: GET
+      status: 200
+      content-type: application/json
+    action: modify-response
+    response:
+      json:
+        - op: require-equals
+          path: /code
+          equals: 0
+        - op: remove
+          path: /data/online
+        - op: remove
+          path: /data/common_equip
+
+  - name: 过滤直播首页广告横幅
+    url:
+      - 'https://api.live.bilibili.com/xlive/app-interface/v2/index/feed'
+      - 'https://api.live.bilibili.com:443/xlive/app-interface/v2/index/feed'
+    phase: response
+    when:
+      method: GET
+      status: 200
+      content-type: application/json
+    action: modify-response
+    response:
+      json:
+        - op: require-equals
+          path: /code
+          equals: 0
+        - op: require-array
+          path: /data/card_list
+        - op: filter-where
+          path: /data/card_list
+          predicate:
+            test: in
+            field: /card_type
+            values: [banner_v1, banner_v2, activity_card_v1]
+
+  - name: 隐藏搜索发现页热搜与推荐
     enable: false
     url:
-      - https://app.bilibili.com/x/v2/search/square
-      - https://app.bilibili.com:443/x/v2/search/square
-      - https://app.biliapi.net/x/v2/search/square
-      - https://app.biliapi.net:443/x/v2/search/square
+      - 'https://app.bilibili.com/x/v2/search/square'
+      - 'https://app.bilibili.com:443/x/v2/search/square'
+      - 'https://app.biliapi.net/x/v2/search/square'
+      - 'https://app.biliapi.net:443/x/v2/search/square'
+      - 'https://app.biliapi.com/x/v2/search/square'
+      - 'https://app.biliapi.com:443/x/v2/search/square'
     phase: response
     when:
       method: GET
@@ -123,4 +278,7 @@ rewrites:
           path: /data
         - op: filter-where
           path: /data
-          predicate: {test: in, field: /type, values: [trending, recommend]}
+          predicate:
+            test: in
+            field: /type
+            values: [trending, recommend]
