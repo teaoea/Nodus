@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-06 19:49 UTC",
+  "date": "2026-12-07 05:57 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-06 19:49 UTC",
-    "next_index": 165,
+    "checked_at": "2026-12-07 05:57 UTC",
+    "next_index": 189,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -154044,26 +154044,29 @@
         "ownership_evidence": []
       },
       "Cloud/AmazonCloud/AmazonCloud.list": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "AmazonCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.youtube.com/",
-          "https://support.google.com/youtube/answer/9158808?hl=en&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/youtubetv/community-guide/294051734/understanding-the-youtube-tv-interface?hl=en",
-          "https://obsproject.com/forum/tags/youtube/",
-          "https://obsproject.com/forum/resources/youtube-chat-transparent-background-solely-css.486/",
-          "https://support.google.com/youtube/answer/7612539?hl=en",
-          "https://support.google.com/families/answer/7507744?hl=en&co=GENIE.Platform%3DAndroid",
-          "https://support.google.com/youtube/?hl=el",
-          "https://support.google.com/youtube/answer/7298539?hl=en",
-          "https://support.google.com/youtube/answer/174084?hl=en&co=GENIE.Platform%3Ddesktop"
+          "https://www.timeanddate.com/worldclock/canada/regina",
+          "https://time.now/regina/",
+          "https://www.timeanddate.com/time/zone/canada/regina",
+          "https://24timezones.com/Regina/time",
+          "https://www.timeincanada.ca/city/regina.html",
+          "https://worldclocklive.com/time/regina/",
+          "https://justthetime.com/regina/",
+          "https://24timezones.com/Saskatchewan/time",
+          "https://time.now/province/saskatchewan/",
+          "https://www.thetimenow.com/canada/regina"
         ],
         "candidates": [
-          "obsproject.com",
-          "sheerid.com",
-          "support.google.com",
-          "www.youtube.com"
+          "24timezones.com",
+          "justthetime.com",
+          "time.now",
+          "worldclocklive.com",
+          "www.thetimenow.com",
+          "www.timeanddate.com",
+          "www.timeincanada.ca"
         ],
         "accepted": [],
         "ownership_evidence": []
@@ -172502,279 +172505,281 @@
         "ownership_evidence": []
       },
       "ChinaTelecom/ChinaTelecom.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "ChinaTelecom",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.amazon.com/Richard-Scarrys-Day-Airport-Pictureback/dp/0375812024",
-          "https://www.museumofflightstore.org/a-day-at-the-airport-richard-scarrys.html",
-          "https://www.scribd.com/document/471267864/A-day-at-the-airport-pdf",
-          "https://www.penguinrandomhouse.com/books/161281/richard-scarrys-a-day-at-the-airport-by-written-and-illustrated-by-richard-scarry/",
-          "https://www.powells.com/book/richard-scarrys-a-day-at-the-airport-9780375812026",
-          "https://books.google.com/books/about/A_Day_at_the_Airport.html?id=xBtamwEACAAJ",
-          "https://www.amazon.com/richard-scarry-airport/s?k=richard+scarry+airport",
-          "https://www.barnesandnoble.com/w/richard-scarrys-a-day-at-the-airport-richard-scarry/1006540638",
-          "https://books.google.com/books/about/Richard_Scarry_s_Busy_Busy_Airport.html?id=WkKREAAAQBAJ",
-          "https://www.abebooks.com/9780613862516/Richard-Scarrys-Day-Airport-Scarry-0613862511/plp"
+          "https://www.timeanddate.com/date/dateadd.html",
+          "https://timedatecalc.com/30-days-from-today",
+          "https://www.inchcalculator.com/days-from/30-days-from-today/",
+          "https://calculator-online.net/30-days-from-today/",
+          "https://www.calculator.net/date-calculator.html",
+          "https://dashcalculator.com/calculators/days-from-today?days=30",
+          "https://calculator.today/30-days-from-today",
+          "https://www.thecalculatorsite.com/time/days/30",
+          "https://calculat.io/en/date/count/30--days--from--today",
+          "https://www.convertunits.com/dates/daysfromnow/30"
         ],
         "candidates": [
-          "amazon.com",
-          "books.google.com",
-          "www.abebooks.com",
-          "www.amazon.com",
-          "www.barnesandnoble.com",
-          "www.museumofflightstore.org",
-          "www.penguinrandomhouse.com",
-          "www.powells.com",
-          "www.scribd.com"
+          "calculat.io",
+          "calculator-online.net",
+          "calculator.today",
+          "dashcalculator.com",
+          "timeanddate.com",
+          "timedatecalc.com",
+          "www.calculator.net",
+          "www.convertunits.com",
+          "www.inchcalculator.com",
+          "www.thecalculatorsite.com",
+          "www.timeanddate.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChinaTest/ChinaTest.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "ChinaTest",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.teamworkonline.com/hockey-jobs/echl/echl-league-office",
-          "https://www.sports-careers.com/ahl",
-          "https://www.teamworkonline.com/hockey-jobs/theahl/ahl-league-office",
-          "https://www.workinginhockey.com/",
-          "https://www.sports-careers.com/hockey-jobs",
-          "https://www.indeed.com/q-Sports-Media-Communications-Nhl-jobs.html",
-          "https://theahl.com/corporate-opportunities",
-          "https://hockeyjobs.com/",
-          "https://www.jobsinsports.com/hockey-jobs",
-          "https://www.nhl.com/info/careers"
+          "https://www.wowhead.com/forever/guide/library-book-locations-and-rewards",
+          "https://wowhandbook.com/library-books/",
+          "https://wow.gg/guides/wow-forever-library-books",
+          "https://www.method.gg/wow-forever/wow-forever-all-library-books-locations-and-rewards",
+          "https://www.sportskeeda.com/mmo/all-wow-forever-library-book-locations-known-far",
+          "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-library-books-guide/",
+          "https://www.mmoexp.com/News/wow-forever-library-books-guide-all-locations-tips-rewards-20-book-ring.html",
+          "https://overgear.com/guides/wow-forever/library-books/",
+          "https://conquestcapped.com/guides/wow-forever/wow-forever-library-books/",
+          "https://allthings.how/wow-forever-library-books-all-locations-and-rewards/"
         ],
         "candidates": [
-          "hockeyjobs.com",
-          "indeed.com",
-          "nhl.com",
-          "theahl.com",
-          "www.indeed.com",
-          "www.jobsinsports.com",
-          "www.nhl.com",
-          "www.sports-careers.com",
-          "www.teamworkonline.com",
-          "www.workinginhockey.com"
+          "allthings.how",
+          "conquestcapped.com",
+          "leprestore.com",
+          "overgear.com",
+          "wow.gg",
+          "wowhandbook.com",
+          "www.method.gg",
+          "www.mmoexp.com",
+          "www.sportskeeda.com",
+          "www.wowhead.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChinaUnicom/ChinaUnicom.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "ChinaUnicom",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
-          "https://help.openai.com/en/articles/20001499-luna-reserve-in-codex-and-chatgpt-work",
-          "https://openai.com/es-419/index/gpt-4o-and-more-tools-to-chatgpt-free/",
-          "https://help.openai.com/en/articles/8313359-is-chatgpt-biased",
-          "https://community.openai.com/t/chatgpt-plus-paid-but-still-stuck-on-free-plan-no-gpt-4-access/1204724",
-          "https://community.openai.com/t/chat-gpt-4-plus-subscription-across-devices/393440",
-          "https://openai.com/index/chatgpt-for-veterans/",
-          "https://developers.openai.com/api/reference/overview",
-          "https://platform.openai.com/onboarding",
-          "https://developers.openai.com/api/docs/models/gpt-image-1.5"
+          "https://www.mohela.com/",
+          "https://myaccount.mohela.studentaid.gov/Route/Inbox",
+          "https://servicing.mohela.com/default.aspx",
+          "https://myaccount.servicing.mohela.com/Route/SpecifyForEachLoan",
+          "https://mohela.studentaid.gov/DL/FAQs/DLNewUser.aspx",
+          "https://servicing.mohela.com/Content/pages/Common/Welcome.aspx",
+          "https://ree.servicing.mohela.com/Home/",
+          "https://mohela.studentaid.gov/DL/resourceCenter/MakingPayments.aspx",
+          "https://portal.mohela.studentaid.gov/Account/Login",
+          "https://schools.mohela.com/LoginProcess/secure/account/loginStep1.aspx"
         ],
         "candidates": [
-          "cdn.openai.com",
-          "community.openai.com",
-          "developers.openai.com",
-          "help.openai.com",
-          "openai.com",
-          "platform.openai.com"
+          "mohela.studentaid.gov",
+          "myaccount.mohela.studentaid.gov",
+          "myaccount.servicing.mohela.com",
+          "portal.mohela.studentaid.gov",
+          "ree.servicing.mohela.com",
+          "schools.mohela.com",
+          "servicing.mohela.com",
+          "studentaid.gov",
+          "www.mohela.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Chromecast/Chromecast.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "Chromecast",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.google.com/cast/chromecast/home",
-          "https://www.google.com/cast/setup/",
           "https://support.google.com/chromecast/answer/3228332?hl=en",
-          "https://en.m.wikipedia.org/wiki/Chromecast",
+          "https://www.google.com/cast/setup/",
           "https://www.amazon.com/chromecast/s?k=chromecast",
-          "https://support.google.com/chromecast/?hl=en",
+          "https://en.wikipedia.org/wiki/Chromecast",
           "https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&st=Chromecast",
           "https://play.google.com/store/apps/details?id=com.google.android.apps.mediashell&hl=en",
-          "https://www.amazon.com/chromecast-device/s?k=chromecast+device",
-          "https://www.tomsguide.com/us/what-is-google-chromecast,news-17637.html"
+          "https://support.google.com/chromecast/answer/6006232?hl=en",
+          "https://store.google.com/us/product/google_tv_streamer?hl=en-US",
+          "https://www.walmart.com/browse/electronics/google-chromecast/3944_77622_7549938_1229631_3314258"
         ],
         "candidates": [
           "amazon.com",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
           "play.google.com",
+          "store.google.com",
           "support.google.com",
+          "walmart.com",
           "www.amazon.com",
           "www.bestbuy.com",
           "www.google.com",
-          "www.tomsguide.com"
+          "www.walmart.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChuangKeTie/ChuangKeTie.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "ChuangKeTie",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://stthomastheapostlecatholicchurch.com/wordpress/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/bulletins/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/st-bridget/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/who-we-are/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/contact-us/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/our-history/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/legacy-campaign/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/category/bulletins/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/ccd-religious-education/",
-          "https://stthomastheapostlecatholicchurch.com/wordpress/upcoming-events/"
+          "https://plus.espn.com/mlbtv",
+          "https://plus.espn.com/nflbundle",
+          "https://www.espn.com/nfl/teams",
+          "https://support.espn.com/hc/en-us/articles/40375339514260-What-is-ESPN-Unlimited",
+          "https://support.espn.com/hc/en-us/articles/13625304066836-ESPN-Select-Unlimited-in-bundled-subscriptions-with-Disney-and-Hulu",
+          "https://m.espn.com/general/index",
+          "https://global.espn.com/football/",
+          "https://secure.web.plus.espn.com/identity/login",
+          "https://global.espn.com/football/scoreboard"
         ],
         "candidates": [
-          "cross.sept14",
-          "stthomastheapostlecatholicchurch.com"
+          "global.espn.com",
+          "m.espn.com",
+          "mlb.tv",
+          "plus.espn.com",
+          "secure.web.plus.espn.com",
+          "support.espn.com",
+          "www.espn.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ChunYou/ChunYou.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "ChunYou",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.wikipedia.org/wiki/Adam_LaRoche",
-          "https://www.baseball-reference.com/players/l/larocad01.shtml",
-          "https://buckcommander.com/pages/adam-laroche",
-          "https://e3rf.org/about/",
-          "https://www.hookandbarrel.com/hunting/adam-laroche-from-baseball-and-buck-commander-to-fighting-human-traffickers",
-          "https://www.tmz.com/people/adam-la-roche/",
-          "https://www.inc.com/bill-murphy-jr/this-man-retired-and-gave-up-13-million-because-he-cant-bring-his-son-to-work-a.html",
-          "https://www.facebook.com/adam.laroche.2025/",
-          "https://www.mlb.com/player/adam-laroche-425560",
-          "https://www.espn.com/mlb/player/stats/_/id/5879/adam-laroche"
+          "https://www.microsoft.com/en-us/",
+          "https://techcommunity.microsoft.com/category/microsoft365",
+          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+          "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+          "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+          "https://support.microsoft.com/en-gb/contactus",
+          "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313",
+          "https://support.microsoft.com/en-gb/windows/hardware/bluetooth/pair-a-bluetooth-device-in-windows"
         ],
         "candidates": [
-          "baseball-reference.com",
-          "buckcommander.com",
-          "e3rf.org",
-          "en.wikipedia.org",
-          "inc.com",
-          "www.baseball-reference.com",
-          "www.espn.com",
-          "www.facebook.com",
-          "www.hookandbarrel.com",
-          "www.inc.com",
-          "www.mlb.com",
-          "www.tmz.com"
+          "support.microsoft.com",
+          "techcommunity.microsoft.com",
+          "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cisco/Cisco.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "Cisco",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cisco.com/",
           "https://www.netacad.com/",
-          "https://www.netacad.com/cisco-packet-tracer",
           "https://www.cisco.com/site/us/en/about/index.html",
+          "https://www.cisco.org/",
           "https://en.wikipedia.org/wiki/Cisco",
-          "https://id.cisco.com/ui/v1.0/profile-ui/personal",
-          "https://careers.cisco.com/global/en/home",
+          "https://www.netacad.com/login",
+          "https://id.cisco.com/ui/v1.0/profile-ui",
           "https://careers.cisco.com/global/en/search-results",
-          "https://learningnetwork.cisco.com/s/",
-          "https://directory.cisco.com/"
+          "https://careers.cisco.com/global/en/home",
+          "https://learningnetwork.cisco.com/s/"
         ],
         "candidates": [
           "careers.cisco.com",
-          "directory.cisco.com",
           "en.wikipedia.org",
           "id.cisco.com",
           "learningnetwork.cisco.com",
           "www.cisco.com",
+          "www.cisco.org",
           "www.netacad.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Civitai/Civitai.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "Civitai",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://civitai.com/",
-          "https://civitai.red/tools/civitai",
+          "https://civitai.red/generate",
           "https://civitai.com/models",
-          "https://civitai.red/models/827184/wai-illustrious-sdxl",
-          "https://civitaicn.com/",
-          "https://civitai.aiproducthub.cn/",
-          "https://civitai.vip/",
-          "https://civitai.com/tag/lora",
-          "https://civitai.com/ecosystems",
-          "https://civitai.red/models/2735032/master-krea2"
+          "https://en.wikipedia.org/wiki/Civitai",
+          "https://github.com/civitai/civitai",
+          "https://huggingface.co/Civitai",
+          "https://civitai.com/tools/civitai",
+          "https://civitai.com/images",
+          "https://civitai.com/train",
+          "https://civitai.com/ecosystems"
         ],
         "candidates": [
-          "civitai.aiproducthub.cn",
           "civitai.com",
           "civitai.red",
-          "civitai.vip",
-          "civitaicn.com"
+          "en.wikipedia.org",
+          "github.com",
+          "huggingface.co"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Classic/Classic.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "Classic",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.classic.com/",
           "https://www.merriam-webster.com/dictionary/classic",
           "https://en.wikipedia.org/wiki/Classic",
-          "https://classics.autotrader.com/classic-cars-for-sale/for-sale-in-Gilbert-Arizona-85295",
-          "https://classic.minecraft.net/",
-          "https://classiccars.com/listings/find?state=arizona",
-          "https://www.youtube.com/watch?v=1vhxu2zdPOM",
-          "https://classics.autotrader.com/",
           "https://dictionary.cambridge.org/dictionary/english/classic",
-          "https://www.wowhead.com/classic/guide/classic-plus-overview"
+          "https://www.merriam-webster.com/thesaurus/classic",
+          "https://classiccars.com/listings/find",
+          "https://www.dictionary.com/browse/classic",
+          "https://www.britannica.com/dictionary/classic",
+          "https://classicautosales.com/",
+          "https://www.thefreedictionary.com/classic"
         ],
         "candidates": [
-          "browsehappy.com",
           "classic.com",
-          "classic.minecraft.net",
+          "classicautosales.com",
           "classiccars.com",
-          "classics.autotrader.com",
           "dictionary.cambridge.org",
+          "dictionary.com",
           "en.wikipedia.org",
+          "www.britannica.com",
           "www.classic.com",
+          "www.dictionary.com",
           "www.merriam-webster.com",
-          "www.wowhead.com",
-          "www.youtube.com"
+          "www.thefreedictionary.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Claude/Claude.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "Claude",
         "status": "checked",
         "sources": [
           "https://claude.com/",
-          "https://claude.ai/",
-          "https://claude.ai/?hl=es&authuser=0",
+          "https://claude.ai/login",
           "https://claude.com/product/overview",
           "https://platform.claude.com/login",
-          "https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account",
-          "https://www.anthropic.com/",
           "https://en.wikipedia.org/wiki/Claude_(AI)",
-          "https://support.claude.com/en/articles/10065433-install-claude-desktop",
-          "https://academy.claude.com/"
+          "https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account",
+          "https://claude.com/download",
+          "https://claude.com/pricing",
+          "https://claude.com/solutions/agents",
+          "https://academy.claude.com/courses/claude-101"
         ],
         "candidates": [
           "academy.claude.com",
@@ -172783,15 +172788,14 @@
           "en.wikipedia.org",
           "platform.claude.com",
           "support.claude.com",
-          "www.anthropic.com"
+          "support.unfortunately"
         ],
         "accepted": [
           "academy.claude.com",
           "claude.ai",
           "claude.com",
           "platform.claude.com",
-          "support.claude.com",
-          "www.anthropic.com"
+          "support.claude.com"
         ],
         "ownership_evidence": [
           "https://code.claude.com/docs/en/network-config",
@@ -172800,121 +172804,169 @@
         ]
       },
       "Cloud/360Cloud/360Cloud.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "360Cloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.walmart.com/",
-          "https://www.reddit.com/r/WalmartSellers/",
-          "https://www.reddit.com/r/walmart_RX/",
-          "https://www.northeastshooters.com/xen/threads/breaking-multiple-victims-stabbed-at-michigan-walmart-suspect-in-custody.497053/page-3",
-          "https://www.reddit.com/r/walmart/comments/4wlgp4/when_you_applied_online_did_you_have_to_put_your/",
-          "https://www.reddit.com/r/tires/comments/1aq1hy1/avoid_walmart_goodyear_kelly_and_douglas_tires/",
-          "https://www.reddit.com/r/walmart/comments/7eurqd/find_hire_date/",
-          "https://www.reddit.com/r/walmart/comments/6t4nye/remove_associate_discount_from_account/",
-          "https://www.reddit.com/r/Frugal/comments/zeowak/walmart_plus/",
-          "https://www.reddit.com/r/AskAnAmerican/comments/14jrd39/what_do_you_think_about_walmart/"
+          "https://www.wyndhamhotels.com/days-inn/minneapolis-minnesota/days-inn-hotel-university-ave-se",
+          "https://www.wyndhamhotels.com/days-inn/hotel-deals1/government-discount",
+          "https://careers.wyndhamhotels.com/",
+          "https://careers.wyndhamhotels.com/viewalljobs/",
+          "https://hoteljobs.wyndhamhotels.com/",
+          "https://development.wyndhamhotels.com/",
+          "https://www.wyndhamhotels.com/days-inn/contact-us",
+          "https://www.wyndhamhotels.com/americinn/sauk-centre-minnesota/americinn-lodge-and-suites-sauk-centre/overview",
+          "https://www.wyndhamhotels.com/es-xl/days-inn",
+          "https://www.wyndhamhotels.com/wyndham/burnsville-minnesota/wyndham-minneapolis-south-burnsville/dining"
         ],
         "candidates": [
-          "thepostmillennial.com",
-          "walmart.com",
-          "www.northeastshooters.com",
-          "www.reddit.com",
-          "www.walmart.com"
+          "careers.wyndhamhotels.com",
+          "development.wyndhamhotels.com",
+          "hoteljobs.wyndhamhotels.com",
+          "www.wyndhamhotels.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloud/AkamaiCloud/AkamaiCloud.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "AkamaiCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us",
-          "https://account.microsoft.com/account",
-          "https://m365.cloud.microsoft/",
-          "https://account.microsoft.com/account-checkup",
-          "https://myaccount.microsoft.com/",
-          "https://support.microsoft.com/en-us/",
-          "https://myaccount.microsoft.com/%C2%A0-%3E",
-          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-          "https://en.wikipedia.org/wiki/Microsoft",
-          "https://apps.microsoft.com/"
+          "https://www.khou.com/article/news/politics/national-politics/part-rally-and-part-rescue-mission-what-the-gops-first-ever-midterm-convention-signals-ahead-of-november/285-68e5a534-1e6a-4544-8906-a39a11e2631f"
         ],
         "candidates": [
-          "account.microsoft.com",
-          "apps.microsoft.com",
-          "en.wikipedia.org",
-          "m365.cloud.microsoft",
-          "myaccount.microsoft.com",
-          "support.microsoft.com",
-          "www.microsoft.com"
+          "www.khou.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloud/BaiduCloud/BaiduCloud.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "BaiduCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us/",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://support.microsoft.com/en-gb/accounts-billing/",
-          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
-          "https://support.microsoft.com/en-gb/edge/print-in-microsoft-edge",
-          "https://support.microsoft.com/en-gb/outlook/install-or-reinstall-classic-outlook-on-a-windows-pc",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/verifying-your-identity-when-signing-in",
-          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
-          "https://techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614"
+          "https://mail.yahoo.com/",
+          "https://apps.apple.com/us/app/yahoo-mail-your-email-inbox/id577586159",
+          "https://www.facebook.com/YahooMail/",
+          "https://help.yahoo.com/kb/SLN36709.html",
+          "https://login.yahoo.com/",
+          "https://mail.yahoo.com/%EF%BC%89%E3%80%82",
+          "https://play.google.com/store/apps/details?id=com.yahoo.mobile.client.android.mail&hl=en_US",
+          "https://www.yahoo.com/",
+          "https://login.yahoo.com/account/create",
+          "https://mobile.yahoo.com/mail"
         ],
         "candidates": [
-          "support.microsoft.com",
-          "techcommunity.microsoft.com",
-          "www.microsoft.com"
+          "apps.apple.com",
+          "help.yahoo.com",
+          "login.yahoo.com",
+          "mail.yahoo.com",
+          "mobile.yahoo.com",
+          "play.google.com",
+          "www.facebook.com",
+          "www.yahoo.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloud/CloudCN/CloudCN.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "CloudCN",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://support.google.com/youtubemusic/thread/198823490/i-uploaded-a-lot-of-music-to-youtube-music-can-i-download-those-albums-i-could-with-google-play?hl=en",
-          "https://support.google.com/youtube/answer/6308288?hl=en-GB",
-          "https://support.google.com/youtube/answer/7437518?hl=de",
-          "https://support.google.com/youtube/answer/9674101?hl=en",
-          "https://support.google.com/youtube/thread/240581678/hasil-download-di-beranda-youtube-tidak-ada?hl=id",
-          "https://support.google.com/pixelphone/?hl=it",
-          "https://support.google.com/youtube/answer/3376882?hl=nl",
-          "https://support.google.com/youtube/answer/56100?hl=en-GB&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/youtube/answer/7437518?hl=en",
-          "https://support.google.com/youtube/answer/3227660?hl=ja&co=GENIE.Platform%3DAndroid"
+          "https://markets.businessinsider.com/index/dow_jones",
+          "https://markets.businessinsider.com/index/cac_40",
+          "https://markets.businessinsider.com/futures/dow-futures",
+          "https://markets.businessinsider.com/index/nasdaq_100",
+          "https://markets.businessinsider.com/index/market-capitalization/dow_jones",
+          "https://markets.businessinsider.com/",
+          "https://markets.businessinsider.com/index/chart-tool/dow_jones",
+          "https://markets.businessinsider.com/index/market-movers/nasdaq_100",
+          "https://markets.businessinsider.com/index/research/dow_jones",
+          "https://markets.businessinsider.com/index/dividends/dow_jones"
         ],
         "candidates": [
-          "support.google.com",
-          "takeout.google.com"
+          "markets.businessinsider.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloud/CloudGlobal/CloudGlobal.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "CloudGlobal",
         "status": "needs_ownership_evidence",
         "sources": [
+          "https://time.is/IST",
+          "https://www.timeanddate.com/time/zones/ist",
+          "https://www.onlinedigitalclock.com/country/in/",
+          "https://www.timeanddate.com/worldclock/india",
+          "https://savvytime.com/converter/ist",
+          "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+          "https://www.indiatime.co.in/",
+          "https://24timezones.com/time-zone/ist",
+          "https://time.is/Delhi",
+          "https://aflipclock.com/time/ist/"
+        ],
+        "candidates": [
+          "24timezones.com",
+          "aflipclock.com",
+          "en.wikipedia.org",
+          "savvytime.com",
+          "time.is",
+          "timeanddate.com",
+          "www.indiatime.co.in",
+          "www.onlinedigitalclock.com",
+          "www.timeanddate.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "Cloud/HiNet/HiNet.yaml": {
+        "checked_at": "2026-12-07 05:57 UTC",
+        "name": "HiNet",
+        "status": "needs_ownership_evidence",
+        "sources": [
+          "https://time.is/Australia",
+          "https://www.timeanddate.com/worldclock/australia",
+          "https://www.timeanddate.com/worldclock/australia/sydney",
+          "https://time.now/countries/australia/",
+          "https://en.wikipedia.org/wiki/Time_in_Australia",
+          "https://24timezones.com/Australia/time",
+          "https://24timezones.com/Sydney/time",
+          "https://www.timezone-map.com/country-australia",
+          "https://time.is/Sydney",
+          "https://www.rapidtables.com/calc/time/australia-time.html"
+        ],
+        "candidates": [
+          "24timezones.com",
+          "en.wikipedia.org",
+          "rapidtables.com",
+          "time.is",
+          "time.now",
+          "timeanddate.com",
+          "www.rapidtables.com",
+          "www.timeanddate.com",
+          "www.timezone-map.com"
+        ],
+        "accepted": [],
+        "ownership_evidence": []
+      },
+      "Cloud/HuaweiCloud/HuaweiCloud.yaml": {
+        "checked_at": "2026-12-07 05:57 UTC",
+        "name": "HuaweiCloud",
+        "status": "needs_ownership_evidence",
+        "sources": [
           "https://www.microsoft.com/en-us/",
+          "https://techcommunity.microsoft.com/category/microsoft365",
           "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://support.microsoft.com/en-gb/accounts-billing/",
-          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
-          "https://support.microsoft.com/en-gb/edge/print-in-microsoft-edge",
-          "https://support.microsoft.com/en-gb/outlook/install-or-reinstall-classic-outlook-on-a-windows-pc",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/verifying-your-identity-when-signing-in",
-          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4499798",
-          "https://techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614"
+          "https://support.microsoft.com/en-us/accounts-billing/work-school/manage-organizations-for-a-work-or-school-account-in-the-my-account-portal",
+          "https://techcommunity.microsoft.com/blog/outlook/copilot-in-outlook-new-agentic-experiences-for-email-and-calendar/4514601",
+          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
+          "https://support.microsoft.com/en-us/accounts-billing/manage/help-us-secure-your-account",
+          "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+          "https://support.microsoft.com/en-gb/contactus",
+          "https://techcommunity.microsoft.com/discussions/windowsinsiderprogram/windows-12-64-bit-download/4023313"
         ],
         "candidates": [
           "support.microsoft.com",
@@ -172924,192 +172976,115 @@
         "accepted": [],
         "ownership_evidence": []
       },
-      "Cloud/HiNet/HiNet.yaml": {
-        "checked_at": "2026-11-20 05:32 UTC",
-        "name": "HiNet",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.hinet.org/",
-          "https://play.google.com/store/apps/details?id=com.hinettvin&hl=en-US",
-          "https://hinet.hilabs.com/",
-          "https://webmail.hinet.net/",
-          "https://uhcc.hawaii.edu/hinethawaii/",
-          "https://vpn.hinet.org/remote/login?lang=en",
-          "https://hinet.sa/index-en.html",
-          "https://hinet-iptv.en.softonic.com/android",
-          "https://webmail.hinet.net/index_en.html",
-          "https://github.com/TomTomTommi/HiNet"
-        ],
-        "candidates": [
-          "github.com",
-          "hinet-iptv.en.softonic.com",
-          "hinet.hilabs.com",
-          "hinet.sa",
-          "play.google.com",
-          "uhcc.hawaii.edu",
-          "vpn.hinet.org",
-          "webmail.hinet.net",
-          "www.hinet.org"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
-      "Cloud/HuaweiCloud/HuaweiCloud.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
-        "name": "HuaweiCloud",
-        "status": "needs_ownership_evidence",
-        "sources": [
-          "https://www.foxnews.com/",
-          "https://news.google.com/",
-          "https://www.cnn.com/",
-          "https://apnews.com/",
-          "https://abcnews.com/",
-          "https://www.npr.org/sections/news/",
-          "https://www.nbcnews.com/",
-          "https://www.cbsnews.com/",
-          "https://www.bbc.com/news",
-          "https://www.bbc.co.uk/news"
-        ],
-        "candidates": [
-          "abcnews.com",
-          "apnews.com",
-          "cnn.com",
-          "nbcnews.com",
-          "news.google.com",
-          "www.bbc.co.uk",
-          "www.bbc.com",
-          "www.cbsnews.com",
-          "www.cnn.com",
-          "www.foxnews.com",
-          "www.nbcnews.com",
-          "www.npr.org"
-        ],
-        "accepted": [],
-        "ownership_evidence": []
-      },
       "Cloud/JingDongCloud/JingDongCloud.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "JingDongCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.m.wikipedia.org/wiki/Doha",
-          "https://visitqatar.com/intl-en/about-qatar/doha",
-          "https://visitqatar.com/",
-          "https://www.tripadvisor.com/Attractions-g294009-Activities-Doha.html",
-          "https://www.britannica.com/place/Doha",
-          "https://www.tripadvisor.com/Tourism-g294009-Doha-Vacations.html",
-          "https://www.google.com/maps/search/Doha,%20Qatar",
-          "https://en.m.wikipedia.org/wiki/Qatar",
-          "https://www.timeoutdoha.com/things-to-do/best-things-to-do-in-doha",
-          "https://www.mapsofworld.com/where-is/doha.html"
+          "https://therokuchannel.roku.com/browse/w.Y8MrKG1Rdvhg1YNGMj8VhPdZqyR4rVI414xelqWLhzL9M3rQRaTlBzwR57VRCmj68q6KPaI8dd78lVRWFYayVy1y93fDW3V09G0Ru30Q2BbvxPUPB6BQxljrcGVyZdvl5MsJLMPBgqGWHNAYA14ek8H7Px2zp3qYt4Z0pwK/howdy",
+          "https://www.roku.com/whats-on/the-roku-channel/premium-subscriptions/howdy",
+          "https://app.roku.com/browse/w.Y8MrKG1Rdvhg1YNGMj8VhPdZqyR4rVI414xelqWLhzL9M3rQRaTlBzwR57VRCmj68q6KPaI8dd78lVRWFYayVy1y93fDW3V09G0Ru30Q2BbvxPUPB6BQxljrcGVyZdvl5MsJLMPBgqGWHNAYA14ek8H7Px2zp3qYt4Z0pwK/howdy",
+          "https://therokuchannel.roku.com/browse/w.gxJR9eWGLvh2jR9Pv8Jeij50vydAZpsY3YlbV6MZCDPp5rjekmcyKVo694k6C65YQ4YxpVIzDmPJjyx3h7gax5Y87ycxM60NgxVqcymkVjgMeBSrx41ka1eYSL1PBp5WWMtDry0Yq8KwUKre9xovGGCZq6rPDYNAS9rJGJPPD9hN6Rgp5m85UbKBrw9D3DsJxLGMBPl4I9yZQk7Z4qcdN4R07bwYcG4YWbMzPMFQRVqp0Yx6UYy6Z5p6wpuJNDY3VJkDUeRYq4z9pkCpYZ3Dedm0imzy0r33lZFPx2MxqRa3UJ0vDa0VALiVy2RL3Dxqtvep4kmVDeIzjJ4J5xWBhVQoNdx3RySq6QNQJqwjCZGZzVJ7o6CzKypP3VNZCMkepRgxYPs5o0MDK1MysdNbD0KVNjcVdNyV00PwT6jrbLPQoLte39mKARWPCQ4mQ0bz0KsoyNerBbVMsD1W8qygPrtKwWN8wlKPfd6VKmepQ7fLMYK5pWDbSl9wLxNlQZFj8AlM97evFwBvVJKzY7SRDdw1NYlNtRQzQp5NQBFjVb2gxgzZHAvAVMQ1bMHzgm67jNqbfD0VN19eW1FgPmPaAqogiox8JqRj4LuywR0kvlmytvZRR9ezbeHqgg7ZY5R1ig1439V1bKS5lyKje77xs0lrw483gAuVK91PgK97C2zZo3xo4GsP5RrRWdbxhQMZwKzqe9tJ87ypA3RJTjdbNBrjyQCBNyqBQ64zsGNMPr9PKPF1eLZgNqRLu8JpA8d04DSdWgv8bPb8caerMDejJgCxzQ4xdra8IgPpRm3PDPSPKD7p2Wjjf76q57deP9trQGQWwJApTv7ppayqJNFMdx1Mz8p7HJjm2GmvQYtbaGmMaBQefx9NWxvlkPhqZM39mP8ZIP682M2V94FDGepDAjJYsRPG5AlRRviWqzYgJ222IJxaPJrK04SLW9KxdwB4srPplLeDjACKw52KDBJlf1bmxQDr3ehxm1PJqLL2FmR2aKPZb7s0dDkKvp6kC5rdWKYwadfd9RQyxLjyCqJVR8lANqFMQgq47Wo6hV5jYwkZ4gsd464Lz1QWsg75ywwR1zuVe1VP3gv/more",
+          "https://www.justwatch.com/us/provider/howdy-amazon-channel",
+          "https://howdy.tamu.edu/",
+          "https://lifehacker.com/entertainment/roku-howdy-streaming-service",
+          "https://en.wikipedia.org/wiki/Howdy_(streaming_service)",
+          "https://www.amazon.com/gp/video/channel/5fda004c-63d8-f503-9d37-463a40b44979/",
+          "https://support.roku.com/article/manage-or-cancel-a-howdy-subscription"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
-          "visitqatar.com",
-          "www.britannica.com",
-          "www.google.com",
-          "www.mapsofworld.com",
-          "www.timeoutdoha.com",
-          "www.tripadvisor.com"
+          "app.roku.com",
+          "en.wikipedia.org",
+          "howdy.tamu.edu",
+          "lifehacker.com",
+          "support.roku.com",
+          "therokuchannel.roku.com",
+          "www.amazon.com",
+          "www.justwatch.com",
+          "www.roku.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloud/KingsoftCloud/KingsoftCloud.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "KingsoftCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.foxnews.com/outkick-sports",
-          "https://www.foxnews.com/person/t/jackson-thompson",
-          "https://radio.foxnews.com/podcast/",
-          "https://noticias.foxnews.com/outkick-sports",
-          "https://nation.foxnews.com/featured/",
-          "https://www.foxnews.com/media/teachers-union-spent-nearly-8m-crush-school-choice-biological-sports-measures-report-finds",
-          "https://www.foxnews.com/sports/fcc-commissioner-backs-frustrated-american-sports-fans-leagues-pivot-streaming-services",
-          "https://www.foxnews.com/politics/watch-hearing-erupts-dem-chair-tries-sidestep-gop-transgender-sports-bills-theyre-petrified",
-          "https://www.foxnews.com/sports/transgender-athlete-fires-back-critics-spotlight-increases-girls-volleyball-participation",
-          "https://www.foxnews.com/sports/trump-pardons-5-former-nfl-stars-wide-ranging-crimes"
+          "https://www.twincities.com/2026/09/10/trump-pledge-5000-payments-midterms/"
         ],
         "candidates": [
-          "nation.foxnews.com",
-          "noticias.foxnews.com",
-          "radio.foxnews.com",
-          "www.foxnews.com"
+          "www.twincities.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloud/NeteaseCloud/NeteaseCloud.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "NeteaseCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://my.viabenefits.com/account/azure/signin.html",
-          "https://help.viabenefits.com/help-articles/sign-into-via-benefits",
-          "https://viabenefits.com/",
-          "https://app.viabenefits.com/account/alreadysignedin",
-          "https://my.viabenefits.com/",
-          "https://app.via.tools/sign_in",
-          "https://app.viabenefits.com/account/signup",
-          "https://help.viabenefits.com/help-articles/tag/Sign+In",
-          "https://www.viabenefitsaccounts.com/acclaim/index.html",
-          "https://help.viabenefits.com/"
+          "https://www.hyatt.com/hyatt-centric/en-US/denct-hyatt-centric-downtown-denver",
+          "https://www.hyatt.com/grand-hyatt/en-US/denrd-grand-hyatt-denver",
+          "https://travel.usnews.com/hotels/b-hyatt_hotels_resorts/denver_co/",
+          "https://www.tripadvisor.in/Hotels-g33388-zfb9253-Denver_Colorado-Hotels.html",
+          "https://www.tripadvisor.com/Hotel_Review-g33388-d23469488-Reviews-Hyatt_Centric_Downtown_Denver-Denver_Colorado.html",
+          "https://www.tripadvisor.com/HotelsNear-g33388-d83046-Grand_Hyatt_Denver-Denver_Colorado.html",
+          "https://www.booking.com/hotel/us/hyatt-centric-downtown-denver.html",
+          "https://www.hotels.com/ho2186007936/hyatt-centric-downtown-denver-denver-united-states-of-america/",
+          "https://www.hotels.com/ho110150/grand-hyatt-denver-denver-united-states-of-america/",
+          "https://www.booking.com/hotel/us/thompson-denver.html"
         ],
         "candidates": [
-          "app.via.tools",
-          "app.viabenefits.com",
-          "help.viabenefits.com",
-          "my.viabenefits.com",
-          "viabenefits.com",
-          "www.viabenefitsaccounts.com"
+          "hotels.com",
+          "travel.usnews.com",
+          "www.booking.com",
+          "www.hotels.com",
+          "www.hyatt.com",
+          "www.tripadvisor.com",
+          "www.tripadvisor.in"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloud/TencentCloud/TencentCloud.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "TencentCloud",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://french.literotica.com/stories",
-          "https://www.literotica.com/favorites/most-favorite-authors",
-          "https://www.literotica.com/",
-          "https://tags.literotica.com/",
-          "https://tags.literotica.com/story/",
-          "https://forum.literotica.com/whats-new/",
-          "https://forum.literotica.com/forums/amateur-pic-feedback.8/",
-          "https://i.literotica.com/stories/signup.php",
-          "https://french.tags.literotica.com/francais/",
-          "https://french.literotica.com/new/stories"
+          "https://docs.google.com/",
+          "https://support.google.com/docs/answer/148833?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/docs/answer/7068618?hl=fi&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/docs/answer/190843?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/docs/answer/12014036?hl=en",
+          "https://support.google.com/docs/answer/16722399?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/docs/?hl=fi",
+          "https://support.google.com/docs/answer/7505592?hl=en",
+          "https://support.google.com/docs/?hl=fr",
+          "https://support.google.com/docs/answer/11528737?hl=en&co=GENIE.Platform%3DDesktop"
         ],
         "candidates": [
-          "forum.literotica.com",
-          "french.literotica.com",
-          "french.tags.literotica.com",
-          "i.literotica.com",
-          "literotica.com",
-          "tags.literotica.com",
-          "www.literotica.com"
+          "docs.google.com",
+          "support.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cloudflare/Cloudflare.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "Cloudflare",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cloudflare.com/",
           "https://dash.cloudflare.com/login",
-          "https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/download/",
-          "https://speed.cloudflare.com/",
-          "https://www.cloudflare.com/en-gb/",
-          "https://dash.cloudflare.com/sign-up",
           "https://en.wikipedia.org/wiki/Cloudflare",
+          "https://developers.cloudflare.com/cloudflare-one/team-and-resources/devices/cloudflare-one-client/download/",
+          "https://www.cloudflare.com/en-gb/",
+          "https://speed.cloudflare.com/",
+          "https://dash.cloudflare.com/one/home",
           "https://www.cloudflare.net/home/default.aspx",
-          "https://developers.cloudflare.com/tunnel/",
-          "https://www.cloudflare.com/plans/free/"
+          "https://dash.cloudflare.com/sign-up",
+          "https://www.cloudflare.com/plans/"
         ],
         "candidates": [
           "dash.cloudflare.com",
@@ -173123,27 +173098,24 @@
         "ownership_evidence": []
       },
       "Cloudflarecn/Cloudflarecn.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-07 05:57 UTC",
         "name": "Cloudflarecn",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://mail.google.com/mail",
-          "https://support.google.com/mail/answer/56256?hl=hu-hu",
-          "https://stackoverflow.com/questions/77937829/how-do-i-get-gmail-com-domain-verified",
-          "https://support.google.com/mail/answer/8494?hl=es&co=GENIE.Platform%3DAndroid",
-          "https://stackoverflow.com/questions/1516754/connecting-to-smtp-gmail-com-via-command-line",
-          "https://support.google.com/mail/answer/8494?hl=pt&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/answer/8494?hl=en-GB&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/answer/56256?hl=de",
-          "https://support.google.com/mail/answer/8494?hl=pt-BR&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/mail/answer/8494?hl=it&co=GENIE.Platform%3DDesktop"
+          "https://www.zhihu.com/question/58369738",
+          "https://www.zhihu.com/question/301984586",
+          "https://support.google.com/accounts/thread/204410625/how-to-i-find-the-last-known-ping-of-my-phone?hl=en",
+          "https://support.google.com/websearch/?hl=ar",
+          "https://www.zhihu.com/question/43306006",
+          "https://www.zhihu.com/question/30711594",
+          "https://www.zhihu.com/question/51873340",
+          "https://www.zhihu.com/question/290510632",
+          "https://www.zhihu.com/question/400901311",
+          "https://www.zhihu.com/question/24737068"
         ],
         "candidates": [
-          "gmail.com",
-          "mail.google.com",
-          "smtp.gmail.com",
-          "stackoverflow.com",
-          "support.google.com"
+          "support.google.com",
+          "www.zhihu.com"
         ],
         "accepted": [],
         "ownership_evidence": []
