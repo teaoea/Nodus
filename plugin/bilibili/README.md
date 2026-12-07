@@ -14,12 +14,6 @@
 
 ## 安装地址
 
-在 Fluxa 的插件表单中填写以下三项，再点「保存」。
-
-- **名称**填写 `B站优化插件`。
-- **类型**填写 `广告过滤`。这是必填的分类字段。
-- **订阅地址**粘贴下面的 URL。
-
 ```text
 https://raw.githubusercontent.com/teaoea/Nodus/main/plugin/bilibili/bilibili.plugin.yaml
 ```
@@ -27,7 +21,5 @@ https://raw.githubusercontent.com/teaoea/Nodus/main/plugin/bilibili/bilibili.plu
 ## 加载
 
 通过支持本地资源的宿主加载 `plugin/bilibili/bilibili.plugin.yaml`。主配置在 `plugin-providers` 中声明插件来源，宿主通过 `resources.plugins` 提供同名启用项、插件 ID 和 YAML 的绝对路径。若宿主只支持从 URL 添加插件，需使用能够返回该 YAML 原文的 HTTPS 地址。
-
-主配置需要开启 MitM，并提供非空的 `mitm.hosts`。可登记插件涉及的 `app.bilibili.com` 和 `app.biliapi.net`。客户端需要信任宿主 CA，流量也需要经过 Core 的 MitM 入口。主配置中的 `mitm.bypass` 优先，解密按主机启用，复写按插件内列出的路径生效。
 
 停用插件可恢复后续请求的原始行为。已缓存的开屏内容可能仍会显示，清理 B 站缓存后重新打开可验证新请求。
