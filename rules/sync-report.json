@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-07 05:57 UTC",
+  "date": "2026-12-08 01:10 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-07 05:57 UTC",
-    "next_index": 189,
+    "checked_at": "2026-12-08 01:10 UTC",
+    "next_index": 213,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -173121,109 +173121,114 @@
         "ownership_evidence": []
       },
       "Clubhouse/Clubhouse.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Clubhouse",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.clubhouse.com/signin",
           "https://www.clubhouse.com/",
           "https://en.wikipedia.org/wiki/Clubhouse_(app)",
-          "https://play.google.com/store/apps/details?id=com.clubhouse.app&hl=en-US",
-          "https://www.tiktok.com/@clubhousebh",
+          "https://clubhouse-web.com/",
           "https://support.clubhouse.com/hc/en-us",
-          "https://admin.clubhouse.com/",
-          "https://clubhouse-web.com/en",
-          "https://support.clubhouse.com/hc/en-us/articles/13683274674835-Getting-Started-with-Clubhouse",
-          "https://clubhouse.community/"
+          "https://play.google.com/store/apps/details?id=com.clubhouse.app&hl=en-US",
+          "https://www.clubhouse.com/@clubhouse",
+          "https://www.clubhouse.com/download",
+          "https://www.clubhouse.com/whatsnew",
+          "https://www.pcmag.com/how-to/what-is-clubhouse-app"
         ],
         "candidates": [
-          "admin.clubhouse.com",
           "clubhouse-web.com",
-          "clubhouse.community",
+          "clubhouse.com",
           "en.wikipedia.org",
           "play.google.com",
           "support.clubhouse.com",
           "www.clubhouse.com",
-          "www.tiktok.com"
+          "www.pcmag.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "ClubhouseIP/ClubhouseIP.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "ClubhouseIP",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.yelp.com/nearme/restaurants-open-now",
-          "https://www.yelp.com/nearme/restaurants",
-          "https://www.tripadvisor.com/Restaurants-g60933-Albuquerque_New_Mexico.html",
-          "https://www.tripadvisor.com/Restaurants-g34618-Sarasota_Florida.html",
-          "https://clevelandmagazine.com/articles/50-best-restaurants-in-cleveland-and-northeast-ohio/",
-          "https://www.restaurantji.com/",
-          "https://www.opentable.com/nearby",
-          "https://springsmag.com/best-restaurants-in-colorado-springs/",
-          "https://chicago.eater.com/maps/38-best-restaurants-in-chicago",
-          "https://resy.com/"
+          "https://en.wikipedia.org/wiki/Uvalde_school_shooting",
+          "https://www.history.com/this-day-in-history/may-24/uvalde-texas-school-shooting",
+          "https://abc13.com/post/uvalde-texas-school-shooting-massacre-timeline-robb-elementary/11901101/",
+          "https://abc7news.com/post/uvalde-texas-school-shooting-massacre-timeline-robb-elementary/11901101/",
+          "https://apnews.com/article/uvalde-shooting-texas-robb-documents-41ced1e34867639e48a0490c65a0722d",
+          "https://www.expressnews.com/news/local/article/salvador-ramos-last-words-17219868.php",
+          "https://www.whio.com/news/national/timeline-how/2IEZEK55JRDTSFW7SXIRZTNOVA/",
+          "https://www.cbsnews.com/texas/news/details-on-gunman-and-victims-in-uvalde-texas-school-shooting/",
+          "https://www.usatoday.com/story/news/nation/2022/05/24/uvalde-texas-school-shooting-suspect-motive/9916569002/",
+          "https://www.npr.org/2022/07/17/1111945402/uvalde-shooter-warning-signs-report"
         ],
         "candidates": [
-          "chicago.eater.com",
-          "clevelandmagazine.com",
-          "resy.com",
-          "springsmag.com",
-          "www.opentable.com",
-          "www.restaurantji.com",
-          "www.tripadvisor.com",
-          "www.yelp.com"
+          "abc13.com",
+          "abc7news.com",
+          "apnews.com",
+          "en.wikipedia.org",
+          "www.cbsnews.com",
+          "www.expressnews.com",
+          "www.history.com",
+          "www.npr.org",
+          "www.usatoday.com",
+          "www.whio.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cnet/Cnet.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Cnet",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cnet.com/",
-          "https://www.cnet.com/reviews/",
-          "https://download.cnet.com/",
-          "https://download.cnet.com/windows/",
-          "https://en.wikipedia.org/wiki/CNET",
-          "https://www.cnet.com/latest/",
           "https://www.cnet.com/best/",
-          "https://www.cnet.com/home/",
-          "https://www.cnet.com/about/",
-          "https://www.youtube.com/channel/UCOmcA3f_RrH6b9NmcNa4tdg"
+          "https://download.cnet.com/",
+          "https://en.m.wikipedia.org/wiki/Cnet",
+          "https://www.youtube.com/channel/UCOmcA3f_RrH6b9NmcNa4tdg",
+          "https://download.cnet.com/windows/",
+          "https://cnet-training.com/",
+          "https://japan.cnet.com/",
+          "https://www.cnetgroup.com/",
+          "https://www.cnetnurse.com/"
         ],
         "candidates": [
+          "cnet-training.com",
           "download.cnet.com",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
+          "japan.cnet.com",
           "www.cnet.com",
+          "www.cnetgroup.com",
+          "www.cnetnurse.com",
           "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Collabora/Collabora.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Collabora",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.collaboraonline.com/",
           "https://www.collabora.com/",
-          "https://en.wikipedia.org/wiki/Collabora",
           "https://www.collaboraonline.com/collabora-office/",
+          "https://en.wikipedia.org/wiki/Collabora",
           "https://apps.microsoft.com/detail/9p9mrbxjjg0m",
           "https://www.collaboraoffice.org/online/",
-          "https://www.collabora.com/careers.html",
+          "https://en.wikipedia.org/wiki/Collabora_Online",
+          "https://www.collabora.com/about-us/open-source/open-source-projects/libreoffice.html",
           "https://nextcloud.com/collabora/",
-          "https://github.com/CollaboraOnline",
-          "https://en.wikipedia.org/wiki/Collabora_Online"
+          "https://collabera.com/"
         ],
         "candidates": [
           "apps.microsoft.com",
+          "collabera.com",
           "en.wikipedia.org",
           "gerrit.collaboraoffice.com",
-          "github.com",
           "nextcloud.com",
           "www.collabora.com",
           "www.collaboraoffice.org",
@@ -173233,52 +173238,53 @@
         "ownership_evidence": []
       },
       "Comodo/Comodo.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Comodo",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.comodo.com/",
-          "https://www.comodo.com/home/download/download.php?prod=antivirus",
-          "https://personalfirewall.comodo.com/",
-          "https://www.spanishdict.com/translate/c%C3%B3modo",
-          "https://one.comodo.com/",
+          "https://www.comodo.com/homepage/",
+          "https://comodo.jp/",
+          "https://comodo.tokyo/",
+          "https://comodosslstore.com/",
           "https://browser.comodo.com/",
-          "https://ssl.comodoca.com/index.php",
-          "https://one.comodo.com/app/login",
-          "https://forums.comodo.com/"
+          "https://s.tabelog.com/fukuoka/A4001/A400103/40062297/",
+          "https://www.techspot.com/downloads/4758-comodo-internet-security.html",
+          "https://en.m.wikipedia.org/wiki/Comodo_Internet_Security",
+          "https://www.sectigo.com/comodo"
         ],
         "candidates": [
-          "antivirus.comodo.com",
           "browser.comodo.com",
-          "forums.comodo.com",
-          "one.comodo.com",
-          "personalfirewall.comodo.com",
-          "spanishdictionary.com",
-          "ssl.comodoca.com",
+          "comodo.com",
+          "comodo.jp",
+          "comodo.tokyo",
+          "comodosslstore.com",
+          "en.m.wikipedia.org",
+          "s.tabelog.com",
           "www.comodo.com",
-          "www.spanishdict.com"
+          "www.sectigo.com",
+          "www.techspot.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Contentful/Contentful.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Contentful",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.contentful.com/",
           "https://www.contentful.com/products/platform/",
-          "https://app.contentful.com/?login=1",
-          "https://app.contentful.com/",
-          "https://en.wikipedia.org/wiki/Contentful",
+          "https://be.contentful.com/login",
           "https://www.salesforce.com/marketing/content-management-system/",
-          "https://be.contentful.com/auth/sso/login",
-          "https://www.contentful.com/pricing/",
+          "https://en.wikipedia.org/wiki/Contentful",
           "https://www.contentful.com/about-us/",
-          "https://www.contentful.com/products/"
+          "https://www.contentful.com/pricing/",
+          "https://www.contentful.com/solutions/websites/",
+          "https://www.contentful.com/products/",
+          "https://www.contentful.com/enterprise/"
         ],
         "candidates": [
-          "app.contentful.com",
           "be.contentful.com",
           "en.wikipedia.org",
           "www.contentful.com",
@@ -173288,29 +173294,31 @@
         "ownership_evidence": []
       },
       "Coolapk/Coolapk.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Coolapk",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.zillow.com/",
-          "https://www.zillow.com/learn/",
-          "https://www.zillow.com/los-angeles-ca/rent-houses/",
-          "https://www.zillow.com/homes/for_sale/",
-          "https://www.zillow.com/denver-co/",
-          "https://www.zillow.com/los-angeles-ca/rentals/",
-          "https://www.zillow.com/las-vegas-nv/rent-houses/",
-          "https://www.zillow.com/chicago-il/",
-          "https://www.zillow.com/irvine-ca/",
-          "https://www.zillow.com/seattle-wa/"
+          "https://royce.us/",
+          "https://royce.us/product/airtag-luggage-tag-holder/",
+          "https://static.royce.us/uploads/2025/04/Royce_Event_Monogram_2025_Final_2.pdf",
+          "https://rc.royce.us/faq-leather/",
+          "https://static.royce.us/uploads/2024/05/Royce_Catalog_2024_Final.pdf",
+          "https://rc.royce.us/faq-monogram/",
+          "https://royce.us/product/trifold-wallet/",
+          "https://royce.us/product/passport-case-and-luggage-tag-travel-gift-set/",
+          "https://royce.us/product/royce-luxury-travel-and-grooming-toiletry-kit-in-genuine-leather/",
+          "https://royce.us/collections/gifting/"
         ],
         "candidates": [
-          "www.zillow.com"
+          "rc.royce.us",
+          "royce.us",
+          "static.royce.us"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Copilot/Copilot.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Copilot",
         "status": "checked",
         "sources": [
@@ -173345,56 +173353,52 @@
         ]
       },
       "Crypto/Crypto.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Crypto",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://coinmarketcap.com/",
           "https://crypto.com/",
           "https://crypto.com/en",
-          "https://accounts.crypto.com/login",
-          "https://www.tradingview.com/markets/cryptocurrencies/",
-          "https://en.m.wikipedia.org/wiki/Cryptocurrency",
-          "https://coinmarketcap.com/coins/",
           "https://www.coingecko.com/",
-          "https://www.binance.com/",
-          "https://accounts.crypto.com/signup"
+          "https://accounts.crypto.com/login",
+          "https://en.wikipedia.org/wiki/Cryptocurrency",
+          "https://www.binance.com/"
         ],
         "candidates": [
           "accounts.crypto.com",
           "coinmarketcap.com",
           "crypto.com",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
           "www.binance.com",
-          "www.coingecko.com",
-          "www.tradingview.com"
+          "www.coingecko.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Cryptocurrency/Cryptocurrency.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Cryptocurrency",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://coinmarketcap.com/",
           "https://www.britannica.com/money/what-is-cryptocurrency",
           "https://en.wikipedia.org/wiki/Cryptocurrency",
-          "https://www.interactivecrypto.com/learn/crypto-basics/what-is-cryptocurrency",
           "https://coinmarketcap.com/coins/",
           "https://www.coingecko.com/",
+          "https://www.interactivecrypto.com/learn/crypto-basics/what-is-cryptocurrency",
           "https://www.investopedia.com/terms/c/cryptocurrency.asp",
+          "https://crypto.com/en/crypto/learn/what-is-cryptocurrency-how-does-it-work",
           "https://crypto.com/en/price",
-          "https://crypto.com/",
-          "https://www.coursera.org/articles/how-does-cryptocurrency-work"
+          "https://simple.wikipedia.org/wiki/Cryptocurrency"
         ],
         "candidates": [
           "coinmarketcap.com",
           "crypto.com",
           "en.wikipedia.org",
+          "simple.wikipedia.org",
           "www.britannica.com",
           "www.coingecko.com",
-          "www.coursera.org",
           "www.interactivecrypto.com",
           "www.investopedia.com"
         ],
@@ -173402,48 +173406,46 @@
         "ownership_evidence": []
       },
       "CyberTrust/CyberTrust.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "CyberTrust",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.fedex.com/customer-support/en-ie",
-          "https://www.fedex.com/customer-support/pl-pl",
-          "https://local.fedex.com/en-us/il/skokie/nbua",
-          "https://local.fedex.com/en-fr",
-          "https://getrewards.fedex.com/it/it/login",
-          "https://investors.fedex.com/company-overview/overview-of-company/default.aspx",
-          "https://my.fedex.com/en-us/",
-          "https://careers.fedex.com/jobs",
-          "https://packagehandler.fedex.com/",
-          "https://getrewards.fedex.com/"
+          "https://www.linkedin.com/in/lan-jenson-65611836",
+          "https://www.linkedin.com/in/andymanalo",
+          "https://nz.linkedin.com/in/paul-platen-cige-cist-ciam-3988974",
+          "https://il.linkedin.com/in/danielcohencybertrust",
+          "https://cl.linkedin.com/in/yerusha-leon",
+          "https://au.linkedin.com/in/paulbartonaustralia",
+          "https://cl.linkedin.com/in/joseantoniolagos",
+          "https://sg.linkedin.com/in/cyber-secure-asia-37918bb6",
+          "https://jp.linkedin.com/in/yasutoshi-magara-72614238",
+          "https://au.linkedin.com/in/jesse-baird-568b403"
         ],
         "candidates": [
-          "careers.fedex.com",
-          "getrewards.fedex.com",
-          "investors.fedex.com",
-          "local.fedex.com",
-          "my.fedex.com",
-          "packagehandler.fedex.com",
-          "www.fedex.com"
+          "au.linkedin.com",
+          "cl.linkedin.com",
+          "il.linkedin.com",
+          "jp.linkedin.com",
+          "nz.linkedin.com",
+          "sg.linkedin.com",
+          "www.cybersecureasia.com",
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DAZN/DAZN.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "DAZN",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.dazn.com/en-US/home",
           "https://www.dazn.com/",
-          "https://beta.dazn.com/en-US/home",
           "https://dazngroup.com/",
-          "https://app.link.dazn.com/",
+          "https://beta.dazn.com/en-US/signin",
           "https://en.wikipedia.org/wiki/DAZN",
-          "https://www.dazn.com/account/signin",
-          "https://www.youtube.com/dazn",
-          "https://play.google.com/store/apps/details?id=com.dazn&hl=en",
-          "https://www.tvguide.com/news/what-is-dazn/"
+          "https://app.link.dazn.com/",
+          "https://safe.dazn.com/"
         ],
         "candidates": [
           "app.link.dazn.com",
@@ -173451,114 +173453,122 @@
           "dazngroup.com",
           "en.wikipedia.org",
           "nhl.tv",
-          "play.google.com",
-          "www.dazn.com",
-          "www.tvguide.com",
-          "www.youtube.com"
+          "safe.dazn.com",
+          "www.dazn.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DMM/DMM.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "DMM",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.dmm.com/",
-          "https://accounts.dmm.com/service/login/password",
+          "https://dps.ny.gov/dmm-login-document-and-matter-management-system",
           "https://dmmwales.com/",
           "https://www.nexusmods.com/crimsondesert/mods/633",
-          "https://accounts.dmm.co.jp/service/login/password",
-          "https://us.dmmwales.com/",
+          "https://accounts.dmm.com/service/login/password",
           "https://en.wikipedia.org/wiki/DMM.com",
-          "https://en.wikipedia.org/wiki/DMM",
-          "https://www.thinkdmm.com/"
+          "https://www.gematsu.com/companies/exnoa/dmm-games",
+          "https://eikaiwa.dmm.com/redirect/engoo/",
+          "https://games.dmm.com/",
+          "https://games.dmm.com/top/en"
         ],
         "candidates": [
-          "accounts.dmm.co.jp",
           "accounts.dmm.com",
           "dmm.com",
           "dmmwales.com",
+          "dps.ny.gov",
+          "eikaiwa.dmm.com",
           "en.wikipedia.org",
-          "us.dmmwales.com",
+          "games.dmm.com",
           "www.dmm.com",
-          "www.nexusmods.com",
-          "www.thinkdmm.com"
+          "www.gematsu.com",
+          "www.nexusmods.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DNS/DNS.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "DNS",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.cloudflare.com/learning/dns/what-is-dns/",
-          "https://en.m.wikipedia.org/wiki/Domain_Name_System",
           "https://www.geeksforgeeks.org/computer-networks/domain-name-system-dns-in-application-layer/",
+          "https://en.wikipedia.org/wiki/Domain_Name_System",
           "https://dnschecker.org/",
-          "https://www.cloudflare.com/products/dns/",
-          "https://www.ibm.com/think/topics/dns",
           "https://mxtoolbox.com/DNSLookup.aspx",
-          "https://publicdns.info/best-dns-servers.html",
+          "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview",
+          "https://www.howtogeek.com/122845/htg-explains-what-is-dns/",
+          "https://www.ibm.com/think/topics/dns",
           "https://www.geeksforgeeks.org/computer-networks/dns-server/",
-          "https://learn.microsoft.com/en-us/windows-server/networking/dns/dns-overview"
+          "https://www.technobezz.com/what-is-dns"
         ],
         "candidates": [
           "dnschecker.org",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
           "learn.microsoft.com",
           "mxtoolbox.com",
-          "publicdns.info",
           "www.cloudflare.com",
           "www.example.com",
           "www.geeksforgeeks.org",
-          "www.ibm.com"
+          "www.howtogeek.com",
+          "www.ibm.com",
+          "www.technobezz.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DaMai/DaMai.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "DaMai",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://support.microsoft.com/en-us/windows/how-to-get-help-in-windows-711b6492-0435-0038-8706-7c6b0feb200a",
-          "https://support.microsoft.com/en-us/support/get-help/about-get-help",
-          "https://www.reddit.com/r/WindowsHelp/comments/1db7me2/cant_activate_windows_11_on_new_pc_says_hardware/",
-          "https://www.reddit.com/r/WindowsHelp/comments/r44fzg/windows_11_upgrade_registry_bypass_not/",
-          "https://support.microsoft.com/ja-jp/support/get-help/about-get-help",
-          "https://support.microsoft.com/de-de/support/get-help/about-get-help",
-          "https://support.microsoft.com/pt-br/windows/como-obter-ajuda-no-windows-711b6492-0435-0038-8706-7c6b0feb200a",
-          "https://support.microsoft.com/it-it/windows/come-ottenere-assistenza-in-windows-711b6492-0435-0038-8706-7c6b0feb200a",
-          "https://support.microsoft.com/nl-nl/windows/hulp-vragen-in-windows-711b6492-0435-0038-8706-7c6b0feb200a",
-          "https://www.reddit.com/r/Windows11/comments/q1ukzk/where_to_get_realtek_audio_driver_for_windows_11/"
+          "https://www.damai.world/",
+          "https://en.wikipedia.org/wiki/Damai",
+          "https://www.damaiholdings.com/en/",
+          "https://www.dive-damai.com/",
+          "https://en.wikipedia.org/wiki/Damai.cn",
+          "https://passport.damai.cn/loginEn",
+          "https://www.damaiglobal.com/",
+          "https://www.walmart.com/ip/DAMAI-2025-Upgrade-5000W-Thermal-Snow-Blower-Cordless-Leaf-Blower-Vacuum-Cleaner-Hot-Air-Blowers-Portable-Handheld-Car-Snow-Dust-Remover-Car-Defroste/18738117487",
+          "https://en.wikipedia.org/wiki/Damai_Entertainment_Holdings"
         ],
         "candidates": [
-          "support.microsoft.com",
-          "www.reddit.com"
+          "damai.cn",
+          "damaibeachresort.com",
+          "en.wikipedia.org",
+          "passport.damai.cn",
+          "www.damai.world",
+          "www.damaiglobal.com",
+          "www.damaiholdings.com",
+          "www.dive-damai.com",
+          "www.walmart.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Dailymail/Dailymail.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Dailymail",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.dailymail.com/ushome/index.html",
           "https://www.dailymail.com/home/index.html",
-          "https://www.dailymail.co.uk/home/index.html",
+          "https://www.dailymail.co.uk/ushome/index.html",
           "https://newspaper.dailymail.com/",
-          "https://www.dailymail.com/news/us/index.html",
-          "https://www.dailymail.com/news/index.html",
+          "https://newspaper.dailymail.com/today",
+          "https://en.m.wikipedia.org/wiki/Daily_Mail",
+          "https://mailonline.pressreader.com/",
           "https://www.dailymail.com/auhome/index.html",
-          "https://www.dailymail.com/home/latest/index.html",
-          "https://newspaper.dailymail.com/rewards",
-          "https://en.wikipedia.org/wiki/Daily_Mail"
+          "https://www.dailymail.com/news/index.html",
+          "https://www.dailymail.com/news/us/index.html"
         ],
         "candidates": [
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
+          "mailonline.pressreader.com",
           "newspaper.dailymail.com",
           "www.dailymail.co.uk",
           "www.dailymail.com"
@@ -173567,195 +173577,207 @@
         "ownership_evidence": []
       },
       "Dailymotion/Dailymotion.yaml": {
-        "checked_at": "2026-11-20 19:33 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Dailymotion",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.dailymotion.com/",
-          "https://www.dailymotion.com/it",
-          "https://en.m.wikipedia.org/wiki/Dailymotion",
-          "https://www.dailymotion.com/gb",
-          "https://www.dailymotion.com/stream/videos",
-          "https://www.dailymotion.com/us/1",
-          "https://www.youtube.com/dailymotion",
-          "https://faq.dailymotion.com/hc/en-us/categories/360002708980-Dailymotion",
-          "https://www.youtube.com/@Dailymotion_fr",
-          "https://www.facebook.com/Dailymotion/"
+          "https://www.linkedin.com/",
+          "https://www.linkedin.com/login/",
+          "https://in.linkedin.com/company/linkedin",
+          "https://en.wikipedia.org/wiki/LinkedIn",
+          "https://fr.linkedin.com/company/linkedin",
+          "https://de.linkedin.com/",
+          "https://mx.linkedin.com/"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
-          "faq.dailymotion.com",
-          "www.dailymotion.com",
-          "www.facebook.com",
-          "www.youtube.com"
+          "de.linkedin.com",
+          "en.wikipedia.org",
+          "fr.linkedin.com",
+          "in.linkedin.com",
+          "mx.linkedin.com",
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DanDanZan/DanDanZan.yaml": {
-        "checked_at": "2026-11-21 05:26 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "DanDanZan",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.chase.com/digital/resources/legal-paper-service",
-          "https://www.chase.com/",
-          "https://www.chase.com/business/banking/services/global-audit-confirmation",
-          "https://www.chase.com/personal/investments/online-investing/mutual-funds/money-market-funds",
-          "https://www.chase.com/personal/investments/brokerage-forms",
-          "https://www.chase.com/digital/online-banking",
-          "https://www.chase.com/personal/investments/wealth-plan",
-          "https://media.chase.com/news",
-          "https://media.chase.com/leadership",
-          "https://pages.paymentsolutions.chase.com/rs/984-MQH-261/images/File_Web_Currency_Services_First_Time_User_Guide_01264.pdf"
+          "https://www.allareacodes.com/236",
+          "https://24timezones.com/236/area-code-map",
+          "https://www.areacodesguide.com/236",
+          "https://236areacode.com/map",
+          "https://www.callersmart.com/area-code/236",
+          "https://areacodess.org/236-area-code/",
+          "https://npnr.org/236/",
+          "https://www.area-codes.com/area-code/area-code-236.asp",
+          "https://maps.google.com/",
+          "https://www.facebook.com/fb-answers/236-phone-area-code/"
         ],
         "candidates": [
-          "chase.com",
-          "media.chase.com",
-          "pages.paymentsolutions.chase.com",
-          "www.chase.com"
+          "236areacode.com",
+          "24timezones.com",
+          "areacodess.org",
+          "maps.google.com",
+          "npnr.org",
+          "www.allareacodes.com",
+          "www.area-codes.com",
+          "www.areacodesguide.com",
+          "www.callersmart.com",
+          "www.facebook.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Dandanplay/Dandanplay.yaml": {
-        "checked_at": "2026-11-21 05:26 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Dandanplay",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://docs.google.com/",
-          "https://support.google.com/docs/answer/7068618?hl=en-GB&co=GENIE.Platform%3DiOS",
-          "https://support.google.com/docs/answer/13543219?hl=en",
-          "https://support.google.com/docs/answer/16722399?hl=en&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/docs/thread/210355332/how-can-i-split-part-of-a-page-into-two-columns-and-then-return-to-a-regular-one-column-format?hl=en",
-          "https://support.google.com/docs/answer/143346?hl%3Den%26co%3DGENIE.Platform%3DDesktop",
-          "https://support.google.com/docs/answer/6239515?hl=en&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/docs/answer/9085334?hl=en&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/docs/answer/49114?hl=en-GB&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/docs/thread/456837919/blue-dot-above-my-i-beam-text-cursor-will-not-go-away-is-very-distracting?hl=en"
+          "https://www.dandanplay.com/",
+          "https://doc.dandanplay.com/guide/pc.html",
+          "https://github.com/kaedei/dandanplay/releases",
+          "https://github.com/kaedei/dandanplay",
+          "https://www.dandanplay.com/open.html",
+          "https://apps.microsoft.com/detail/9nwpvd7t1hpw?hl=en-US&gl=US",
+          "https://doc.dandanplay.com/guide/clients.html",
+          "https://apps.microsoft.com/detail/9nwpvd7t1hpw?hl=zh-CN&gl=CN",
+          "https://api.dandanplay.net/swagger/index.html",
+          "https://gitee.com/xyoye/DanDanPlayForAndroid/releases"
         ],
         "candidates": [
-          "docs.google.com",
-          "support.google.com"
+          "api.dandanplay.net",
+          "apps.microsoft.com",
+          "dandanplay.com",
+          "doc.dandanplay.com",
+          "gitee.com",
+          "github.com",
+          "lestore.lenovo.com",
+          "www.dandanplay.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DangDang/DangDang.yaml": {
-        "checked_at": "2026-11-21 05:26 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "DangDang",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.dangdang.com/",
-          "https://book.dangdang.com/index",
-          "https://en.wikipedia.org/wiki/Dangdang",
-          "https://baike.baidu.com/en/item/dangdang/996529",
-          "https://e.dangdang.com/",
-          "https://www.youtube.com/watch?v=tnxpGyRig84",
-          "https://main.dangdang.com/",
-          "https://search.dangdang.com/?key=%B5%B1%B5%B1%CD%F8%C9%CF%CA%E9%B5%EA"
+          "https://client.schwab.com/Areas/Access/Login",
+          "https://developer.schwab.com/login",
+          "https://trade.thinkorswim.com/",
+          "https://www.schwab.com/",
+          "https://www.schwab.com/mobile",
+          "https://client.schwab.com/Public/BranchLocator/PrintPage.aspx?Access=P&mapDisplay=false",
+          "https://international.schwab.com/",
+          "https://mfclearinggateway.schwab.com/Home/Login",
+          "https://www.schwab.com/digital-platform/web",
+          "https://content.schwab.com/web/retail/public/new_site/index.html"
         ],
         "candidates": [
-          "29699089.html",
-          "baike.baidu.com",
-          "bang.dangdang.com",
-          "book.dangdang.com",
-          "e.dangdang.com",
-          "en.wikipedia.org",
-          "main.dangdang.com",
-          "product.dangdang.com",
-          "search.dangdang.com",
-          "www.dangdang.com",
-          "www.youtube.com"
+          "client.schwab.com",
+          "content.schwab.com",
+          "developer.schwab.com",
+          "international.schwab.com",
+          "mfclearinggateway.schwab.com",
+          "schwab.com",
+          "trade.thinkorswim.com",
+          "www.schwab.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Dedao/Dedao.yaml": {
-        "checked_at": "2026-11-21 05:26 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Dedao",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.dedao.cn/",
-          "https://www.brasilblogado.com/nome-dos-dedos/",
-          "https://www.youtube.com/watch?v=F44EqrXY8So",
-          "https://www.youtube.com/watch?v=h9uwYZ3M-Po",
-          "https://www.dicio.com.br/dedao/",
-          "https://en.wiktionary.org/wiki/ded%C3%A3o",
-          "https://escreva.ai/palavra/dedao/",
-          "https://www.linguee.com/portuguese-english/translation/ded%C3%A3o.html",
-          "https://pixabay.com/pt/images/search/ded%C3%A3o/",
-          "https://www.igetget.com/"
+          "https://fr.wikipedia.org/wiki/Le_No%C3%ABl_de_Monsieur_Hubert",
+          "https://www.allocine.fr/film/fichefilm_gen_cfilm=1000024813.html",
+          "https://www.imdb.com/title/tt40854701/",
+          "https://www.wikiwand.com/fr/Le_No%C3%ABl_de_Monsieur_Hubert",
+          "https://www.imdb.com/fr/title/tt40854701/",
+          "https://tv-programme.com/le-noel-de-monsieur-hubert-telefilm/le-noel-de-monsieur-hubert-e1105783",
+          "https://federationstudios.com/is/mr-huberts-christmas/",
+          "https://www.programme-tv.net/programme/telefilm/30449840-le-noel-de-monsieur-hubert/",
+          "https://programme-tv.nouvelobs.com/telefilm/le-noel-de-monsieur-hubert-s40105/le-noel-de-monsieur-hubert-1986261/",
+          "https://www.serie-news.com/tnt/tf1/75372-le-noel-de-monsieur-hubert-sur-tf1-la-comedie-de-noel-inedite-avec-bernard-le-coq-le-14-decembre-25-11-2026/"
         ],
         "candidates": [
-          "en.wiktionary.org",
-          "escreva.ai",
-          "pixabay.com",
-          "prod.mc",
-          "www.brasilblogado.com",
-          "www.dedao.cn",
-          "www.dicio.com.br",
-          "www.igetget.com",
-          "www.linguee.com",
-          "www.youtube.com"
+          "federationstudios.com",
+          "fr.wikipedia.org",
+          "programme-tv.nouvelobs.com",
+          "tv-programme.com",
+          "www.allocine.fr",
+          "www.imdb.com",
+          "www.programme-tv.net",
+          "www.serie-news.com",
+          "www.wikiwand.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Deepin/Deepin.yaml": {
-        "checked_at": "2026-11-21 05:26 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Deepin",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.deepin.org/en/",
-          "https://www.deepin.org/",
+          "https://www.deepin.org/v25/en/",
           "https://en.wikipedia.org/wiki/Deepin",
-          "https://sourceforge.net/projects/deepin/",
           "https://bbs.deepin.org/",
           "https://www.deepin.org.cn/v25/",
-          "https://wiki.deepin.org/en/home",
-          "https://wiki.deepin.org/en/installation/installation_requirements",
+          "https://www.zdnet.com/article/deepin-25-linux-preview-looks-and-feels-more-like-windows-but-is-it-safe/",
           "https://www.majorgeeks.com/files/details/deepin.html",
-          "https://zh.wikipedia.org/wiki/%E6%B7%B1%E5%BA%A6%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F"
+          "https://sourceforge.net/projects/deepin/",
+          "https://www.deepin.org.cn/zh/deepin/",
+          "https://wiki.deepin.org/en/home"
         ],
         "candidates": [
           "bbs.deepin.org",
           "en.wikipedia.org",
-          "mode.after",
           "sourceforge.net",
           "wiki.deepin.org",
           "www.deepin.org",
           "www.deepin.org.cn",
           "www.majorgeeks.com",
-          "zh.wikipedia.org"
+          "www.zdnet.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Deezer/Deezer.yaml": {
-        "checked_at": "2026-11-21 05:26 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Deezer",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.deezer.com/en/",
           "https://www.deezer.com/en/login/",
           "https://tv2.deezer.com/",
-          "https://en.wikipedia.org/wiki/Deezer",
-          "https://account.deezer.com/es-es/login/",
+          "https://en.m.wikipedia.org/wiki/Deezer",
           "https://support.deezer.com/hc/en-gb/articles/360000618605-Download-The-Deezer-App",
-          "https://account.deezer.com/fr/login/"
+          "https://account.deezer.com/es/login/",
+          "https://account.deezer.com/en/signup/",
+          "https://widget.deezer.com/",
+          "https://www.deezer.com/es/",
+          "https://www.deezer.com/explore/en-us/download/"
         ],
         "candidates": [
           "account.deezer.com",
-          "en.wikipedia.org",
+          "deezer.com",
+          "en.m.wikipedia.org",
           "support.deezer.com",
           "tv2.deezer.com",
+          "widget.deezer.com",
           "www.deezer.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Dell/Dell.yaml": {
-        "checked_at": "2026-11-21 05:26 UTC",
+        "checked_at": "2026-12-08 01:10 UTC",
         "name": "Dell",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -173763,17 +173785,18 @@
           "https://www.dell.com/support/home/en-us",
           "https://en.wikipedia.org/wiki/Dell",
           "https://outlet.us.dell.com/GDOOnline/Online/InventorySearch?c=us&l=en&cs=28&s=dfb&brandid=2801",
-          "https://www.bestbuy.com/site/brands/dell/pcmcat140500050010.c?id=pcmcat140500050010",
-          "https://d.comenity.net/ac/dellpay/public/home",
+          "https://www.bestbuy.com/site/brands/dell/pcmcat140500050010.c?id=pcmcat140500050010/",
+          "https://techdirect.dell.com/",
+          "https://finance.yahoo.com/quote/DELL/",
           "https://www.dell.com/support/home/en-us?app=drivers",
           "https://www.dell.com/en-us/shop/laptop-computers/scr/laptop",
-          "https://www.dell.com/en-us/shop/lp/sitemap",
-          "https://www.dell.com/en-us/shop/deals/dc/desktop-deals"
+          "https://www.dell.com/en-us/shop/computer-monitors/sac/monitors/all-monitors"
         ],
         "candidates": [
-          "d.comenity.net",
           "en.wikipedia.org",
+          "finance.yahoo.com",
           "outlet.us.dell.com",
+          "techdirect.dell.com",
           "www.bestbuy.com",
           "www.dell.com"
         ],
