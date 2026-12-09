@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-08 23:00 UTC",
+  "date": "2026-12-09 09:22 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-08 23:00 UTC",
-    "next_index": 237,
+    "checked_at": "2026-12-09 09:22 UTC",
+    "next_index": 261,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -155918,31 +155918,24 @@
         "ownership_evidence": []
       },
       "EasyPrivacy/EasyPrivacy.list": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "EasyPrivacy",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.ncta-testing.org/proctoring-network",
-          "https://www.ncta-testing.org/about-the-proctoring-network",
-          "https://sites.utexas.edu/son-edtech-design/category/testing/",
-          "https://sites.utexas.edu/son-edtech-design/2025/07/",
-          "https://www.scottsdalecc.edu/students/elearning/proctored-testing",
-          "https://blog.cbic.org/prometric-testing-center-vs-remote-proctoring/",
-          "https://ssall.zendesk.com/hc/en-us/articles/28464306017175-Off-site-testing-in-online-courses-requiring-an-in-person-exam",
-          "https://www.ets.org/mft/off-campus-testing-institutions/off-campus-testing-test-takers.html",
-          "https://honorlock.com/blog/proctoring-policy-template/",
-          "https://ecampus.oregonstate.edu/services/proctoring/how-to-guide.htm"
+          "https://www.vitamix.com/us/en_us/",
+          "https://www.vitamix.com/us/en_us/products/5300",
+          "https://www.vitamix.com/us/en_us/shop/certified-reconditioned-series",
+          "https://www.vitamix.com/us/en_us/products/vx1-and-pca-bundle",
+          "https://www.vitamix.com/us/en_us/shop/smart-system-blenders",
+          "https://www.vitamix.com/us/en_us/products/commercial/power-prep",
+          "https://www.vitamix.com/us/en_us/recipes",
+          "https://www.vitamix.com/us/en_us/products/ascent-x2-smartprep-kitchen-system",
+          "https://www.vitamix.com/us/en_us/products/immersion-blender-mini-chopper",
+          "https://www.vitamix.com/us/en_us/products/certified-reconditioned-standard"
         ],
         "candidates": [
-          "blog.cbic.org",
-          "ecampus.oregonstate.edu",
-          "honorlock.com",
-          "ncta-testing.org",
-          "sites.utexas.edu",
-          "ssall.zendesk.com",
-          "www.ets.org",
-          "www.ncta-testing.org",
-          "www.scottsdalecc.edu"
+          "vitamix.com",
+          "www.vitamix.com"
         ],
         "accepted": [],
         "ownership_evidence": []
@@ -174481,124 +174474,122 @@
         "ownership_evidence": []
       },
       "Dubox/Dubox.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Dubox",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://support.google.com/chat/thread/224879719/unable-to-download-pictures-suddenly?hl=en",
-          "https://support.google.com/photos/thread/289699804/why-do-pictures-move?hl=en",
-          "https://nytcrosswordanswers.org/motion-pictures-crossword-clue/",
-          "https://nytcrosswordanswers.org/___-pictures-media-giant-crossword-clue/",
-          "https://support.google.com/gemini/thread/381727605/about-pictures-privacy?hl=en",
-          "https://support.google.com/pixelphone/thread/352786048/how-do-i-transfer-pictures-from-google-pixel-9-to-usb-c-flash-drive?hl=en",
-          "https://support.google.com/voice/thread/162147099/where-are-voice-pictures-stored?hl=en",
-          "https://support.google.com/drive/thread/13368055/how-to-change-where-my-pictures-are-stored-i-don-t-want-my-pictures-to-go-to-google-photos?hl=en",
-          "https://support.google.com/earth/thread/6159456/how-do-i-view-previous-years-street-view-photos?hl=en",
-          "https://support.google.com/photos/thread/13510022/how-can-i-find-the-pictures-that-i-downloaded-from-my-camera-to-this-computer?hl=en"
+          "https://support.google.com/websearch/thread/8784960/why-is-google-not-allowing-me-to-search-for-porn-or-anything-adult-entertainment-started-yesterday?hl=en",
+          "https://support.google.com/mail/thread/4863312/receiving-tons-of-sexual-emails-from-various-sources-going-directly-to-my-spam-folder-any-way-to-stop-these-permanently?hl=en",
+          "https://support.google.com/accounts/thread/97264249/my-husband-said-he-wasn-t-on-these-sites-but-google-history-say-he-was-i-need-to-speak-with-someone?hl=en",
+          "https://support.google.com/websearch/answer/16305143?hl=en",
+          "https://support.google.com/pixelphone/answer/3388218?hl=en-GB",
+          "https://support.google.com/mail/thread/17086155/can-t-recieve-emails-from-pornhub-how-do-i-fix-this?hl=en",
+          "https://support.google.com/chrome/thread/214972294/site-can%E2%80%99t-be-reached-took-too-long-to-respond-try-checking-the-connection?hl=en",
+          "https://support.google.com/communities/?hl=en",
+          "https://support.google.com/chrome/thread/102646770/how-to-unblock-the-pornhub-com-site?hl=en",
+          "https://support.google.com/chrome/thread/55223408/how-do-you-know-what-email-account-and-password-is-for-porn-hub-premium?hl=en"
         ],
         "candidates": [
-          "nytcrosswordanswers.org",
           "support.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Duckduckgo/Duckduckgo.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Duckduckgo",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://duckduckgo.com/",
           "https://noai.duckduckgo.com/",
-          "https://dd53jyxmgchu8.cloudfront.net/",
           "https://duckduckgo.com/windows",
+          "https://dd53jyxmgchu8.cloudfront.net/",
           "https://en.wikipedia.org/wiki/DuckDuckGo",
-          "https://duckduckgo.com/about",
-          "https://x.com/DuckDuckGo",
           "https://duck.ai/",
+          "https://duckduckgo.com/about",
           "https://duckduckgo.com/settings",
-          "https://www.facebook.com/duckduckgo/"
+          "https://github.com/duckduckgo",
+          "https://apps.microsoft.com/detail/9n74nhxch1n6"
         ],
         "candidates": [
+          "apps.microsoft.com",
           "dd53jyxmgchu8.cloudfront.net",
           "duck.ai",
           "duckduckgo.com",
           "en.wikipedia.org",
-          "noai.duckduckgo.com",
-          "www.facebook.com",
-          "x.com"
+          "github.com",
+          "noai.duckduckgo.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DuoWan/DuoWan.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "DuoWan",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.lowes.com/",
-          "https://www.city-data.com/forum/port-st-lucie-sebastian-vero-beach/2986724-dont-buy-anything-needs-installation-lowes.html",
-          "https://www.city-data.com/forum/new-jersey/",
-          "https://5thgenrams.com/community/threads/air-compressor-off-400w-plug.17148/",
-          "https://5thgenrams.com/community/threads/grinding-noise-when-turning-to-the-right.18556/",
-          "https://www.city-data.com/forum/politics-other-controversies/3540359-can-republican-party-recover-2028-a.html",
-          "https://www.city-data.com/forum/new-jersey/2959943-bought-water-heater-lowes-installation-329-a.html",
-          "https://www.city-data.com/city/Raleigh-North-Carolina.html"
+          "https://forums.theknot.com/discussion/1075490/no-name-on-gift",
+          "https://forums.theknot.com/categories/wedding-boards",
+          "https://forums.theknot.com/discussion/1080573/baby-shower-r-s-v-p",
+          "https://forums.theknot.com/discussion/1050871/sending-invites-via-email",
+          "https://forums.theknot.com/discussion/1052875/how-to-delete-a-registry-from-my-website",
+          "https://forums.theknot.com/discussion/823086/printing-addresses-to-envelopes-from-the-knot-guest-list",
+          "https://forums.theknot.com/discussion/974395/live-chat",
+          "https://forums.theknot.com/discussion/512043/the-knot-wedding-website-for-rsvps",
+          "https://forums.theknot.com/",
+          "https://forums.theknot.com/discussion/150380/rsvp-on-the-knot-wedding-website"
         ],
         "candidates": [
-          "5thgenrams.com",
-          "www.city-data.com",
-          "www.jlaforums.com",
-          "www.lowes.com"
+          "forums.theknot.com",
+          "knot.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Duolingo/Duolingo.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Duolingo",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.duolingo.com/",
           "https://www.duolingo.com/log-in?isLoggingIn=true",
-          "https://translations.duolingo.com/courses",
           "https://es.duolingo.com/",
           "https://en.duolingo.com/courses/all",
           "https://es.duolingo.com/log-in?isLoggingIn=true",
-          "https://en.duolingo.com/nojs/splash",
-          "https://www.duolingo.com/courses",
-          "https://www.duolingo.com/register",
-          "https://nl-nl.duolingo.com/log-in?isLoggingIn=true"
+          "https://www.duolingo.com/start",
+          "https://www.duolingo.com/courses"
         ],
         "candidates": [
+          "duolingo.com",
           "en.duolingo.com",
           "es.duolingo.com",
-          "nl-nl.duolingo.com",
-          "translations.duolingo.com",
           "www.duolingo.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "DynDNS/DynDNS.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "DynDNS",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://account.dyn.com/",
-          "https://www.noip.com/",
           "https://account.dyn.com/services/",
-          "https://www.cloudflare.com/learning/dns/glossary/dynamic-dns/",
-          "https://en.m.wikipedia.org/wiki/Dynamic_DNS",
+          "https://www.noip.com/",
+          "https://en.wikipedia.org/wiki/Dynamic_DNS",
           "https://www.dynu.com/",
-          "https://www.noip.com/free",
-          "https://www.comparitech.com/net-admin/dynamic-dns-providers/",
+          "https://www.cloudflare.com/learning/dns/glossary/dynamic-dns/",
           "https://www.howtogeek.com/866573/what-is-dynamic-dns-ddns-and-how-do-you-set-it-up/",
-          "https://en.m.wikipedia.org/wiki/Dyn_(company)"
+          "https://dydns.io/",
+          "https://www.comparitech.com/net-admin/dynamic-dns-providers/",
+          "https://help.dyn.com/mainpage.html"
         ],
         "candidates": [
           "account.dyn.com",
-          "en.m.wikipedia.org",
+          "dydns.io",
+          "dyn.com",
+          "en.wikipedia.org",
+          "help.dyn.com",
           "www.cloudflare.com",
           "www.comparitech.com",
           "www.dynu.com",
@@ -174609,54 +174600,50 @@
         "ownership_evidence": []
       },
       "Dynu/Dynu.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Dynu",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.dynu.com/",
           "https://www.dynu.com/en-US/ControlPanel/Login",
-          "https://www1.dynu.com/DynamicDNS/Features",
           "https://freeddns.dynu.com/",
+          "https://www1.dynu.com/DynamicDNS/Features",
+          "https://www1.dynu.com/Resources/Tutorials/DynamicDNS",
           "https://downloads.dynu.com/Resources/Tutorials/DynamicDNS/GettingStarted",
-          "https://email.dynu.com/",
-          "https://www.facebook.com/DynuSystems/",
-          "https://account.dyn.com/",
-          "https://x.com/dynusystems",
-          "https://www.dynu.com/en-US/DynamicDNS"
+          "https://www.dynu.com/en-US/DynamicDNS",
+          "https://www.dynu.com/DynamicDNS/IPUpdateClient",
+          "https://www.dynu.com/Support/Download",
+          "https://www.dynu.com/en-US/ControlPanel/CreateAccount"
         ],
         "candidates": [
-          "account.dyn.com",
           "downloads.dynu.com",
           "dynu.com",
-          "email.dynu.com",
           "freeddns.dynu.com",
           "www.dynu.com",
-          "www.facebook.com",
           "www1.dynu.com",
-          "x.com",
           "yourdomain.dynu.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "EA/EA.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "EA",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.ea.com/",
           "https://www.ea.com/ea-app",
-          "https://store.ea.com/apex-legends/login",
+          "https://store.ea.com/apex-legends/en/login",
           "https://help.ea.com/en/?showhome=true%22",
           "https://help.ea.com/en/articles/platforms/ea-app-download-install-update/",
-          "https://en.m.wikipedia.org/wiki/Electronic_Arts",
+          "https://store.ea.com/commerce/app/products",
+          "https://en.wikipedia.org/wiki/Electronic_Arts",
           "https://www.ea.com/ea-play",
           "https://help.ea.com/en/articles/ea-account/ea-account-linking/",
-          "https://help.ea.com/en/ea-account/",
           "https://help.ea.com/en/articles/ea-account/how-to-create-ea-account/"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
           "help.ea.com",
           "store.ea.com",
           "www.ea.com"
@@ -174665,132 +174652,141 @@
         "ownership_evidence": []
       },
       "EHGallery/EHGallery.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "EHGallery",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://poki.to/poki",
-          "https://poki.uk.com/",
-          "https://poki.hu/en/",
-          "https://poki.ac/?ref=producthunt",
-          "https://poki.ac/new/",
-          "https://playpoki.com/en",
-          "https://poki.homes/category/casual"
+          "https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/smart-campaigns/using-smart-campaigns/campaign-actions-clone-a-smart-campaign",
+          "https://experienceleague.adobe.com/en/docs/marketo/using/product-docs/core-marketo-concepts/programs/working-with-programs/clone-an-asset-in-a-program",
+          "https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/cloning-a-marketo-program-using-the-marketo-rest-api-161014",
+          "https://experienceleaguecommunities-beta.adobe.com/marketo-27/using-webhook-or-api-to-clone-automatically-a-program-based-on-a-form-submission-194303",
+          "https://experienceleaguecommunities.adobe.com/adobe-marketo-engage-general-27/auto-cloning-programs-and-populating-tokens-from-an-api-call-192742",
+          "https://docs.workato.com/connectors/marketo/clone-object-action.html",
+          "https://github.com/AdobeDocs/marketo.en/blob/main/help/marketo/product-docs/core-marketo-concepts/programs/working-with-programs/clone-an-asset-in-a-program.md",
+          "https://www.revenuepulse.com/blog/how-to-create-programs-with-the-marketo-api/",
+          "https://help.knak.io/en/articles/4257079-clone-programs-and-launch-campaigns-in-knak",
+          "https://business.adobe.com/products/marketo/campaign-operations.html"
         ],
         "candidates": [
-          "playpoki.com",
-          "poki.ac",
-          "poki.com",
-          "poki.homes",
-          "poki.hu",
-          "poki.to",
-          "poki.uk.com"
+          "business.adobe.com",
+          "docs.workato.com",
+          "experienceleague.adobe.com",
+          "experienceleaguecommunities-beta.adobe.com",
+          "experienceleaguecommunities.adobe.com",
+          "github.com",
+          "help.knak.io",
+          "marketo.en",
+          "www.revenuepulse.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "EastMoney/EastMoney.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "EastMoney",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://cameradecision.com/lenses/compare/Laowa-14mm-f4-FF-RL-Zero-D-E-Mount-vs-Sony-FE-12-24mm-F4-G",
-          "https://www.bhphotovideo.com/c/product/1600115-REG/venus_optics_ve1440fe_laowa_14mm_f_4_ff.html",
-          "https://www.bhphotovideo.com/c/compare/Sony_FE_12-24mm_f_4_G_Lens_vs_Sony_FE_12-24mm_f_2.8_GM_Lens_vs_Venus_Optics_Laowa_14mm_f_4_FF_RL_Lens_for_Sony_E/BHitems/1338517-REG_1573884-REG_1600115-REG",
-          "https://www.ebay.com/p/20042412419",
-          "https://versus.com/en/sony-fe-12-24mm-f-4-g-vs-venus-optics-laowa-14mm-f-4-ff-rl-zero-d",
-          "https://www.venuslens.net/product/14mm-f4-ff-rl-zero-d/",
-          "https://www.ebay.com/p/26051604455"
+          "https://www.eastmoney.com/?/&/",
+          "https://finance.eastmoney.com/",
+          "https://stock.eastmoney.com/",
+          "https://quote.eastmoney.com/center/",
+          "https://en.wikipedia.org/wiki/East_Money",
+          "https://quote.eastmoney.com/",
+          "https://data.eastmoney.com/center/"
         ],
         "candidates": [
-          "cameradecision.com",
-          "versus.com",
-          "www.bhphotovideo.com",
-          "www.ebay.com",
-          "www.venuslens.net"
+          "data.eastmoney.com",
+          "eastmoney.com",
+          "emdesk.eastmoney.com",
+          "en.wikipedia.org",
+          "finance.eastmoney.com",
+          "quote.eastmoney.com",
+          "stock.eastmoney.com",
+          "www.eastmoney.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Electron/Electron.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Electron",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.electronjs.org/",
-          "https://www.electronjs.org/docs/latest",
           "https://en.wikipedia.org/wiki/Electron",
           "https://github.com/electron/electron",
+          "https://www.electronjs.org/docs/latest",
           "https://en.wikipedia.org/wiki/Electron_(software_framework)",
-          "https://es.wikipedia.org/wiki/Electr%C3%B3n",
           "https://www.britannica.com/science/electron",
           "https://electron-services.com/",
-          "https://www.npmjs.com/package/electron",
-          "https://releases.electronjs.org/releases/stable"
+          "https://github.com/electron",
+          "https://fr.wikipedia.org/wiki/%C3%89lectron",
+          "https://www.runoob.com/electron/electron-intro.html"
         ],
         "candidates": [
           "electron-services.com",
           "en.wikipedia.org",
-          "es.wikipedia.org",
+          "fr.wikipedia.org",
           "github.com",
           "node.js",
-          "releases.electronjs.org",
           "www.britannica.com",
           "www.electronjs.org",
-          "www.npmjs.com"
+          "www.runoob.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Eleme/Eleme.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Eleme",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://elleme.com/",
-          "https://en.wikipedia.org/wiki/Eleme_people",
-          "https://app.element.io/",
-          "https://en.wikipedia.org/wiki/Taobao_Shangou",
-          "https://www.smartshanghai.com/articles/shanghai-life/how-to-use-eleme",
+          "https://en.m.wikipedia.org/wiki/Eleme_people",
+          "https://en.m.wikipedia.org/wiki/Eleme,_Nigeria",
           "https://element.eleme.cn/",
-          "https://equalocean.com/company/ele-me",
-          "https://go2china.app/en/eleme/",
+          "https://app.element.io/",
           "https://element.io/",
-          "https://elleme.com/collections/all-handbags"
+          "https://elleme.com/collections/all-handbags",
+          "https://eleme.in/",
+          "https://www.smartshanghai.com/articles/shanghai-life/how-to-use-eleme",
+          "https://www.bloomingdales.com/buy/elleme-handbags"
         ],
         "candidates": [
           "app.element.io",
+          "bloomingdales.com",
           "ele.me",
+          "eleme.in",
           "element.eleme.cn",
           "element.io",
           "elleme.com",
-          "en.wikipedia.org",
-          "equalocean.com",
-          "go2china.app",
+          "en.m.wikipedia.org",
+          "www.bloomingdales.com",
           "www.smartshanghai.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Embl/Embl.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Embl",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.embl.org/",
           "https://www.ebi.ac.uk/",
+          "https://en.m.wikipedia.org/wiki/European_Molecular_Biology_Laboratory",
           "https://www.embl.org/sites/heidelberg/",
-          "https://en.wikipedia.org/wiki/European_Molecular_Biology_Laboratory",
-          "https://www.embl.org/research/",
           "https://www.ebi.ac.uk/ebisearch/about",
+          "https://ecampus.embl.de/",
           "https://www.embl.org/about/",
-          "https://www.embl.org/careers/",
-          "https://www.ebi.ac.uk/services/",
-          "https://en.wikipedia.org/wiki/European_Bioinformatics_Institute"
+          "https://www.embl.org/sites/",
+          "https://www.embl.org/research/",
+          "https://www.ebi.ac.uk/services/"
         ],
         "candidates": [
+          "ecampus.embl.de",
           "embl.org",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "www.ebi.ac.uk",
           "www.embl.org"
         ],
@@ -174798,110 +174794,110 @@
         "ownership_evidence": []
       },
       "Emby/Emby.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Emby",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://emby.media/",
           "https://emby.media/download.html",
+          "https://zhuanlan.zhihu.com/p/629282288",
           "https://emby.tv/emby-theater-web.html",
-          "https://emby.tv/about.html",
-          "https://en.wikipedia.org/wiki/Emby",
-          "https://apps.emby.media/about.html",
-          "https://cdn.emby.tv/emby-for-android.html",
-          "https://emby.wiki/en/home",
-          "https://help.emby.media/download.html"
+          "https://emby.wiki/zh/%E5%AE%A2%E6%88%B7%E7%AB%AF%E9%80%89%E6%8B%A9",
+          "https://docs.uhdnow.com/usage/client",
+          "https://emby.media/connect.html",
+          "https://github.com/MediaBrowser/Emby",
+          "https://en.m.wikipedia.org/wiki/Emby",
+          "https://zhuanlan.zhihu.com/p/2066591043735369614"
         ],
         "candidates": [
-          "apps.emby.media",
-          "cdn.emby.tv",
+          "docs.uhdnow.com",
           "emby.media",
           "emby.tv",
           "emby.wiki",
-          "en.wikipedia.org",
-          "help.emby.media",
-          "tv.app.emby.media"
+          "en.m.wikipedia.org",
+          "github.com",
+          "zhuanlan.zhihu.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Emojipedia/Emojipedia.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Emojipedia",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://emojipedia.org/",
-          "https://emojipedia.org/symbols",
-          "https://emojigraph.org/emojipedia/",
           "https://emojipedia.org/smileys",
-          "https://emojipedia.org/people",
-          "https://emojipedia.org/apple",
-          "https://emojipedia.org/meanings",
-          "https://emojipedia.org/de",
+          "https://emojigraph.org/emojipedia/",
+          "https://www.emojipedia.nl/",
+          "https://www.emojipedia.com.br/",
+          "https://en.wikipedia.org/wiki/Emojipedia",
           "https://mojilab.org/",
-          "https://en.wikipedia.org/wiki/Emojipedia"
+          "https://emojipedia.org/people",
+          "https://emojipedia.org/search",
+          "https://emojipedia.org/--/"
         ],
         "candidates": [
           "emojigraph.org",
+          "emojipedia.com.br",
           "emojipedia.org",
           "en.wikipedia.org",
-          "mojilab.org"
+          "mojilab.org",
+          "www.emojipedia.com.br",
+          "www.emojipedia.nl"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "EncoreTVB/EncoreTVB.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "EncoreTVB",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.cukappasigma.org/",
-          "https://www.greekrank.net/uni/334/fraternity/KS-Kappa-Sig/65/rating/",
-          "https://www.greekrank.net/uni/334/fraternity/ks-kappa-sig/65/rating/page-1/rating-2225080/",
-          "https://www.colorado.edu/greeks/phi-kappa-sigma",
-          "https://www.instagram.com/kappasigmaboulder/",
-          "https://www.foxnews.com/us/extreme-hazing-allegations-force-fraternity-suspension-investigation-major-us-university",
-          "https://www.colorado.edu/greeks/cuifc-university-affiliation",
-          "https://kdvr.com/news/local/cu-boulder-suspends-phi-kappa-sigma-after-reports-of-extreme-or-severe-hazing/",
-          "https://www.coloradodaily.com/2015/08/08/boulder-fraternities-and-cu-sororities-greek-life-for-buffs/",
-          "https://www.cbsnews.com/colorado/news/overdose-fraternity-boulder-university-colorado-tainted-drugs/"
+          "https://tvbanywherena.com/",
+          "https://tvbanywherena.com/browse",
+          "https://www.tvbanywhere.com/en/webtv",
+          "https://www.amazon.com/tvb-usa-inc-encoretvb/dp/b07yql61q2",
+          "https://www.tvbanywhere.com/en/tvapp/login",
+          "https://www.tvbusa.com/app/",
+          "https://www.tvbanywhereplusna.com/",
+          "https://www.amazon.com/TVBAnywhere-North-America-English-Subtitle/dp/B09V7S3MY2",
+          "https://www.tptvencore.co.uk/"
         ],
         "candidates": [
-          "cukappasigma.org",
-          "kdvr.com",
-          "www.cbsnews.com",
-          "www.colorado.edu",
-          "www.coloradodaily.com",
-          "www.cukappasigma.org",
-          "www.foxnews.com",
-          "www.greekrank.net",
-          "www.instagram.com"
+          "tvbanywherena.com",
+          "tvbusa.com",
+          "www.amazon.com",
+          "www.tptvencore.co.uk",
+          "www.tvbanywhere.com",
+          "www.tvbanywhereplusna.com",
+          "www.tvbusa.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Entrust/Entrust.yaml": {
-        "checked_at": "2026-11-21 18:38 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Entrust",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.entrust.com/",
-          "https://www.entrust.com/products",
-          "https://www.merriam-webster.com/dictionary/entrust",
           "https://www.theentrustgroup.com/",
+          "https://www.entrust.com/company",
           "https://entrustsol.com/",
-          "https://en.wikipedia.org/wiki/Entrust",
-          "https://entrustsol.com/myene/",
-          "https://login.theentrustgroup.com/",
-          "https://play.google.com/store/apps/details?id=com.entrust.identityGuard.mobile&hl=en-US",
-          "https://store.entrust.com/customer/account/login/"
+          "https://www.merriam-webster.com/dictionary/entrust",
+          "https://en.m.wikipedia.org/wiki/Entrust",
+          "https://trustedcare.entrust.com/login?locale=us",
+          "https://entrustcs.org/",
+          "https://store.entrust.com/customer/account/login/",
+          "https://entrustsol.com/myene/"
         ],
         "candidates": [
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
+          "entrustcs.org",
           "entrustsol.com",
-          "login.theentrustgroup.com",
-          "play.google.com",
           "store.entrust.com",
+          "trustedcare.entrust.com",
           "www.entrust.com",
           "www.merriam-webster.com",
           "www.theentrustgroup.com"
@@ -174910,7 +174906,7 @@
         "ownership_evidence": []
       },
       "Epic/Epic.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Epic",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -174922,11 +174918,10 @@
           "https://www.epic.com/",
           "https://store.epicgames.com/download?lang=en-US",
           "https://launcher.epicgames.com/",
-          "https://accounts.epicgames.com/",
-          "https://www.imdb.com/title/tt0848537/"
+          "https://www.imdb.com/title/tt0848537/",
+          "https://www.getepic.com/"
         ],
         "candidates": [
-          "accounts.epicgames.com",
           "en.wikipedia.org",
           "epic.org",
           "launcher.epicgames.com",
@@ -174941,29 +174936,29 @@
         "ownership_evidence": []
       },
       "Espn/Espn.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Espn",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.espn.com/",
           "https://m.espn.com/general/index",
           "https://plus.espn.com/",
+          "https://global.espn.com/football/",
           "https://www.espn.com/nfl/",
           "https://x.com/espn",
           "https://www.youtube.com/@espn",
           "https://secure.web.plus.espn.com/identity/login",
           "https://espnpressroom.com/",
-          "https://plus.espn.com/nfl",
-          "https://www.facebook.com/ESPN/"
+          "https://plus.espn.com/nfl"
         ],
         "candidates": [
           "espn.com",
           "espnpressroom.com",
+          "global.espn.com",
           "m.espn.com",
           "plus.espn.com",
           "secure.web.plus.espn.com",
           "www.espn.com",
-          "www.facebook.com",
           "www.youtube.com",
           "x.com"
         ],
@@ -174971,7 +174966,7 @@
         "ownership_evidence": []
       },
       "FOXNOW/FOXNOW.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "FOXNOW",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -174980,12 +174975,13 @@
           "https://www.fox.com/shows-movies",
           "https://www.livenowfox.com/live",
           "https://www.youtube.com/watch?v=C96oohpWBGw",
-          "https://www.foxnews.com/",
-          "https://www.foxnews.com/watch.foxnews.com"
+          "https://www.foxtel.com.au/now/index.html",
+          "https://en.wikipedia.org/wiki/LiveNOW_from_Fox"
         ],
         "candidates": [
+          "en.wikipedia.org",
           "www.fox.com",
-          "www.foxnews.com",
+          "www.foxtel.com.au",
           "www.livenowfox.com",
           "www.youtube.com"
         ],
@@ -174993,103 +174989,106 @@
         "ownership_evidence": []
       },
       "FOXPlus/FOXPlus.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "FOXPlus",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://plus.aztecsoftware.com/",
-          "https://en.wikipedia.org/wiki/Aztecs",
-          "https://www.britannica.com/topic/Aztec",
-          "https://en.wikipedia.org/wiki/Aztec_Empire",
-          "https://plus.aztecsoftware.com/users/sign_in",
-          "https://education.nationalgeographic.org/resource/aztec-civilization/",
-          "https://www.history.com/articles/aztecs"
+          "https://www.medicinenet.com/",
+          "https://www.medicine.net/",
+          "https://www.medicinenet.com/medications/alpha_a.htm",
+          "https://en.wikipedia.org/wiki/MedicineNet",
+          "https://www.medicinenet.com/diseases_and_conditions/article.htm",
+          "https://www.medicinenet.com/about_us/info.htm",
+          "https://www.medicinenet.com/what_is_normal_blood_pressure_and_pulse_by_age/article.htm"
         ],
         "candidates": [
-          "education.nationalgeographic.org",
           "en.wikipedia.org",
-          "plus.aztecsoftware",
-          "plus.aztecsoftware.com",
-          "www.britannica.com",
-          "www.history.com"
+          "medicine.net",
+          "medicinenet.com",
+          "www.medicine.net",
+          "www.medicinenet.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Facebook/Facebook.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "Facebook",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.facebook.com",
-          "https://m.facebook.com/",
-          "https://secure.facebook.com/login/",
-          "https://m.facebook.com/r.php",
-          "https://secure.facebook.com/",
-          "https://l.facebook.com/facebook/",
+          "https://www.facebook.com/",
+          "https://www.facebook.com/login.php/",
           "https://upload.facebook.com/login/identify/",
-          "https://www.meta.com/en-gb/facebook-app/",
-          "https://en.m.wikipedia.org/wiki/Facebook",
-          "https://play.google.com/store/apps/details?id=com.facebook.katana&hl=en-US"
+          "https://l.facebook.com/facebook/",
+          "https://l.facebook.com/r.php/?display=page",
+          "https://m.me/login/",
+          "https://business.facebook.com/pages/creation/",
+          "https://business.facebook.com/signup/",
+          "https://watch.facebook.com/",
+          "https://en.wikipedia.org/wiki/Facebook"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
+          "business.facebook.com",
+          "en.wikipedia.org",
           "l.facebook.com",
-          "m.facebook.com",
-          "play.google.com",
-          "secure.facebook.com",
+          "m.me",
           "upload.facebook.com",
-          "www.facebook.com",
-          "www.meta.com"
+          "watch.facebook.com",
+          "www.facebook.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FanFou/FanFou.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "FanFou",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://translate.google.com/details?hl=ar&sl=en&tl=ar&op=translate",
-          "https://translate.google.com/?hl=da-dk",
-          "https://translate.google.com/intl/lv/about/",
-          "https://translate.google.com/intl/sk/about/",
-          "https://translate.google.com/intl/lt/about/",
-          "https://translate.google.com/intl/xh/about/",
-          "https://translate.google.com/intl/el/about/",
-          "https://translate.google.com/intl/ro/about/",
-          "https://translate.google.com/intl/az/about/",
-          "https://translate.google.com/intl/tr/about/"
+          "https://www.microsoft.com/en-us/",
+          "https://www.microsoft.com/",
+          "https://account.microsoft.com/account",
+          "https://m365.cloud.microsoft/",
+          "https://myaccount.microsoft.com/",
+          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+          "https://myaccount.microsoft.com/login",
+          "https://outlook.cloud.microsoft/mail/",
+          "https://apps.microsoft.com/",
+          "https://account.microsoft.com/account-checkup"
         ],
         "candidates": [
-          "translate.google.com"
+          "account.microsoft.com",
+          "apps.microsoft.com",
+          "m365.cloud.microsoft",
+          "myaccount.microsoft.com",
+          "outlook.cloud.microsoft",
+          "support.microsoft.com",
+          "www.microsoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FangZhengDianZi/FangZhengDianZi.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-09 09:22 UTC",
         "name": "FangZhengDianZi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us",
-          "https://account.microsoft.com/account",
-          "https://myaccount.microsoft.com/login",
-          "https://m365.cloud.microsoft/",
-          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
-          "https://www.microsoft.com/en-us/download",
-          "https://account.microsoft.com/account-checkup",
-          "https://myaccount.microsoft.com/%C2%A0-%3E",
-          "https://support.microsoft.com/en-us/",
-          "https://en.wikipedia.org/wiki/Microsoft"
+          "https://www.liceoenricomedi.edu.it/index.php/servizio/docenti/",
+          "https://it.linkedin.com/in/mara-montesi-76a85421b",
+          "https://www.linkedin.com/pub/dir/Anna/Giansanti",
+          "https://it.indeed.com/q-insegnante-l-60019-senigallia-offerte-lavoro.html?vjk=801befb183256b3f",
+          "https://it.linkedin.com/in/alessandro-tosini-8a117890",
+          "https://www.panzini-senigallia.edu.it/servizi?id=1787&source=servizi-personale",
+          "https://unica.istruzione.gov.it/cercalatuascuola/istituti/ANPS010009/e-medi/personale/"
         ],
         "candidates": [
-          "account.microsoft.com",
-          "en.wikipedia.org",
-          "m365.cloud.microsoft",
-          "myaccount.microsoft.com",
-          "support.microsoft.com",
-          "www.microsoft.com"
+          "istruzione.it",
+          "it.indeed.com",
+          "it.linkedin.com",
+          "pec.istruzione.it",
+          "unica.istruzione.gov.it",
+          "www.liceoenricomedi.edu.it",
+          "www.linkedin.com",
+          "www.panzini-senigallia.edu.it"
         ],
         "accepted": [],
         "ownership_evidence": []
