@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-09 09:22 UTC",
+  "date": "2026-12-10 02:18 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-09 09:22 UTC",
-    "next_index": 261,
+    "checked_at": "2026-12-10 02:18 UTC",
+    "next_index": 285,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -175094,131 +175094,116 @@
         "ownership_evidence": []
       },
       "Faronics/Faronics.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Faronics",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.faronics.com/",
           "https://www.faronics.com/en-uk",
           "https://en.wikipedia.org/wiki/Faronics",
-          "https://www.deepfreeze.com/Account/Login",
+          "https://support.faronics.com/",
           "https://www2.faronics.com/Home/Login",
           "https://faronicscloud.com/pages/about-faronics",
-          "https://support.faronics.com/",
+          "https://www.deepfreeze.com/Account/Login",
+          "https://docs.faronics.com/faronics-latest-builds",
           "https://faronicscloud.com/",
-          "https://deploy.faronics.com/",
-          "https://api.faronics.com/"
+          "https://www.youtube.com/@faronics"
         ],
         "candidates": [
-          "api.faronics.com",
           "deploy.faronics.com",
+          "docs.faronics.com",
           "en.wikipedia.org",
-          "faronics.com",
           "faronicscloud.com",
           "support.faronics.com",
           "www.deepfreeze.com",
           "www.faronics.com",
+          "www.youtube.com",
           "www2.faronics.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FeiZhu/FeiZhu.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FeiZhu",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://drivecar.org/road-signs-glossary/",
-          "https://www.mdpi.com/2673-8392/2/4/119",
-          "https://quizlet.com/1031520418/unit-4-signs-signals-and-road-markingspermit-study-guide-flash-cards/",
-          "https://www.wikihow.com/Understand-Traffic-Signs",
-          "https://www.superprof.com/blog/road-signs-dmv/",
-          "https://www.roadsignstest.com/signs/meanings",
-          "https://dmvprepnow.com/road-signs/"
+          "https://www.youtube.com/",
+          "https://support.google.com/youtube/answer/2802027?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/youtubetv/thread/317604770/how-to-switch-from-direct-tv-to-you-tube-tv?hl=en",
+          "https://otvet.mail.ru/question/240642376",
+          "https://otvet.mail.ru/question/19362613",
+          "https://support.google.com/youtube/answer/1646861?hl=pt",
+          "https://support.google.com/youtube/answer/161805?hl=es-419&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/youtube/answer/9396735?hl=en",
+          "https://support.google.com/youtube/?hl=en-GB",
+          "https://support.google.com/youtube/answer/6327615?hl=vi"
         ],
         "candidates": [
-          "dmvprepnow.com",
-          "drivecar.org",
-          "quizlet.com",
-          "www.mdpi.com",
-          "www.roadsignstest.com",
-          "www.superprof.com",
-          "www.wikihow.com"
+          "otvet.mail.ru",
+          "support.google.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FengHuangWang/FengHuangWang.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FengHuangWang",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.disneyplus.com/browse/entity-da8eb910-7fba-44ae-a37e-edd4b4d6630b",
-          "https://www.justwatch.com/us/tv-show/tales-of-the-jedi",
-          "https://www.disneyplus.com/en-sx/browse/entity-da8eb910-7fba-44ae-a37e-edd4b4d6630b",
-          "https://www.lucasfilm.com/productions/star-wars-tales-of-the-jedi/",
-          "https://www.starwars.com/disneyplus",
-          "https://www.themoviedb.org/tv/203085-star-wars-tales-of-the-jedi/watch",
-          "https://www.moviefone.com/tv-shows/star-wars-tales-of-the-jedi/zJNKSTgr3JMbGN0D2sAEl2/where-to-watch/"
+          "https://www.adn.com/politics/2026/08/26/the-state-says-all-precincts-opened-on-primary-election-day-alaska-native-advocates-say-barriers-to-voting-remain/"
         ],
         "candidates": [
-          "lucasfilm.com",
-          "starwars.com",
-          "www.disneyplus.com",
-          "www.justwatch.com",
-          "www.lucasfilm.com",
-          "www.moviefone.com",
-          "www.starwars.com",
-          "www.themoviedb.org"
+          "www.adn.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FengXiaWangLuo/FengXiaWangLuo.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FengXiaWangLuo",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.reddit.com/r/ChatGPTPromptGenius/",
-          "https://github.com/xuhangc/ChatGPT-Academic-Prompt",
-          "https://www.zhihu.com/question/2089379386889979613",
-          "https://www.zhihu.com/question/2068986574256312589",
-          "https://www.reddit.com/r/ChatGPT/comments/14ryh15/card_declined_issue_while_renewing_chatgpt_plus/",
-          "https://github.com/openai/gpt-2",
-          "https://support.github.com/",
-          "https://www.zhihu.com/question/613509264?write",
-          "https://www.zhihu.com/question/2056888704334144521",
-          "https://github.com/bramses/chatgpt-md"
+          "https://www.roblox.com/",
+          "https://www.roblox.com/Login",
+          "https://about.roblox.com/",
+          "https://www.roblox.com/download",
+          "https://www.roblox.com/createaccount/",
+          "https://www.roblox.com/es/",
+          "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en-US",
+          "https://www.roblox.com/pt",
+          "https://create.roblox.com/",
+          "https://create.roblox.com/settings/notifications"
         ],
         "candidates": [
-          "github.com",
-          "support.github.com",
-          "www.reddit.com",
-          "www.zhihu.com"
+          "about.roblox.com",
+          "create.roblox.com",
+          "play.google.com",
+          "www.roblox.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Figma/Figma.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Figma",
         "status": "checked",
         "sources": [
           "https://www.figma.com/",
           "https://www.figma.com/login",
           "https://en.wikipedia.org/wiki/Figma",
-          "https://psxid.figma.com/pblk4",
           "https://help.figma.com/hc/en-us/articles/14563969806359-What-is-Figma",
-          "https://help.figma.com/hc/en-us/sections/23691657321239-Courses-and-collections",
+          "https://help.figma.com/hc/en-us/categories/360002042553-Figma-design",
           "https://www.figma.com/downloads/",
-          "https://www.figma.com/make/",
-          "https://www.figma.com/signup",
-          "https://www.figma.com/designers/"
+          "https://www.figma.com/login?locale=en-us",
+          "https://www.figma.com/design/",
+          "https://www.figma.com/pricing/",
+          "https://www.figma.com/signup"
         ],
         "candidates": [
           "en.wikipedia.org",
           "help.figma.com",
-          "psxid.figma.com",
           "www.figma.com"
         ],
         "accepted": [],
@@ -175227,33 +175212,37 @@
         ]
       },
       "Fiio/Fiio.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Fiio",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.fiio.com/",
+          "https://www.fiio.com/category",
           "https://fiiohifi.com/",
-          "https://www.fiio.com/player",
-          "https://fiiohifi.com/pages/download-center",
+          "https://www.amazon.com/stores/FiiO/page/09C6D6C0-71E3-4540-968D-1F76CDBC4444/",
+          "https://fiio.eu/vendor/fiio",
+          "https://www.newegg.com/FiiO/BrandStore/ID-81830",
+          "https://fiio.eu/category/portable-devices",
           "https://en.wikipedia.org/wiki/Fiio",
           "https://fiiocontrol.fiio.com/welcome",
-          "https://fiio.eu/",
-          "https://fiio.eu/category/portable-devices",
-          "https://cn.fiio.com/"
+          "https://fiiohifi.com/pages/download-center"
         ],
         "candidates": [
-          "cn.fiio.com",
+          "amazon.com",
           "en.wikipedia.org",
           "fiio.eu",
           "fiiocontrol.fiio.com",
           "fiiohifi.com",
-          "www.fiio.com"
+          "newegg.com",
+          "www.amazon.com",
+          "www.fiio.com",
+          "www.newegg.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FindMy/FindMy.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FindMy",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -175262,15 +175251,15 @@
           "https://myaccount.google.com/intro/find-your-phone?hl=en-US",
           "https://www.apple.com/ae/icloud/find-my/",
           "https://support.apple.com/guide/icloud/locate-a-device-mmfc0f2442/icloud",
-          "https://support.apple.com/guide/icloud/set-up-find-my-mmfc0f0c67/icloud",
+          "https://support.apple.com/en-us/101593",
+          "https://support.apple.com/en-us/104978",
           "https://apps.apple.com/us/app/find-my/id1514844621",
-          "https://en.wikipedia.org/wiki/Find_My",
           "https://support.apple.com/guide/icloud/intro-to-find-my-mm11a95f979f/icloud",
-          "https://support.apple.com/en-us/102648"
+          "https://accounts.google.com/InteractiveLogin?service=androidconsole"
         ],
         "candidates": [
+          "accounts.google.com",
           "apps.apple.com",
-          "en.wikipedia.org",
           "icloud.com",
           "myaccount.google.com",
           "support.apple.com",
@@ -175281,124 +175270,131 @@
         "ownership_evidence": []
       },
       "FitnessPlus/FitnessPlus.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FitnessPlus",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.microsoft.com/en-us",
-          "https://account.microsoft.com/account",
-          "https://www.microsoft.com/en-us/download",
-          "https://myaccount.microsoft.com/login",
-          "https://m365.cloud.microsoft/",
-          "https://apps.microsoft.com/",
-          "https://myaccount.microsoft.com/%C2%A0-%3E",
-          "https://account.microsoft.com/account-checkup",
-          "https://support.microsoft.com/en-us/",
-          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365"
+          "https://www.reddit.com/r/Hololive/comments/1bn2wom/we_made_every_hololive_member_in_infinite_craft/",
+          "https://www.reddit.com/r/hazbin/comments/1au5av1/i_created_both_hazbin_hotel_and_alastor_in/",
+          "https://www.reddit.com/r/infinitecraft/comments/1b16jdm/how_does_infinite_craft_work/",
+          "https://www.reddit.com/r/infinitecraft/comments/1bxobd0/challenge_ideas/",
+          "https://www.reddit.com/r/camphalfblood/comments/1b4acxd/characters_in_infinite_craft_general/",
+          "https://www.reddit.com/r/infinitecraft/comments/1arz8el/who_has_the_most_first_discoveries/",
+          "https://www.reddit.com/r/Vocaloid/comments/1boroxj/every_vocaloidrelated_thing_ive_found_in_infinite/",
+          "https://www.reddit.com/r/Minecraft/comments/slsg5s/how_to_make_an_infinite_lava_source/",
+          "https://www.reddit.com/r/infinitecraft/comments/1asoacl/countries_of_the_world_all_countries_and_recipes/",
+          "https://www.reddit.com/r/infinitecraft/comments/1aot3c0/making_all_four_elements_from_water_only/"
         ],
         "candidates": [
-          "account.microsoft.com",
-          "apps.microsoft.com",
-          "m365.cloud.microsoft",
-          "myaccount.microsoft.com",
-          "support.microsoft.com",
-          "www.microsoft.com"
+          "neal.fun",
+          "www.reddit.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FlipBoard/FlipBoard.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FlipBoard",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://flipboard.com/",
           "https://flipboard.com/login",
           "https://about.flipboard.com/",
+          "https://en.m.wikipedia.org/wiki/Flipboard",
           "https://about.flipboard.com/download-flipboard/",
-          "https://en.wikipedia.org/wiki/Flipboard",
           "https://flipboard.com/@login",
-          "https://flipboard.com/@flipboard"
+          "https://flipboard.com/@flipboard",
+          "https://flipboard.social/",
+          "https://accounts.flipboard.com/",
+          "https://flipboard.com/signup"
         ],
         "candidates": [
           "about.flipboard.com",
-          "en.wikipedia.org",
-          "flipboard.com"
+          "accounts.flipboard.com",
+          "en.m.wikipedia.org",
+          "flipboard.com",
+          "flipboard.social"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Flurry/Flurry.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Flurry",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.merriam-webster.com/dictionary/flurry",
+          "https://flurrysmarket.com/",
           "https://www.flurry.com/",
-          "https://en.m.wikipedia.org/wiki/Flurry_(company)",
+          "https://flurrysmarket.com/flower-mound-flower-mound-flurry-s-market-provisions-food-menu",
           "https://dictionary.cambridge.org/dictionary/english/flurry",
-          "https://www.vocabulary.com/dictionary/flurry",
-          "https://www.dictionary.com/browse/flurry",
+          "https://www.facebook.com/flurrysmarket/",
+          "https://en.m.wikipedia.org/wiki/Flurry_(company)",
           "https://dictionary.cambridge.org/us/dictionary/english/flurry",
-          "https://www.thefreedictionary.com/flurry",
-          "https://en.m.wikipedia.org/wiki/Flurry",
-          "https://www.merriam-webster.com/thesaurus/flurry"
+          "https://www.merriam-webster.com/thesaurus/flurry",
+          "https://flurryslakeside.com/"
         ],
         "candidates": [
           "dictionary.cambridge.org",
-          "dictionary.com",
           "en.m.wikipedia.org",
-          "vocabulary.com",
-          "www.dictionary.com",
+          "flurryslakeside.com",
+          "flurrysmarket.com",
+          "www.facebook.com",
           "www.flurry.com",
-          "www.merriam-webster.com",
-          "www.thefreedictionary.com",
-          "www.vocabulary.com"
+          "www.merriam-webster.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Fox/Fox.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Fox",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.fox.com/",
           "https://www.foxnews.com/",
           "https://www.foxnews.com/us",
-          "https://www.foxsports.com/",
-          "https://www.foxnews.com/person/h/abby-hornacek",
           "https://www.fox.com/news",
-          "https://www.fox.com/shows-movies",
-          "https://foxs.com/",
-          "https://www.foxnews.com/sports/insane-clown-posse-violent-j-details-pro-wrestling-career-gears-bloodymania-19-juggalo-event",
+          "https://www.foxsports.com/",
+          "https://en.m.wikipedia.org/wiki/Fox",
+          "https://www.livenowfox.com/",
+          "https://en.m.wikipedia.org/wiki/Fox_Broadcasting_Company",
+          "https://www.firefox.com/en-US/",
           "https://www.foxnews.com/fox-news"
         ],
         "candidates": [
+          "en.m.wikipedia.org",
           "foxnews.com",
-          "foxs.com",
+          "www.firefox.com",
           "www.fox.com",
           "www.foxnews.com",
-          "www.foxsports.com"
+          "www.foxsports.com",
+          "www.livenowfox.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "FreeCodeCamp/FreeCodeCamp.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FreeCodeCamp",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.freecodecamp.org/",
           "https://www.freecodecamp.org/learn",
-          "https://www.youtube.com/@freecodecamp",
           "https://preview.freecodecamp.org/",
-          "https://www.freecodecamp.org/?app=1",
+          "https://www.freecodecamp.org/catalog",
+          "https://www.youtube.com/@freecodecamp",
+          "https://github.com/freeCodeCamp",
+          "https://en.wikipedia.org/wiki/FreeCodeCamp",
           "https://www.freecodecamp.org/news",
+          "https://forum.freecodecamp.org/",
           "https://www.reddit.com/r/learnprogramming/comments/11air3a/i_completed_every_single_certificate_on/"
         ],
         "candidates": [
+          "en.wikipedia.org",
+          "forum.freecodecamp.org",
           "freecodecamp.org",
+          "github.com",
           "preview.freecodecamp.org",
           "www.freecodecamp.org",
           "www.reddit.com",
@@ -175408,7 +175404,7 @@
         "ownership_evidence": []
       },
       "FuboTV/FuboTV.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "FuboTV",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -175435,172 +175431,182 @@
         "ownership_evidence": []
       },
       "Funshion/Funshion.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Funshion",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.creditkarma.com/free-credit-score",
-          "https://www.experian.com/blogs/ask-experian/how-do-you-check-your-credit-score/",
-          "https://www.consumerfinance.gov/ask-cfpb/where-can-i-get-my-credit-scores-en-316/",
-          "https://www.transunion.com/free-credit-score",
-          "https://www.creditkarma.com/credit/i/how-to-check-credit-scores",
-          "https://www.usa.gov/credit-reports",
-          "https://www.fidelity.com/learning-center/smart-money/how-to-check-credit-score",
-          "https://www.transunion.com/free-credit-report",
-          "https://www.zillow.com/learn/how-do-i-check-my-credit-score/",
-          "https://www.annualcreditreport.com/index.action"
+          "https://progameguides.com/roblox/jujutsu-ragdoll-sandbox-codes/",
+          "https://www.destructoid.com/jujutsu-ragdoll-sandbox-codes/",
+          "https://www.dexerto.com/roblox/jujutsu-ragdoll-sandbox-codes-3433924/",
+          "https://beebom.com/jujutsu-ragdoll-sandbox-codes/",
+          "https://games.gg/roblox/guides/jujutsu-ragdoll-sandbox-codes/",
+          "https://www.sportskeeda.com/roblox-news/jujutsu-ragdoll-sandbox-codes",
+          "https://www.ggrecon.com/guides/all-jujutsu-ragdoll-sandbox-codes-to-redeem-free-red-chests-coins/",
+          "https://newtoplay.com/games/jujutsu-ragdoll/codes",
+          "https://stealthygaming.com/jujutsu-ragdoll-sandbox-codes/",
+          "https://www.mrguider.org/roblox/jujutsu-ragdoll-sandbox-codes/"
         ],
         "candidates": [
-          "www.annualcreditreport.com",
-          "www.consumerfinance.gov",
-          "www.creditkarma.com",
-          "www.experian.com",
-          "www.fidelity.com",
-          "www.transunion.com",
-          "www.usa.gov",
-          "www.zillow.com"
+          "beebom.com",
+          "games.gg",
+          "newtoplay.com",
+          "progameguides.com",
+          "stealthygaming.com",
+          "www.destructoid.com",
+          "www.dexerto.com",
+          "www.ggrecon.com",
+          "www.mrguider.org",
+          "www.sportskeeda.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/Assassin'sCreed-Odyssey/Assassin'sCreed-Odyssey.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Assassin'sCreed-Odyssey",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.m.wikipedia.org/wiki/Assassination",
+          "https://en.wikipedia.org/wiki/Assassination",
           "https://www.merriam-webster.com/dictionary/assassin",
-          "https://en.m.wikipedia.org/wiki/The_Assassin_(TV_series)",
-          "https://m.imdb.com/title/tt33246591/",
+          "https://en.wikipedia.org/wiki/The_Assassin_(TV_series)",
+          "https://www.imdb.com/title/tt33246591/",
+          "https://www.imdb.com/title/tt33246591/fullcredits/",
           "https://dictionary.cambridge.org/dictionary/english/assassin",
-          "https://m.imdb.com/title/tt14555174/",
-          "https://screenrant.com/amc-plus-the-assassin-season-2-freddie-highmore-thriller-must-watch/",
+          "https://www.britannica.com/topic/assassination",
+          "https://www.primevideo.com/detail/0JI5GKA9UBBPW2WNN1TP7ALF8A",
           "https://www.dictionary.com/browse/assassin",
-          "https://www.vocabulary.com/dictionary/assassin",
-          "https://screenrant.com/the-assassin-tv-review/"
+          "https://www.ubisoft.com/en-us/game/assassins-creed"
         ],
         "candidates": [
           "dictionary.cambridge.org",
           "dictionary.com",
-          "en.m.wikipedia.org",
-          "m.imdb.com",
-          "screenrant.com",
-          "vocabulary.com",
+          "en.wikipedia.org",
+          "www.britannica.com",
           "www.dictionary.com",
+          "www.imdb.com",
           "www.merriam-webster.com",
-          "www.vocabulary.com"
+          "www.primevideo.com",
+          "www.ubisoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/Assassin'sCreed-Origins/Assassin'sCreed-Origins.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Assassin'sCreed-Origins",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.m.wikipedia.org/wiki/Assassination",
+          "https://en.wikipedia.org/wiki/Assassination",
           "https://www.merriam-webster.com/dictionary/assassin",
-          "https://en.m.wikipedia.org/wiki/The_Assassin_(TV_series)",
-          "https://m.imdb.com/title/tt33246591/",
+          "https://en.wikipedia.org/wiki/The_Assassin_(TV_series)",
+          "https://www.imdb.com/title/tt33246591/",
+          "https://www.imdb.com/title/tt33246591/fullcredits/",
           "https://dictionary.cambridge.org/dictionary/english/assassin",
-          "https://m.imdb.com/title/tt14555174/",
-          "https://screenrant.com/amc-plus-the-assassin-season-2-freddie-highmore-thriller-must-watch/",
+          "https://www.britannica.com/topic/assassination",
+          "https://www.primevideo.com/detail/0JI5GKA9UBBPW2WNN1TP7ALF8A",
           "https://www.dictionary.com/browse/assassin",
-          "https://www.vocabulary.com/dictionary/assassin",
-          "https://screenrant.com/the-assassin-tv-review/"
+          "https://www.ubisoft.com/en-us/game/assassins-creed"
         ],
         "candidates": [
           "dictionary.cambridge.org",
           "dictionary.com",
-          "en.m.wikipedia.org",
-          "m.imdb.com",
-          "screenrant.com",
-          "vocabulary.com",
+          "en.wikipedia.org",
+          "www.britannica.com",
           "www.dictionary.com",
+          "www.imdb.com",
           "www.merriam-webster.com",
-          "www.vocabulary.com"
+          "www.primevideo.com",
+          "www.ubisoft.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/Game.yaml": {
-        "checked_at": "2026-11-22 04:51 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Game",
         "status": "needs_ownership_evidence",
         "sources": [
+          "https://poki.com/",
           "https://www.crazygames.com/",
+          "https://playhop.com/",
           "https://www.msn.com/en-us/play",
           "https://www.crazygames.com/new",
-          "https://www.kongregate.com/en",
-          "https://www.microsoft.com/en-US/store/top-free/games/pc",
-          "https://playhop.com/"
+          "https://yandex.com/games/",
+          "https://poki.com/en/skill",
+          "https://www.gamesgames.com/",
+          "https://www.onlinegames.io/t/free/",
+          "https://poki.uk.com/"
         ],
         "candidates": [
+          "gamesgames.com",
+          "onlinegames.io",
           "playhop.com",
+          "poki.com",
+          "poki.uk.com",
           "www.crazygames.com",
-          "www.kongregate.com",
-          "www.microsoft.com",
-          "www.msn.com"
+          "www.gamesgames.com",
+          "www.msn.com",
+          "www.onlinegames.io",
+          "yandex.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/GameDownload/GameDownload.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "GameDownload",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.wikihow.com/Songwriting-Tips",
-          "https://dittomusic.com/en/blog/how-to-write-a-song-10-tips-on-how-to-boost-your-creative-side-when-writing-songs",
-          "https://blog.landr.com/10-songwriting-techniques/",
-          "https://blog.native-instruments.com/songwriting-tips/",
-          "https://emastered.com/blog/songwriting-tips-techniques",
-          "https://www.masterclass.com/articles/songwriting-tips-techniques-for-writing-memorable-songs",
-          "https://www.careersinmusic.com/how-to-write-a-song/",
-          "https://songtown.com/on-songwriting/5-pro-tips-for-writing-a-great-song-every-time/",
-          "https://blog.soundtrap.com/songwriting-tips-write-songs-in-any-genre/",
-          "https://allaboutsongwriting.com/"
+          "https://www.merriam-webster.com/thesaurus/hate",
+          "https://www.powerthesaurus.org/hate/antonyms",
+          "https://www.merriam-webster.com/thesaurus/hates",
+          "https://www.thesaurus.com/browse/hate",
+          "https://www.wordhippo.com/what-is/the-opposite-of/hatred.html",
+          "https://www.synonyms.com/antonyms/hate%20",
+          "https://www.wordhippo.com/what-is/the-opposite-of/hate.html",
+          "https://www.classicthesaurus.com/hate/antonyms/hatred",
+          "https://promova.com/antonyms-of/hate",
+          "https://www.englishgrammar.org/words-hate/"
         ],
         "candidates": [
-          "allaboutsongwriting.com",
-          "blog.landr.com",
-          "blog.native-instruments.com",
-          "blog.soundtrap.com",
-          "dittomusic.com",
-          "emastered.com",
-          "songtown.com",
-          "wikihow.com",
-          "www.careersinmusic.com",
-          "www.masterclass.com",
-          "www.wikihow.com"
+          "promova.com",
+          "synonyms.com",
+          "thesaurus.com",
+          "www.classicthesaurus.com",
+          "www.englishgrammar.org",
+          "www.merriam-webster.com",
+          "www.powerthesaurus.org",
+          "www.synonyms.com",
+          "www.thesaurus.com",
+          "www.wordhippo.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/GameDownloadCN/GameDownloadCN.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "GameDownloadCN",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://support.google.com/mail/thread/17086155/can-t-recieve-emails-from-pornhub-how-do-i-fix-this?hl=en",
-          "https://support.google.com/accounts/thread/97264249/my-husband-said-he-wasn-t-on-these-sites-but-google-history-say-he-was-i-need-to-speak-with-someone?hl=en",
-          "https://support.google.com/websearch/answer/16305143?hl=en",
-          "https://support.google.com/websearch/answer/3143948?hl=en",
-          "https://support.google.com/families/answer/7184159?hl=en",
-          "https://support.google.com/websearch/answer/13650142?hl=en",
-          "https://support.google.com/chrome/answer/95464?hl=en-GB&co=GENIE.Platform%3DDesktop",
-          "https://support.google.com/websearch/?hl=sv",
-          "https://support.google.com/chromecast/chromecast?hl=en",
-          "https://support.google.com/googlenest/answer/9274936?hl=en"
+          "https://www.dndbeyond.com/monsters/16937-killer-whale",
+          "https://www.dndbeyond.com/equipment/1-crossbow-hand",
+          "https://www.dndbeyond.com/spells/1993-animal-friendship",
+          "https://www.dndbeyond.com/monsters/16923-hill-giant",
+          "https://www.dndbeyond.com/equipment/18-sling",
+          "https://www.dndbeyond.com/monsters/4775812-dire-wolf",
+          "https://www.dndbeyond.com/monsters/16820-cat",
+          "https://www.dndbeyond.com/equipment/544-arcane-focus",
+          "https://www.dndbeyond.com/monsters/16891-giant-rat",
+          "https://www.dndbeyond.com/en/players"
         ],
         "candidates": [
-          "support.google.com"
+          "www.dndbeyond.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/Nikke/Nikke.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Nikke",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -175608,12 +175614,12 @@
           "https://nikke.gg/",
           "https://nikke-jp.com/",
           "https://en.wikipedia.org/wiki/Goddess_of_Victory:_Nikke",
-          "https://nikke-goddess-of-victory-international.fandom.com/wiki/Home",
           "https://nikke-goddess-of-victory-international.fandom.com/wiki/Nikke",
-          "https://nikke-en.com/indexm.html",
+          "https://www.gamekee.com/nikke/",
+          "https://nikke.gg/characters/",
           "https://x.com/NIKKE_en",
-          "https://nikke.gg/tier-list/",
-          "https://www.prydwen.gg/nikke/tier-list"
+          "https://nikke-goddess-of-victory-international.fandom.com/wiki/Home",
+          "https://nikke-en.com/indexm.html"
         ],
         "candidates": [
           "en.wikipedia.org",
@@ -175621,27 +175627,28 @@
           "nikke-goddess-of-victory-international.fandom.com",
           "nikke-jp.com",
           "nikke.gg",
-          "www.prydwen.gg",
+          "them.commander",
+          "www.gamekee.com",
           "x.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/Roblox/Roblox.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Roblox",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.roblox.com/",
-          "https://www.roblox.com/download",
-          "https://about.roblox.com/",
-          "https://en.wikipedia.org/wiki/Roblox",
-          "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en-US",
-          "https://create.roblox.com/",
-          "https://apps.microsoft.com/detail/9pmf91n3lz3m?hl=en-US&gl=US",
           "https://www.roblox.com/Login",
-          "https://www.roblox.com/createaccount/",
-          "https://www.roblox.com/es/"
+          "https://create.roblox.com/",
+          "https://about.roblox.com/",
+          "https://play.google.com/store/apps/details?id=com.roblox.client&hl=en-US",
+          "https://about.roblox.com/what-is-roblox",
+          "https://en.wikipedia.org/wiki/Roblox_Corporation",
+          "https://create.roblox.com/docs/tutorials/curriculums/studio/install-studio",
+          "https://www.xbox.com/en-us/games/store/roblox-xbox/bq1tn1t79v9k",
+          "https://apps.microsoft.com/detail/9pmf91n3lz3m"
         ],
         "candidates": [
           "about.roblox.com",
@@ -175649,83 +175656,77 @@
           "create.roblox.com",
           "en.wikipedia.org",
           "play.google.com",
-          "www.roblox.com"
+          "www.roblox.com",
+          "www.xbox.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Game/TencentLoLMobile/TencentLoLMobile.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "TencentLoLMobile",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.walmart.com/",
-          "https://corporate.walmart.com/news/2026/06/09/walmart-deals-returns-june-22-through-28-2026",
-          "https://www.walmart.com/shop/deals/announce",
-          "https://corporate.walmart.com/askwalmart",
-          "https://my.walmart.com/",
-          "https://careers.walmart.com/us/en/home/resources/hiring-process",
-          "https://creator.walmart.com/account/login",
-          "https://my.walmart.com/home",
-          "https://careers.walmart.com/us/en/home/careers-areas/students",
-          "https://stock.walmart.com/"
+          "https://translate.google.com/",
+          "https://translate.google.com/?hl=nb",
+          "https://translate.google.com/intl/id/about/",
+          "https://translate.google.com/intl/lt/about/",
+          "https://translate.google.com/intl/bg/about/",
+          "https://translate.google.com/intl/zh-TW/about/",
+          "https://translate.google.com/intl/ko/about/",
+          "https://translate.google.com/intl/nl/about/",
+          "https://translate.google.com/intl/lv/about/",
+          "https://translate.google.com/intl/ro/about/"
         ],
         "candidates": [
-          "careers.walmart.com",
-          "corporate.walmart.com",
-          "creator.walmart.com",
-          "my.walmart.com",
-          "stock.walmart.com",
-          "walmart.com",
-          "www.walmart.com"
+          "translate.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GaoDe/GaoDe.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "GaoDe",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.menards.com/main/home.html",
-          "https://www.reddit.com/r/menards/comments/14uqvse/manager_trainee/",
-          "https://www.reddit.com/r/woodworking/comments/1bnpu9a/s4s_lumber_is_cheaper_than_rough_sawn_at_my_local/",
-          "https://www.reddit.com/r/menards/comments/u939ae/outside_yard_receiving/",
-          "https://www.reddit.com/r/menards/comments/14kzely/profit_sharing/",
-          "https://www.reddit.com/r/menards/comments/t9jqzc/who_actually_makes_performaxbranded_tools/",
-          "https://www.reddit.com/r/menards/comments/w2eq4t/how_is_working_at_menards_is_it_chill/",
-          "https://www.reddit.com/r/menards/comments/15gojt4/sectional_couches/",
-          "https://www.reddit.com/r/menards/comments/15xnx7c/customer_pick_up/",
-          "https://www.reddit.com/r/menards/comments/tfp45u/rebates/"
+          "https://www.coursera.org/learn/ai-assisted-programming",
+          "https://www.coursera.org/courses?query=artificial%20intelligence",
+          "https://www.coursera.org/resources/ai-learning-roadmap",
+          "https://www.coursera.org/courses?query=artificial%20intelligence&productDifficultyLevel=Beginner",
+          "https://www.coursera.org/learn/learn-to-code-with-ai",
+          "https://www.coursera.org/courses?query=AI%20Programming",
+          "https://www.coursera.org/series/ai-software-development",
+          "https://www.coursera.org/courses?query=beginner%20artificial%20intelligence",
+          "https://www.coursera.org/courses?query=free&skills=Artificial%20Intelligence",
+          "https://www.coursera.org/learn/ai-for-vibe-coding"
         ],
         "candidates": [
-          "www.menards.com",
-          "www.reddit.com"
+          "www.coursera.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Garena/Garena.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-10 02:18 UTC",
         "name": "Garena",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://intl.garena.com/",
           "https://account.garena.com/",
+          "https://ff.garena.com/",
           "https://www.garena.vn/",
           "https://pagostore.garena.com/",
           "https://en.wikipedia.org/wiki/Garena",
           "https://www.garena.mx/",
-          "https://ff.garena.com/",
-          "https://www.garena.tw/",
-          "https://account.garena.com/?locale_name=ID",
-          "https://ffshare.garena.com/?region=IND&lang=en"
+          "https://auth.garena.com/universal/",
+          "https://account.garena.com/?locale_name=US",
+          "https://www.garena.tw/"
         ],
         "candidates": [
           "account.garena.com",
+          "auth.garena.com",
           "en.wikipedia.org",
           "ff.garena.com",
-          "ffshare.garena.com",
           "intl.garena.com",
           "pagostore.garena.com",
           "www.garena.mx",
