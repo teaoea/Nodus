@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-10 02:18 UTC",
+  "date": "2026-12-11 05:12 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-10 02:18 UTC",
-    "next_index": 285,
+    "checked_at": "2026-12-11 05:12 UTC",
+    "next_index": 309,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -175737,55 +175737,50 @@
         "ownership_evidence": []
       },
       "Geely/Geely.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Geely",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://global.geely.com/",
-          "https://en.wikipedia.org/wiki/Geely",
-          "https://www.geely.com/",
-          "https://www.geelyautogroup.com/en/",
-          "https://global.geely.com/en/models",
-          "https://en.wikipedia.org/wiki/Geely_Auto",
-          "https://www.geelymexico.com/",
-          "https://www.geely.com/en/models/ex5",
-          "https://www.geely.com.au/",
-          "https://www.geelyauto.eu/"
+          "https://kurdshopping.com/ku/iraq/motors/cars/geely",
+          "https://kurdshopping.com/ku/erbil/motors/cars/geely",
+          "https://kurdshopping.com/en/detail/erbil/motors/cars/geely/emgrand/Geely-Emgrand-2027/1852906",
+          "https://kurdshopping.com/ku/detail/%D9%87%D9%87%E2%80%8C%D9%88%D9%84%DB%8E%D8%B1/motors/cars/Geely/Azkarra/Geely-Azkarra-2025/1840657",
+          "https://kurdshopping.com/en/detail/erbil/motors/cars/Geely/GX3/Geely-GX3-2025/1836803",
+          "https://kurdshopping.com/ku/detail/erbil/motors/cars/geely/sl/Geely-SL-2015/1846095",
+          "https://kurdshopping.com/blogs/2025/04/20/%D8%A6%DB%86%D8%AA%DB%86%D9%85%D8%A8%DB%8E%D9%84%DB%8C-geely/",
+          "https://kurdshopping.com/ku/iraq/motors/cars/geely/emgrand",
+          "https://kurdshopping.com/en/detail/erbil/motors/cars/Geely/Okavango/Geely-Okavango-2025/1828194",
+          "https://kurdshopping.com/ku/iraq/motors/cars/geely+galaxy+m9+210km+iraq+price+list"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "global.geely.com",
-          "www.geely.com",
-          "www.geely.com.au",
-          "www.geelyauto.eu",
-          "www.geelyautogroup.com",
-          "www.geelymexico.com"
+          "kurdshopping.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Gemini/Gemini.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Gemini",
         "status": "checked",
         "sources": [
           "https://gemini.google.com/",
-          "https://gemini.google.com/app?hl=en-GB",
-          "https://www.gemini.com/",
           "https://gemini.google/us/about/?hl=en",
           "https://deepmind.google/models/gemini/",
-          "https://gemini.google/subscriptions/",
-          "https://notebook.google.com/",
-          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-          "https://www.gemini.com/exchange",
-          "https://gemini.google.com/?hl=fr"
+          "https://gemini.google/assistant/",
+          "https://gemini.google.com/app/download",
+          "https://www.gemini.com/",
+          "https://support.google.com/gemini/answer/13278668?hl=en",
+          "https://en.wikipedia.org/wiki/Google_Gemini",
+          "https://gemini.google.com/advanced",
+          "https://notebook.google/"
         ],
         "candidates": [
-          "blog.google",
           "deepmind.google",
+          "en.wikipedia.org",
           "gemini.google",
           "gemini.google.com",
-          "notebook.google.com",
+          "notebook.google",
+          "support.google.com",
           "www.gemini.com"
         ],
         "accepted": [],
@@ -175795,44 +175790,43 @@
         ]
       },
       "Gettyimages/Gettyimages.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Gettyimages",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.gettyimages.com/",
+          "https://www.gettyimages.com/sign-in",
+          "https://www.gettyimages.in/",
           "https://www.gettyimages.co.uk/photos/getty-images",
-          "https://www.gettyimages.com/photos/free",
           "https://www.gettyimages.com.br/",
-          "https://www.gettyimages.de/",
           "https://www.gettyimages.fr/",
-          "https://www.gettyimages.es/"
+          "https://www.gettyimages.co.uk/editorial-images"
         ],
         "candidates": [
           "www.gettyimages.co.uk",
           "www.gettyimages.com",
           "www.gettyimages.com.br",
-          "www.gettyimages.de",
-          "www.gettyimages.es",
-          "www.gettyimages.fr"
+          "www.gettyimages.fr",
+          "www.gettyimages.in"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Gigabyte/Gigabyte.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Gigabyte",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.gigabyte.com/",
           "https://www.gigabyte.com/Motherboard",
-          "https://www.aorus.com/",
           "https://www.aorus.com/us/motherboards",
           "https://services.gigabyte.com/product/en-us/",
+          "https://www.aorus.com/",
           "https://en.wikipedia.org/wiki/Gigabyte",
-          "https://esupport.gigabyte.com/",
           "https://www.amazon.com/stores/Gigabyte/page/854232BB-540A-4979-BE5B-6F3F3A530F1E/",
+          "https://esupport.gigabyte.com/",
           "https://en.wikipedia.org/wiki/Gigabyte_Technology",
-          "https://www.gigabyte.com/Support/Consumer/Download"
+          "https://services.gigabyte.com/consumer/en-us"
         ],
         "candidates": [
           "amazon.com",
@@ -175847,56 +175841,53 @@
         "ownership_evidence": []
       },
       "GitBook/GitBook.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GitBook",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.linkedin.com/in/scott-payne-b94516152",
-          "https://www.linkedin.com/in/scott-payne-78ab1191",
-          "https://ca.linkedin.com/in/scott-payne-5398009b",
-          "https://ca.linkedin.com/in/scott-payne-3235936b",
-          "https://uk.linkedin.com/in/scott-payne-mciob-192086106",
-          "https://au.linkedin.com/in/scott-payne-3bb7b8139",
-          "https://uk.linkedin.com/in/scott-payne-0519a68",
-          "https://www.linkedin.com/in/scott-payne",
-          "https://www.linkedin.com/in/scott-payne-42883667",
-          "https://www.linkedin.com/pub/dir/Scott/Payne/us-0-United-States/"
+          "https://www.gitbook.com/",
+          "https://docs.gitbook.com/",
+          "https://www.gitbook.com/solutions/public-docs",
+          "https://github.com/GitbookIO/gitbook",
+          "https://github.com/gitbookio",
+          "https://security.gitbook.com/",
+          "https://www.gitbook.com/pricing",
+          "https://gitbook.com/docs/getting-started/quickstart",
+          "https://www.gitbook.com/about",
+          "https://www.gitbook.com/switch"
         ],
         "candidates": [
-          "au.linkedin.com",
-          "ca.linkedin.com",
-          "uk.linkedin.com",
-          "www.linkedin.com"
+          "docs.gitbook.com",
+          "gitbook.com",
+          "github.com",
+          "security.gitbook.com",
+          "www.gitbook.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GitHub/GitHub.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GitHub",
         "status": "checked",
         "sources": [
-          "https://education.github.com/",
-          "https://git-scm.com/install/windows",
-          "https://git-scm.com/install/",
-          "https://github.co.jp/",
-          "https://cli.github.com/",
+          "https://github.com/",
+          "https://github.com/login",
+          "https://x.com/github",
+          "https://github.com/github",
+          "https://github.com/search",
+          "https://github.com/signup?source=login",
+          "https://githubnext.com/",
           "https://en.wikipedia.org/wiki/GitHub",
-          "https://www.githubstatus.com/",
-          "https://kinsta.com/blog/what-is-github/",
-          "https://www.geeksforgeeks.org/git/what-is-github/",
-          "https://www.github.careers/"
+          "https://github.com/git-guides",
+          "https://gist.github.com/"
         ],
         "candidates": [
-          "cli.github.com",
-          "education.github.com",
           "en.wikipedia.org",
-          "git-scm.com",
-          "github.co.jp",
-          "kinsta.com",
-          "www.geeksforgeeks.org",
-          "www.github.careers",
-          "www.githubstatus.com"
+          "gist.github.com",
+          "github.com",
+          "githubnext.com",
+          "x.com"
         ],
         "accepted": [],
         "ownership_evidence": [
@@ -175905,29 +175896,23 @@
         ]
       },
       "GitLab/GitLab.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GitLab",
         "status": "checked",
         "sources": [
           "https://gitlab.com/users/sign_in",
-          "https://gitlab.com/gitlab-org/gitlab",
           "https://dev.gitlab.org/users/sign_in",
+          "https://gitlab.com/__",
           "https://about.gitlab.com/",
           "https://en.wikipedia.org/wiki/GitLab",
-          "https://about.gitlab.com/jobs/all-jobs/",
-          "https://docs.gitlab.com/",
-          "https://dev.gitlab.org/gitlab",
-          "https://docs.gitlab.com/releases/",
-          "https://support.gitlab.com/hc/en-us"
+          "https://about.gitlab.com/install/",
+          "https://dev.gitlab.org/gitlab"
         ],
         "candidates": [
           "about.gitlab.com",
           "dev.gitlab.org",
-          "docs.gitlab.com",
           "en.wikipedia.org",
-          "gitlab.com",
-          "gitlab.org",
-          "support.gitlab.com"
+          "gitlab.com"
         ],
         "accepted": [],
         "ownership_evidence": [
@@ -175936,179 +175921,179 @@
         ]
       },
       "Gitee/Gitee.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Gitee",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://gitee.com/",
           "https://gitee.com/indexpage",
-          "https://so.gitee.com/",
           "https://en.wikipedia.org/wiki/Gitee",
-          "https://so.gitee.com/?q=gitee",
-          "https://api.gitee.com/enterprises/code",
-          "https://gitee.cn/",
-          "https://mirrors.gitee.com/",
-          "https://gitee.com/login",
-          "https://www.zhihu.com/question/620519503"
+          "https://so.gitee.com/",
+          "https://github.com/Gitee-app/gitee",
+          "https://gitee.eu/",
+          "https://github.com/Gitee-app/",
+          "https://help.gitee.com/",
+          "https://api.gitee.com/enterprises/code"
         ],
         "candidates": [
           "api.gitee.com",
           "en.wikipedia.org",
-          "gitee.cn",
           "gitee.com",
-          "mirrors.gitee.com",
+          "gitee.eu",
+          "github.com",
+          "help.gitee.com",
           "oschina.net",
-          "pub.dev",
-          "so.gitee.com",
-          "www.zhihu.com"
+          "so.gitee.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Global/Global.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Global",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://globle-game.com/",
-          "https://www.globalindustrial.com/",
           "https://globle.wordleday.org/",
-          "https://www.globalfurnituregroup.com/",
-          "https://www.globaltieskzoo.org/",
-          "https://www.globalcu.org/accounts/online-mobile-banking/",
-          "https://www.globalplayer.com/",
-          "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry",
           "https://global.com/",
-          "https://www.global.com.au/"
+          "https://www.merriam-webster.com/dictionary/global",
+          "https://www.globalindustrial.com/",
+          "https://www.globalplayer.com/",
+          "https://globalnews.ca/",
+          "https://dictionary.cambridge.org/dictionary/english/global",
+          "https://dictionary.cambridge.org/us/dictionary/english/global",
+          "https://wordle.global/en/globle"
         ],
         "candidates": [
+          "dictionary.cambridge.org",
           "global.com",
+          "globalnews.ca",
           "globle-game.com",
           "globle.wordleday.org",
-          "www.cbp.gov",
-          "www.global.com.au",
-          "www.globalcu.org",
-          "www.globalfurnituregroup.com",
+          "wordle.global",
           "www.globalindustrial.com",
           "www.globalplayer.com",
-          "www.globaltieskzoo.org"
+          "www.merriam-webster.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GlobalMedia/GlobalMedia.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GlobalMedia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.reddit.com/r/Copilot/",
-          "https://www.reddit.com/r/CopilotPro/",
-          "https://www.reddit.com/r/LinusTechTips/comments/1ampsre/woke_up_to_copilot_being_both_on_my_taskbar_and/",
-          "https://www.reddit.com/r/microsoft/comments/187kpuv/is_microsoft_copilot_safe/",
-          "https://www.reddit.com/r/copilotmoney/comments/180zmwe/probably_leaving_copilot_for_alternatives_has/",
-          "https://www.reddit.com/r/microsoft_365_copilot/",
-          "https://www.reddit.com/r/copilotstudio/hot/",
-          "https://www.reddit.com/r/singularity/comments/1cxaqai/microsofts_new_copilot_ai_agents_act_like_virtual/",
-          "https://www.reddit.com/r/GithubCopilot/",
-          "https://www.reddit.com/r/microsoft_365_copilot/comments/1bee8b0/so_copilot_what_exactly_is_it/"
+          "https://globalmedia-usa.com/",
+          "https://globalmediagroup.com/",
+          "https://tickets.globalmedia-usa.com/",
+          "https://www.globalmedia.mx/",
+          "https://www.globalemedia.net/",
+          "https://www.globalmediarcp.com/",
+          "https://www.usagm.gov/",
+          "https://global.com/",
+          "https://www.globalmed.com/",
+          "https://en.wikipedia.org/wiki/Global_Media_%26_Entertainment"
         ],
         "candidates": [
-          "copilot.com",
-          "www.reddit.com"
+          "en.wikipedia.org",
+          "global.com",
+          "globalmedia-usa.com",
+          "globalmediagroup.com",
+          "tickets.globalmedia-usa.com",
+          "www.globalemedia.net",
+          "www.globalmed.com",
+          "www.globalmedia.mx",
+          "www.globalmediarcp.com",
+          "www.usagm.gov"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GlobalScholar/GlobalScholar.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GlobalScholar",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.walmart.com/",
-          "https://www.reddit.com/r/walmart/comments/195c9z8/walmart_plus_problem/",
-          "https://www.reddit.com/r/walmart/comments/17dsyrh/blackout_dates/",
-          "https://www.reddit.com/r/Affirm/comments/1dr20wa/walmart_groceries/",
-          "https://www.reddit.com/r/walmart/comments/1aqmaar/walmart_is_cutting_everyones_hours_how_long_will/",
-          "https://www.reddit.com/r/walmart/comments/18raiqv/remove_walmart_cash_offer/",
-          "https://www.reddit.com/r/walmart/comments/19evsj5/email_address_fraudulently_used_to_create_walmart/",
-          "https://www.reddit.com/r/walmart/comments/16zz828/walmart_wifi_now_swimupstream/",
-          "https://www.reddit.com/r/walmart_RX/",
-          "https://www.reddit.com/r/walmart/comments/1bz1ifz/is_working_at_walmart_worth_it/"
+          "https://en.wikipedia.org/wiki/2026_ACC_Championship_Game",
+          "https://en.wikipedia.org/wiki/ACC_Championship_Game",
+          "https://theacc.com/news/2026/12/5/football-2026-acc-championship-game-notes.aspx",
+          "https://www.espn.com/college-football/game/_/gameId/401858318/wake-forest-miami",
+          "https://www.cbssports.com/college-football/news/miami-wake-forest-live-updates-score-acc-championship-game-2026/live/",
+          "https://accsports.com/news/acc-championship-game-2026-miami-wake-forest-live-updates/",
+          "https://theacc.com/news/2026/11/9/acc-announces-2026-football-championship-game-will-be-final-annual-game.aspx"
         ],
         "candidates": [
-          "those.company",
-          "walmart.com",
-          "www.reddit.com",
-          "www.walmart.com"
+          "accsports.com",
+          "en.wikipedia.org",
+          "theacc.com",
+          "www.cbssports.com",
+          "www.espn.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GlobalSign/GlobalSign.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GlobalSign",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.globalsign.com/en",
           "https://www.globalsign.com/en/document-signing",
           "https://support.globalsign.com/account-finance/account-management/account-login-account-management",
-          "https://support.globalsign.com/ca-certificates/globalsign-root-certificates",
           "https://shop.globalsign.com/en",
           "https://en.wikipedia.org/wiki/GlobalSign",
+          "https://support.globalsign.com/ca-certificates/globalsign-root-certificates",
           "https://shop.globalsign.com/en/ssl",
-          "https://gcc.globalsign.com/au/signon/gacp/usernamePasswordLogin.do",
           "https://atlas.globalsign.com/login",
+          "https://www.internetx.com/en/globalsign/",
           "https://www.globalsign.com/en/company"
         ],
         "candidates": [
           "atlas.globalsign.com",
           "en.wikipedia.org",
-          "gcc.globalsign.com",
           "shop.globalsign.com",
           "support.globalsign.com",
-          "www.globalsign.com"
+          "www.globalsign.com",
+          "www.internetx.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Gog/Gog.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Gog",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.gog.com/",
           "https://www.gog.com/galaxy",
           "https://www.google.com/",
-          "https://en.wikipedia.org/wiki/GOG.com",
           "https://login.gog.com/login",
-          "https://gog.games/library/",
-          "https://apps.microsoft.com/detail/xpffxw40w60kcf",
-          "https://login.gog.com/auth?layout=default",
-          "https://store-static-modular.gog-statics.com/about_gog",
-          "https://www.youtube.com/@GOG"
+          "https://en.wikipedia.org/wiki/GOG.com",
+          "https://www.gog.com/en/games",
+          "https://www.gog.com/en/about_gog",
+          "https://www.gog.com/en/promo/welcome_offer",
+          "https://www.gog.com/games&",
+          "https://apps.microsoft.com/detail/xpffxw40w60kcf"
         ],
         "candidates": [
           "apps.microsoft.com",
           "en.wikipedia.org",
           "gog.com",
-          "gog.games",
           "login.gog.com",
-          "store-static-modular.gog-statics.com",
           "www.gog.com",
-          "www.google.com",
-          "www.youtube.com"
+          "www.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Google/Google.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Google",
         "status": "checked",
         "sources": [
           "https://www.google.com/",
           "https://search.google/",
-          "https://en.wikipedia.org/wiki/Google",
+          "https://en.m.wikipedia.org/wiki/Google",
           "https://about.google/company-info/",
           "https://about.google/",
           "https://ai.google/",
@@ -176122,7 +176107,7 @@
           "accounts.google.com",
           "ai.google",
           "blog.google",
-          "en.wikipedia.org",
+          "en.m.wikipedia.org",
           "google.com",
           "search.google",
           "www.google.com",
@@ -176138,94 +176123,87 @@
         ]
       },
       "GoogleDrive/GoogleDrive.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GoogleDrive",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://accounts.google.com/InteractiveLogin?emr=1&ltmpl=homepage&service=writely",
+          "https://www.drive.google.com/",
+          "https://drive.google.com/?hl=pt-BR",
           "https://workspace.google.com/products/drive/",
-          "https://www.google.com/intx/en/drive/download/",
-          "https://www.google.com/accounts/Login",
+          "https://www.about.google/drive/download/",
           "https://support.google.com/drive/answer/10838124?hl=en",
           "https://en.wikipedia.org/wiki/Google_Drive",
-          "https://support.google.com/a/users/answer/13022292?hl=en",
-          "https://myaccount.google.com/",
-          "https://www.about.google/drive/",
-          "https://ipv4.google.com/intl/es-419/drive/download/"
+          "https://drive.google.com/drive/my-drive?hl=id"
         ],
         "candidates": [
-          "accounts.google.com",
+          "drive.google.com",
           "en.wikipedia.org",
-          "googledrive.dmg",
-          "googledrivesetup.exe",
-          "ipv4.google.com",
-          "myaccount.google.com",
           "support.google.com",
           "workspace.google.com",
           "www.about.google",
-          "www.google.com"
+          "www.drive.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GoogleEarth/GoogleEarth.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GoogleEarth",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://earth.google.com/web",
           "https://earth.google.com/web/home",
           "https://www.google.com/earth/about/versions/",
-          "https://www.google.com/intl/en/earth/versions/",
+          "https://www.google.com/earth/about/versions/download-thank-you/",
           "https://earth.google.es/",
           "https://maps.google.co.uk/intl/en-GB/earth/download/gep/agree.html",
-          "https://earth.google.com/intl/en-US/",
-          "https://www.google.de/intl/de/earth/index.html",
-          "https://earth.google.it/",
-          "https://www.google.com.br/earth/index.html"
+          "https://www.google.de/intl/de/earth/index.html"
         ],
         "candidates": [
           "earth.google.com",
           "earth.google.es",
-          "earth.google.it",
           "maps.google.co.uk",
           "www.google.com",
-          "www.google.com.br",
           "www.google.de"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GoogleFCM/GoogleFCM.yaml": {
-        "checked_at": "2026-11-22 18:58 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GoogleFCM",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.facebook.com/",
-          "https://www.facebook.com/login.php/",
-          "https://secure.facebook.com/login/",
-          "https://upload.facebook.com/login/identify/",
-          "https://l.facebook.com/r.php/?display=page",
-          "https://upload.facebook.com/login/",
-          "https://l.facebook.com/facebook/",
-          "https://en.wikipedia.org/wiki/Facebook",
-          "https://m.me/www.facebook.com",
-          "https://www.meta.com/en-gb/facebook-app/"
+          "https://www.songkick.com/artists/2083334-ed-sheeran/calendar",
+          "https://subtracttour.com/tour/",
+          "https://northamerica.edsheeran.com/",
+          "https://www.edsheeran.com/",
+          "https://www.bandsintown.com/a/190899-ed-sheeran",
+          "https://ticketwhiz.com/blog/ed-sheeran-loop-tour",
+          "https://www.livenation.com/artist/K8vZ917CAQV/ed-sheeran-events",
+          "https://www.lumenfield.com/events/ed-sheeran-2026",
+          "https://www.ticketmaster.com/ed-sheeran-loop-tour-seattle-washington-08-01-2026/event/0F00632EA04F19DF",
+          "https://www.usatoday.com/story/graphics/2026/09/16/map-ed-sheeran-tour-concerts-cities-macklemore/91791208007/"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "l.facebook.com",
-          "m.me",
-          "secure.facebook.com",
-          "upload.facebook.com",
-          "www.facebook.com",
-          "www.meta.com"
+          "livenation.com",
+          "lumenfield.com",
+          "northamerica.edsheeran.com",
+          "subtracttour.com",
+          "ticketwhiz.com",
+          "www.bandsintown.com",
+          "www.edsheeran.com",
+          "www.livenation.com",
+          "www.lumenfield.com",
+          "www.songkick.com",
+          "www.ticketmaster.com",
+          "www.usatoday.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GoogleSearch/GoogleSearch.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GoogleSearch",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -176234,7 +176212,8 @@
           "https://search.google/",
           "https://accounts.google.com/InteractiveLogin?service=safesearchlock",
           "https://ogs.google.com/widget/empty",
-          "https://search.google.com/search-console/about"
+          "https://search.google.com/search-console/about",
+          "https://search.google/intl/en-IN/"
         ],
         "candidates": [
           "accounts.google.com",
@@ -176249,28 +176228,27 @@
         "ownership_evidence": []
       },
       "GoogleVoice/GoogleVoice.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GoogleVoice",
         "status": "checked",
         "sources": [
           "https://voice.google.com/",
           "https://voice.google.com/regain",
           "https://support.google.com/voice/answer/1065750?hl=en&co=GENIE.platform%3DDesktop",
-          "https://support.google.com/voice/answer/115061?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/voice/answer/1065750?hl=en-GB&co=GENIE.Platform%3DDesktop",
           "https://workspace.google.com/intl/en_ie/products/voice/",
           "https://en.wikipedia.org/wiki/Google_Voice",
-          "https://support.google.com/voice/answer/115061?hl=en&co=GENIE.Platform=Android",
-          "https://support.google.com/voice/?hl=en",
+          "https://support.google.com/voice/answer/115061?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://support.google.com/voice/answer/115061?hl=en&co=GENIE.Platform%3DAndroid",
           "https://play.google.com/store/apps/details?id=com.google.android.apps.googlevoice&hl=en-US",
-          "https://www.wikihow.com/Get-a-Google-Voice-Phone-Number"
+          "https://workspace.google.com/intl/es-419/products/voice/"
         ],
         "candidates": [
           "en.wikipedia.org",
           "play.google.com",
           "support.google.com",
           "voice.google.com",
-          "workspace.google.com",
-          "www.wikihow.com"
+          "workspace.google.com"
         ],
         "accepted": [
           "voice.google.com"
@@ -176280,29 +176258,36 @@
         ]
       },
       "GovCN/GovCN.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GovCN",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://fortnitetracker.com/",
-          "https://fortnitetracker.com/events/epicgames_S42_FNCSSoloFastTracks_OCE",
-          "https://fortnitetracker.com/events?region=OCE",
-          "https://fortnitetracker.com/epic-pr-leaderboard",
-          "https://fortnitetracker.com/events/earnings?platform=pc&region=global",
-          "https://fortnitetracker.com/shop",
-          "https://fortnitetracker.com/events?region=EU",
-          "https://fortnitetracker.com/events/powerrankings?platform=pc&region=BR",
-          "https://fortnitetracker.com/leaderboards/all/Top1?platform=all&mode=all",
-          "https://fortnitetracker.com/leaderboards/_platform/Matches"
+          "https://operations.nfl.com/rules-officiating/nfl-football-basics/football-terms",
+          "https://media.nfl.com/content/dam/communications/Official%20Playing%20Rules/2025%20Official%20Playing%20Rules.pdf",
+          "https://static.www.nfl.com/image/upload/league/zx8d2rasyewxuusbhzae.pdf",
+          "https://www.nfl.com/games/cardinals-at-chiefs-2026-reg-11",
+          "https://www.nfl.com/international",
+          "https://fantasy-www.nfl.com/news/nfl-picks-week-8-2026-nfl-season",
+          "https://nextgenstats.nfl.com/",
+          "https://media.nfl.com/",
+          "https://static.www.nfl.com/league/apps/league-site/media-guides/2024/2024-Record-and-Fact-Book.pdf",
+          "https://support.nfl.com/hc/en-us/articles/35869805341204-NFL-Operations"
         ],
         "candidates": [
-          "fortnitetracker.com"
+          "fantasy-www.nfl.com",
+          "media.nfl.com",
+          "nextgenstats.nfl.com",
+          "nfl.com",
+          "operations.nfl.com",
+          "static.www.nfl.com",
+          "support.nfl.com",
+          "www.nfl.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Gucci/Gucci.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "Gucci",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -176310,101 +176295,101 @@
           "https://www.gucci.com/",
           "https://en.wikipedia.org/wiki/Guccio_Gucci",
           "https://www.nordstrom.com/brands/gucci--3506",
-          "https://www.youtube.com/gucciofficial/featured",
+          "https://www.macys.com/shop/brands/gucci?id=337791",
+          "https://www.saksfifthavenue.com/brand/gucci",
           "https://www.nordstrom.com/browse/sale?filterByBrand=gucci",
-          "https://palazzogucci.gucci.com/",
-          "https://100.gucci.com/",
-          "https://www.britannica.com/topic/Gucci",
-          "https://www.gucci.cn/zh/"
+          "https://simple.wikipedia.org/wiki/Gucci",
+          "https://www.amazon.com/Gucci/s?k=Gucci",
+          "https://www.britannica.com/topic/Gucci"
         ],
         "candidates": [
-          "100.gucci.com",
+          "amazon.com",
           "en.wikipedia.org",
           "nordstrom.com",
-          "palazzogucci.gucci.com",
+          "simple.wikipedia.org",
+          "www.amazon.com",
           "www.britannica.com",
-          "www.gucci.cn",
           "www.gucci.com",
+          "www.macys.com",
           "www.nordstrom.com",
-          "www.youtube.com"
+          "www.saksfifthavenue.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "GuiGuDongLi/GuiGuDongLi.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "GuiGuDongLi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://service.elsevier.com/app/answers/detail/a_id/8068/supporthub/evolve/role/student/",
-          "https://service.elsevier.com/app/answers/detail/a_id/8093/supporthub/evolve/role/student/",
-          "https://www.eevolveusa.com/",
-          "https://www.eevolveusa.com/contact/",
-          "https://evolvr.com/",
-          "https://service.elsevier.com/app/answers/detail/a_id/8201/supporthub/evolve/role/student/",
-          "https://service.elsevier.com/app/overview/evolve/supporthub/evolve/",
-          "https://service.elsevier.com/app/answers/detail/a_id/12942/supporthub/evolve/",
-          "https://service.elsevier.com/app/answers/detail/a_id/29200/supporthub/evolve/",
-          "https://service.elsevier.com/app/answers/detail/a_id/12279/supporthub/evolve/"
+          "https://www.mountsinai.org/",
+          "https://www.mountsinai.org/locations/mount-sinai/about/community",
+          "https://mychart.mountsinai.org/MyChart/Authentication/Login",
+          "https://profiles.mountsinai.org/sanders-oh",
+          "https://parenting.mountsinai.org/",
+          "https://profiles.mountsinai.org/chanland-chan-roonprapunt",
+          "https://conciergecareny.mountsinai.org/",
+          "https://mshmsvpn-vendor.mountsinai.org/",
+          "https://careers.mountsinai.org/",
+          "https://mychart.mountsinai.org/mychart/billing/guestpay"
         ],
         "candidates": [
-          "evolvr.com",
-          "page.login",
-          "service.elsevier.com",
-          "www.eevolveusa.com"
+          "careers.mountsinai.org",
+          "conciergecareny.mountsinai.org",
+          "mshmsvpn-vendor.mountsinai.org",
+          "mychart.mountsinai.org",
+          "parenting.mountsinai.org",
+          "profiles.mountsinai.org",
+          "www.mountsinai.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HBO/HBO.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "HBO",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.hbomax.com/",
-          "https://www.hbomax.com/login",
           "https://www.hbo.com/",
           "https://play.hbomax.com/",
           "https://www.hbo.com/%23",
-          "https://webos.play-hbo.max.com/",
+          "https://www.hbomax.com/auth/login",
           "https://en.wikipedia.org/wiki/HBO",
-          "https://auth.hbomax.com/product",
-          "https://help.hbomax.com/US/Answer/Detail/000002547",
-          "https://x1.play.max.com/"
+          "https://webos.play-hbo.max.com/",
+          "https://auth.hbomax.com/login",
+          "https://www.hbo.com/schedule",
+          "https://www.hbomax.com/auth/login?flow=login"
         ],
         "candidates": [
           "auth.hbomax.com",
           "en.wikipedia.org",
-          "help.hbomax.com",
           "play.hbomax.com",
           "webos.play-hbo.max.com",
           "www.hbo.com",
-          "www.hbomax.com",
-          "x1.play.max.com"
+          "www.hbomax.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HBOAsia/HBOAsia.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-11 05:12 UTC",
         "name": "HBOAsia",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.delta.com/",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1663978-delta-ticketed-but-operated-korean-air-icn-atl-checkin-counter.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2181686-delta-flight-meal-food-service-definitive-thread-2025-edition-38.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1926092-arpt-status-updated-flight-receipt.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2149094-endeavor-air-delta-connection-carry-question.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/1533815-8xxx-flight-numbers-list.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2181686-delta-flight-meal-food-service-definitive-thread-2025-edition-32.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2072256-e-credits-multiple-passengers-same-ticket.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2073015-problems-buying-delta-tickets-miles-cash.html",
-          "https://www.flyertalk.com/forum/delta-air-lines-skymiles/2113018-no-options-flight-change.html"
+          "https://www.linkedin.com/in/jack-manthorp-7388a2123",
+          "https://www.linkedin.com/in/anthony-pastrana",
+          "https://www.linkedin.com/in/jonathan-schechter-a885a4167",
+          "https://www.linkedin.com/in/yushi-hattori",
+          "https://www.linkedin.com/in/mahmoud-abdelsalam-57589429",
+          "https://www.linkedin.com/in/sonalichandra97",
+          "https://www.linkedin.com/in/mariourena",
+          "https://www.linkedin.com/in/byumho-jang-b24a9887",
+          "https://www.linkedin.com/in/mike-tuer-98329b59",
+          "https://www.linkedin.com/in/dheemanth-s-majji"
         ],
         "candidates": [
-          "delta.com",
-          "www.delta.com",
-          "www.flyertalk.com"
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
