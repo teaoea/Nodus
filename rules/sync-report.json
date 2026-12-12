@@ -1,7 +1,7 @@
 {
   "upstream": "https://github.com/blackmatrix7/ios_rule_script",
   "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
-  "date": "2026-12-11 05:12 UTC",
+  "date": "2026-12-12 05:00 UTC",
   "collections": {
     "rule/Clash/115/115.yaml": {
       "input": 10,
@@ -149018,8 +149018,8 @@
   ],
   "discovery": {
     "engine": "Bing public RSS",
-    "checked_at": "2026-12-11 05:12 UTC",
-    "next_index": 309,
+    "checked_at": "2026-12-12 05:00 UTC",
+    "next_index": 333,
     "attempted": 24,
     "total_collections": 689,
     "verified_additions": {
@@ -176395,144 +176395,139 @@
         "ownership_evidence": []
       },
       "HBOHK/HBOHK.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HBOHK",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.mundodeportivo.com/horarios/futbol/20261019/1004240759/horario-canal-donde-ver-tv-psg-barcelona-uefa-youth-league.html",
-          "https://www.mundodeportivo.com/futbol/fc-barcelona/20250703/1002494013/asi-barca-fair-play-financiero-ojos-laliga.html",
-          "https://www.mundodeportivo.com/futbol/sala",
-          "https://www.mundodeportivo.com/horarios/futbol/20261003/1004233877/horario-canal-ver-tv-barca-real-madrid-femenino-liga-f.html",
-          "https://www.mundodeportivo.com/futbol/fc-barcelona/p1306",
-          "https://www.mundodeportivo.com/us/futbol/fc-barcelona",
-          "https://www.mundodeportivo.com/horarios/futbol/20260814/1004216092/horario-canal-ver-tv-basilea-fc-barcelona-pretemporada.html",
-          "https://www.mundodeportivo.com/futbol/celta-vigo",
-          "https://www.mundodeportivo.com/temas/leo-messi",
-          "https://www.mundodeportivo.com/futbol/deportivo-coruna"
+          "https://mail.google.com/mail",
+          "https://accounts.google.com/InteractiveLogin?emr=1&ltmpl=default&nojavascript=1&rm=false&service=mail&ss=1",
+          "https://accounts.google.com/",
+          "https://workspace.google.com/products/gmail/",
+          "https://support.google.com/mail/?hl=en",
+          "https://workspace.google.com/gmail/",
+          "https://support.google.com/mail/answer/8494?hl=en&co=genie.platform=desktop"
         ],
         "candidates": [
-          "www.mundodeportivo.com"
+          "accounts.google.com",
+          "mail.google.com",
+          "support.google.com",
+          "workspace.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HBOUSA/HBOUSA.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HBOUSA",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.allrecipes.com/recipe/240784/easy-coleslaw-dressing/",
-          "https://www.spendwithpennies.com/coleslaw-dressing/",
-          "https://www.southernliving.com/recipes/coleslaw-dressing",
-          "https://kristineskitchenblog.com/coleslaw-dressing/",
-          "https://www.tasteofhome.com/recipes/coleslaw-dressing/",
-          "https://www.allrecipes.com/recipe/223568/meemaws-5-star-coleslaw-dressing/",
-          "https://www.askchefdennis.com/coleslaw-dressing/",
-          "https://www.loveandlemons.com/coleslaw-dressing/",
-          "https://cooking.nytimes.com/recipes/1025651-coleslaw-dressing",
-          "https://www.seriouseats.com/creamy-cole-slaw"
+          "https://www.roblox.com/",
+          "https://devforum.roblox.com/t/topbarplus-v350-construct-topbar-icons-with-ease-customise-them-with-themes-dropdowns-captions-labels-and-more/1017485",
+          "https://devforum.roblox.com/t/forgegui-ai-roblox-scripting-tool-feature/4734535",
+          "https://devforum.roblox.com/signup",
+          "https://devforum.roblox.com/c/updates/45",
+          "https://devforum.roblox.com/t/an-update-on-using-third-party-emulators/3867040",
+          "https://devforum.roblox.com/t/let-there-be-unified-light-unified-lighting-is-fully-live/3401512",
+          "https://devforum.roblox.com/t/introducing-roblox-plus/4567894",
+          "https://devforum.roblox.com/t/strengthening-our-safety-policies-and-tools/3882864",
+          "https://devforum.roblox.com/t/roblox-vng-and-everything-you-need-to-know/3931253"
         ],
         "candidates": [
-          "cooking.nytimes.com",
-          "kristineskitchenblog.com",
-          "www.allrecipes.com",
-          "www.askchefdennis.com",
-          "www.loveandlemons.com",
-          "www.seriouseats.com",
-          "www.southernliving.com",
-          "www.spendwithpennies.com",
-          "www.tasteofhome.com"
+          "devforum.roblox.com",
+          "icon.new",
+          "www.roblox.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HKBN/HKBN.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HKBN",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://translate.google.com/details?hl=ar&sl=en&tl=ar&op=translate",
-          "https://translate.google.com/?hl=sv&langpair=sv%7Cen",
-          "https://translate.google.com/intl/lv/about/",
-          "https://translate.google.com/intl/sk/about/",
-          "https://translate.google.com/intl/lt/about/",
-          "https://translate.google.com/intl/en-GB/about/",
-          "https://translate.google.com/intl/xh/about/",
-          "https://translate.google.com/intl/el/about/",
-          "https://translate.google.com/intl/ro/about/",
-          "https://translate.google.com/intl/az/about/"
+          "https://www.agoda.com/info/contact.html",
+          "https://www.agoda.com/id-id/info/contact.html",
+          "https://www.agoda.com/vi-vn/info/contact.html",
+          "https://www.agoda.com/info/contact.html?site_id=1931968",
+          "https://www.agoda.com/about-agoda/a-truly-global-company/",
+          "https://partnerhub.agoda.com/contacting-us-for-support/",
+          "https://ycs.agoda.com/mldc/en-us/public/signup?propertyType=2",
+          "https://affiliates.support.agoda.com/kb/s/",
+          "https://www.agoda.com/info/privacy.html",
+          "https://partnerhub.agoda.com/wp-content/uploads/2021/07/property-collect-property-manual.pdf"
         ],
         "candidates": [
-          "translate.google.com"
+          "affiliates.support.agoda.com",
+          "agoda.com",
+          "partnerhub.agoda.com",
+          "www.agoda.com",
+          "ycs.agoda.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HKOpenTV/HKOpenTV.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HKOpenTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://appointment.questdiagnostics.com/",
-          "https://appointment.questdiagnostics.com/schedule-appointment/as-personal-information",
-          "https://appointment.questdiagnostics.com/mq-service/login-request?myquest-app-target=/as-home",
-          "https://appointment.questdiagnostics.com/find-location/as-location-finder",
-          "https://appointment.questdiagnostics.com/schedule-appointment/as-personal-information?reason=PQD",
-          "https://appointment.questdiagnostics.com/find-location?labcard=true"
+          "https://maps.google.com.br/",
+          "https://www.google.com/maps/search/?hl=pt-br",
+          "https://www.facebook.com/SuellenFernandezpsi/videos/novidade-com-muito-carinho-comunico-que-a-partir-do-m%C3%AAs-de-fevereiro-sigo-para-u/496758111968103/",
+          "https://www.vivareal.com.br/venda/sp/ribeirao-preto/bairros/sumarezinho/rua-espirito-santo/",
+          "https://www.vivareal.com.br/venda/sp/ribeirao-preto/bairros/vila-albertina/rua-espirito-santo/",
+          "https://www.apontador.com.br/guia_de_ruas/sp/ribeirao_preto/rua_espirito_santo.html",
+          "https://www.google.com/maps/search/Ribeir%C3%A3o+Preto,+Brazil"
         ],
         "candidates": [
-          "appointment.questdiagnostics.com"
+          "maps.google.com.br",
+          "www.apontador.com.br",
+          "www.facebook.com",
+          "www.google.com",
+          "www.vivareal.com.br"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HKedcity/HKedcity.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HKedcity",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.kroger.com/",
-          "https://www.kroger.com/savings/cl/coupons/",
-          "https://ir.kroger.com/news/default.aspx",
-          "https://ir.kroger.com/news/news-details/2026/Kroger-Customers-Can-Shop-for-Groceries-and-Prescriptions-in-a-Single-Order/default.aspx",
-          "https://api.kroger.com/v1/connect/consent?client_id=g-palans-fe159ca88ec8b45ea7ba2049ea8968417990318782392831867&client_name=G-Plans&redirect_uri=com.g-plans%3A%2F%2Fgrocery-list%2F&response_type=code&scope=cart.basic%3Awrite",
-          "https://developer.kroger.com/sso-redirect",
-          "https://mytime.kroger.com/",
-          "https://www.kroger.com/weeklyad",
-          "https://www.kroger.com/q/current%20ad%20this%20week",
-          "https://www.kroger.com/i/ways-to-shop/delivery/kroger-delivery"
+          "https://www.baseball-reference.com/register/player.fcgi?id=rodden000bro",
+          "https://www.baseball-reference.com/register/player.fcgi?id=sundst000jar",
+          "https://www.baseball-reference.com/players/r/roddebr01.shtml",
+          "https://www.baseball-reference.com/leagues/AL/2026-standard-batting.shtml",
+          "https://www.baseball-reference.com/teams/SEA/leaders_pitch.shtml",
+          "https://www.baseball-reference.com/teams/SEA/attend.shtml",
+          "https://www.baseball-reference.com/register/team.cgi?id=6a4b6931",
+          "https://www.baseball-reference.com/leagues/majors/2026-specialpos_2b-fielding.shtml",
+          "https://www.baseball-reference.com/teams/SEA/bat-all-star.shtml",
+          "https://www.baseball-reference.com/leagues/AL/2026-value-batting.shtml"
         ],
         "candidates": [
-          "api.kroger.com",
-          "developer.kroger.com",
-          "ir.kroger.com",
-          "mytime.kroger.com",
-          "www.kroger.com"
+          "baseball-reference.com",
+          "www.baseball-reference.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HP/HP.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HP",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.hp.com/us-en/home.html",
           "https://support.hp.com/us-en/drivers",
           "https://support.hp.com/",
-          "https://www.hp.com/us-en/shop",
-          "https://www.hpsmart.com/en",
+          "https://www.hp.com/us-en/hp-app/overview.html",
           "https://instantink.hpconnected.com/signin",
-          "https://register.hp.com/",
-          "https://en.wikipedia.org/wiki/Hewlett-Packard",
-          "https://en.wikipedia.org/wiki/HP_Inc.",
-          "https://www.hpsmart.com/gb/en"
+          "https://www.hpsmart.com/en",
+          "https://account.id.hp.com/"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "hp.com",
+          "account.id.hp.com",
           "instantink.hpconnected.com",
-          "register.hp.com",
           "support.hp.com",
           "www.hp.com",
           "www.hpsmart.com"
@@ -176541,122 +176536,99 @@
         "ownership_evidence": []
       },
       "HWTV/HWTV.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HWTV",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.accuweather.com/en/us/new-hartford/06057/hourly-weather-forecast/2208322",
-          "https://www.accuweather.com/en/us/new-hartford-center/06057/hourly-weather-forecast/2274150",
-          "https://www.wunderground.com/weather/us/ct/new-hartford",
-          "https://www.wunderground.com/hourly/us/ct/new-hartford-center/06057",
-          "https://weather.com/us/connecticut/city/new-hartford/hourbyhour",
-          "https://www.theweathernetwork.com/en/city/us/connecticut/new-hartford-center/current",
-          "https://forecast.weather.gov/MapClick.php?lat=41.76&lon=-72.67",
-          "https://www.weather.gov/06111",
-          "https://temperatures.com/weather/hartford",
-          "https://weather.com/us/connecticut/city/new-hartford/today"
+          "https://www.youtube.com/@HWTV-ds6jj/shorts",
+          "https://media.hw.com/",
+          "https://www.youtube.com/@HIMWLITV",
+          "https://media.hw.com/browse",
+          "https://www.hgtv.com/",
+          "https://www.twitch.tv/hwtv_",
+          "https://hollywoodtvnetwork.com/about-us/"
         ],
         "candidates": [
-          "forecast.weather.gov",
-          "temperatures.com",
-          "theweathernetwork.com",
-          "weather.com",
-          "www.accuweather.com",
-          "www.theweathernetwork.com",
-          "www.weather.gov",
-          "www.wunderground.com"
+          "hollywoodtvnetwork.com",
+          "media.hw.com",
+          "www.hgtv.com",
+          "www.twitch.tv",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HaiNanHangKong/HaiNanHangKong.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HaiNanHangKong",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://ramblinwreck.com/",
-          "https://ramblinwreck.com/sports/m-footbl",
-          "https://en.wikipedia.org/wiki/2026_Georgia_Tech_Yellow_Jackets_football_team",
-          "https://en.wikipedia.org/wiki/Georgia_Tech_Yellow_Jackets",
-          "https://www.si.com/college/georgiatech",
-          "https://www.espn.com/college-football/team/_/id/59/georgia-tech-yellow-jackets",
-          "https://www.cbssports.com/college-basketball/teams/gatech/georgia-tech-yellow-jackets/"
+          "https://myactivity.google.com/",
+          "https://myactivity.google.com/browser-not-supported?hl=en",
+          "https://myactivity.google.com/history/optout",
+          "https://myactivity.google.com/results-about-you?hl=es"
         ],
         "candidates": [
-          "en.wikipedia.org",
-          "ramblinwreck.com",
-          "www.cbssports.com",
-          "www.espn.com",
-          "www.si.com"
+          "activity.google.com",
+          "myactivity.google.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HamiVideo/HamiVideo.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HamiVideo",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://horizonship.com/ship-category/dry-cargo-ships-for-sale/landing-craft-for-sale/",
-          "https://www.oceanmarine.com/vessels/supply-boats/landing-craft",
-          "https://boats-from-usa.com/landing-craft",
-          "https://dailyboats.com/boats-for-sale/type-power/class-power-landingcraft/region-north-america/country-united-states-of-america/condition-used/",
-          "https://www.sunmachinery.com/landing_crafts_for_sale.html",
-          "https://www.pacificboatbrokers.com/used-boats-for-sale/landing-craft-for-sale.asp",
-          "https://commercial.apolloduck.com/boats-for-sale/commercial/landing-craft",
-          "https://dockstreetbrokers.com/vessels/category/landing-crafts",
-          "https://www.machinio.com/cat/landing-crafts-in-united-states",
-          "https://landingcrafts.net/"
+          "https://satta-king-fast.com/",
+          "https://www.satta-king.in/",
+          "https://sattakingy.in/",
+          "https://result-sattaking.com/",
+          "https://satta-king-fast.com/satta-king-online-result.php",
+          "https://sattakingk.com/"
         ],
         "candidates": [
-          "boats-from-usa.com",
-          "commercial.apolloduck.com",
-          "dailyboats.com",
-          "dockstreetbrokers.com",
-          "horizonship.com",
-          "landingcrafts.net",
-          "www.machinio.com",
-          "www.oceanmarine.com",
-          "www.pacificboatbrokers.com",
-          "www.sunmachinery.com"
+          "result-sattaking.com",
+          "satta-king-fast.com",
+          "sattakingk.com",
+          "sattakingy.in",
+          "www.satta-king.in"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HanYi/HanYi.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HanYi",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.speedtest.net/",
-          "https://fast.com/",
-          "https://www.speedtest.net/run",
-          "https://www.speedtest.org/",
-          "https://speed.cloudflare.com/",
-          "https://speed-test.io/",
-          "https://www.verizon.com/speedtest/",
-          "https://www.att.com/support/speedtest/",
-          "https://www.highspeedinternet.com/tools/speed-test",
-          "https://www.testmyspeed.com/"
+          "https://homeofstrings.com/how-to-set-timer-on-led-string-lights/",
+          "https://twinklestarshop.net/blogs/news/how-to-use-timer-battery-fairy-lights-troubleshooting",
+          "https://brightlighthub.com/how-to-set-timer-on-fairy-lights-remote/",
+          "https://m.youtube.com/watch?v=U4jjObhnZGE",
+          "https://lightenic.com/how-to-set-timer-on-fairy-lights-remote/",
+          "https://static.platform.michaels.com/cms/2c-prd/files/product/us/ashland-led-wire-string-light-remote-control.pdf",
+          "https://www.oillampman.com/how-to-set-timer-on-led-string-lights/",
+          "https://m.youtube.com/watch?v=iwBPG3gXpy8",
+          "https://www.qvc.com/footers/fth/pdf/H218911_Remote_Instructions.pdf",
+          "https://manuals.plus/qa/9900075483/how-do-i-set-the-6-hour-timer-on-my-bxroiu-battery-operated-led-string-lights-using-the-cr-2025-remote-control"
         ],
         "candidates": [
-          "fast.com",
-          "speed-test.io",
-          "speed.cloudflare.com",
-          "speedtest.org",
-          "testmyspeed.com",
-          "www.att.com",
-          "www.highspeedinternet.com",
-          "www.speedtest.net",
-          "www.speedtest.org",
-          "www.testmyspeed.com",
-          "www.verizon.com"
+          "brightlighthub.com",
+          "homeofstrings.com",
+          "lightenic.com",
+          "m.youtube.com",
+          "manuals.plus",
+          "static.platform.michaels.com",
+          "twinklestarshop.net",
+          "www.oillampman.com",
+          "www.qvc.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HashiCorp/HashiCorp.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HashiCorp",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -176665,42 +176637,44 @@
           "https://developer.hashicorp.com/terraform",
           "https://www.hashicorp.com/en/about",
           "https://www.ibm.com/products/hashicorp",
-          "https://developer.hashicorp.com/terraform/install",
+          "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+          "https://developer.hashicorp.com/certifications",
           "https://portal.cloud.hashicorp.com/",
-          "https://registry.terraform.io/namespaces/hashicorp",
-          "https://portal.cloud.hashicorp.com/sign-in",
-          "https://www.hashicorp.com/en/products/vault"
+          "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+          "https://www.techtarget.com/news/hashicorp-takes-hcp-terraform-offline-after-confirmed-intrusion/877029/"
         ],
         "candidates": [
           "developer.hashicorp.com",
+          "discuss.hashicorp.com",
           "en.wikipedia.org",
           "portal.cloud.hashicorp.com",
-          "registry.terraform.io",
+          "www.bleepingcomputer.com",
           "www.hashicorp.com",
-          "www.ibm.com"
+          "www.ibm.com",
+          "www.techtarget.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Haveibeenpwned/Haveibeenpwned.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "Haveibeenpwned",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://haveibeenpwned.com/",
           "https://haveibeenpwned.com/PwnedWebsites?web=1",
-          "https://en.m.wikipedia.org/wiki/Have_I_Been_Pwned%3F",
+          "https://en.wikipedia.org/wiki/Have_I_Been_Pwned%3F",
           "https://www.reddit.com/r/privacy/comments/12eavyf/how_safe_is_haveibeenpwnedcom/",
+          "https://support.haveibeenpwned.com/hc/en-au",
           "https://haveibeenpwned.com/Passwords",
-          "https://haveibeenpwned.com/About",
           "https://haveibeenpwned.com/NotifyMe",
-          "https://breachdirectory.org/",
-          "https://haveibeenpwned.com/FAQs",
-          "https://support.haveibeenpwned.com/hc/en-au"
+          "https://haveibeenpwned.com/About",
+          "https://haveibeenpwned.com/OptOut",
+          "https://have-i-been-pwned.com/"
         ],
         "candidates": [
-          "breachdirectory.org",
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
+          "have-i-been-pwned.com",
           "haveibeenpwned.com",
           "support.haveibeenpwned.com",
           "www.reddit.com"
@@ -176709,20 +176683,20 @@
         "ownership_evidence": []
       },
       "HeMa/HeMa.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HeMa",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.hema.com/",
           "https://en.m.wikipedia.org/wiki/Historical_European_martial_arts",
-          "https://www.hema.nl/",
           "https://www.hemaalliance.com/",
+          "https://www.hema.nl/",
           "https://www.hemaalliance.com/club-finders",
-          "https://en.m.wikipedia.org/wiki/HEMA_(store)",
-          "https://swordgear.com/",
+          "https://en.m.wikipedia.org/wiki/(Hydroxyethyl)methacrylate",
+          "https://corporate.hema.com/en/about-us/",
           "https://www.hema.com/nl-be",
-          "https://www.reddit.com/r/Hema/",
-          "https://corporate.hema.com/en/about-us/"
+          "https://swordgear.com/",
+          "https://www.thehemashop.com/"
         ],
         "candidates": [
           "corporate.hema.com",
@@ -176733,13 +176707,13 @@
           "www.hema.com",
           "www.hema.nl",
           "www.hemaalliance.com",
-          "www.reddit.com"
+          "www.thehemashop.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Hearthstone/Hearthstone.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "Hearthstone",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -176747,55 +176721,50 @@
           "https://us.shop.battle.net/en-us/product/hearthstone",
           "https://hearthstone.blizzard.com/en-us/news/",
           "https://en.wikipedia.org/wiki/Hearthstone",
-          "https://www.reddit.com/r/hearthstone/wiki/index/",
-          "https://www.hearthstone.com/",
+          "https://us.shop.battle.net/en-us/family/hearthstone",
           "https://www.hearthstonestoves.com/",
-          "https://hearthstone.wiki.gg/",
           "https://hsreplay.net/meta/",
-          "https://hearthstone-decks.net/"
+          "https://www.hearthstone.com/",
+          "https://news.blizzard.com/en-us/article/24307311/37-0-2-patch-notes",
+          "https://news.blizzard.com/en-us/feed/hearthstone"
         ],
         "candidates": [
           "battle.net",
           "en.wikipedia.org",
-          "hearthstone-decks.net",
           "hearthstone.blizzard.com",
-          "hearthstone.wiki.gg",
           "hsreplay.net",
+          "news.blizzard.com",
           "us.shop.battle.net",
           "www.hearthstone.com",
-          "www.hearthstonestoves.com",
-          "www.reddit.com"
+          "www.hearthstonestoves.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HeroesoftheStorm/HeroesoftheStorm.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HeroesoftheStorm",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://stackoverflow.com/questions/902408/how-can-i-use-variables-in-an-sql-statement-in-python",
-          "https://stackoverflow.com/questions/2209755/python-operation-vs-is-not",
-          "https://stackoverflow.com/questions/132988/is-there-a-difference-between-and-is",
-          "https://stackoverflow.com/questions/20449427/how-can-i-read-inputs-as-numbers",
-          "https://stackoverflow.com/questions/14379753/what-does-mean-in-python-function-definitions",
-          "https://stackoverflow.com/questions/3411749/operator-in-python",
-          "https://stackoverflow.com/questions/25749621/whats-the-difference-between-pip-install-and-python-m-pip-install",
-          "https://stackoverflow.com/questions/431684/how-do-i-change-the-working-directory-in-python",
-          "https://stackoverflow.com/questions/1769403/what-is-the-purpose-and-use-of-kwargs",
-          "https://stackoverflow.com/questions/65516325/ssl-wrong-version-number-on-python-request"
+          "https://eroticmv.com/series/celebrity-nude-revue/",
+          "https://eroticmv.com/hollywood-sins-2000/",
+          "https://eroticmv.com/viva-erotica-1996/",
+          "https://eroticmv.com/playboy-erotic-fantasies-2-1993/",
+          "https://eroticmv.com/page/11/",
+          "https://eroticmv.com/category/genre/young-and-old/",
+          "https://eroticmv.com/category/decades/",
+          "https://eroticmv.com/category/genre/animation/",
+          "https://eroticmv.com/",
+          "https://eroticmv.com/human-animals-1983/"
         ],
         "candidates": [
-          "cursor.execute",
-          "pip.py",
-          "pip.pyc",
-          "stackoverflow.com"
+          "eroticmv.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Heroku/Heroku.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "Heroku",
         "status": "needs_ownership_evidence",
         "sources": [
@@ -176803,12 +176772,12 @@
           "https://id.heroku.com/login",
           "https://en.wikipedia.org/wiki/Heroku",
           "https://www.heroku.com/platform/",
-          "https://signup.heroku.com/",
           "https://www.salesforce.com/heroku/",
+          "https://signup.heroku.com/",
           "https://devcenter.heroku.com/",
-          "https://www.heroku.com/what/",
-          "https://www.heroku.com/pricing/",
-          "https://www.heroku.com/products/"
+          "https://devcenter.heroku.com/articles/heroku-cli",
+          "https://www.salesforce.com/in/heroku/",
+          "https://www2.heroku.com/auth/login"
         ],
         "candidates": [
           "devcenter.heroku.com",
@@ -176817,129 +176786,144 @@
           "node.js",
           "signup.heroku.com",
           "www.heroku.com",
-          "www.salesforce.com"
+          "www.salesforce.com",
+          "www2.heroku.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HibyMusic/HibyMusic.yaml": {
-        "checked_at": "2026-11-23 05:31 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HibyMusic",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.reddit.com/r/OwlbearRodeo/comments/n11hi5/dd_beyond_integration/",
-          "https://www.reddit.com/r/DMAcademy/comments/lfbolu/owlbear_rodeo_great_tool_but_what_to_use_for/",
-          "https://www.enworld.org/threads/owlbear-rodeo-news-a-second-full-timer-cloud-storage-and-subscriptions-including-a-base-free-tier.688849/",
-          "https://www.enworld.org/threads/owlbear-rodeo-2-0-launches-july-19th.697441/",
-          "https://www.reddit.com/r/OwlbearRodeo/comments/102u9yr/is_using_a_gif_possible/",
-          "https://www.reddit.com/r/OwlbearRodeo/comments/11dwpbw/rescaling_tokens/",
-          "https://www.reddit.com/r/OwlbearRodeo/comments/1820zjm/smoke_spectre_advanced_walkthrough_video_dynamic/",
-          "https://www.reddit.com/r/OwlbearRodeo/comments/zfcii4/how_do_you_use_animated_maps/",
-          "https://www.reddit.com/r/OwlbearRodeo/comments/opta6j/a_more_visible_grid/",
-          "https://www.reddit.com/r/dndnext/comments/vtjs9i/owlbear_rodeo_continues_to_be_the_digital_tool/"
+          "https://kidshealth.org/",
+          "https://kidshealth.org/en/parents/first-aid-guides.html",
+          "https://khpartner.kidshealth.org/",
+          "https://kidshealth.org/es/kids/",
+          "https://kidshealth.org/en/parents/checkup-6yrs.html",
+          "https://kidshealth.org/en/kids/videos",
+          "https://kidshealth.org/en/teens/all-categories.html",
+          "https://kidshealth.org/en/parents/videos/",
+          "https://kidshealth.org/classroom/index.jsp?Grade=pk&Section=personal",
+          "https://kidshealth.org/classroom/"
         ],
         "candidates": [
-          "owlbear.app",
-          "www.enworld.org",
-          "www.reddit.com"
+          "khpartner.kidshealth.org",
+          "kidshealth.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Hijacking/Hijacking.yaml": {
-        "checked_at": "2026-11-23 23:19 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "Hijacking",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.npr.org/",
-          "https://stackoverflow.com/questions/30314850/vin-validation-regex",
-          "https://stackoverflow.com/questions/77986954/cant-find-loc-string-for-key-kudustacktraceurl",
-          "https://pt.stackoverflow.com/questions/18977/comando-npm-n%C3%A3o-%C3%A9-reconhecido-pelo-prompt-de-comando",
-          "https://www.survivalistboards.com/threads/buried-school-bus-storm-shelter.171910/",
-          "https://www.survivalistboards.com/threads/which-sks-will-take-ak-mags.236993/",
-          "https://stackoverflow.com/questions/10204378/regular-expression-to-validate-uk-national-insurance-number",
-          "https://stackoverflow.com/questions/6316822/put-command-output-into-string",
-          "https://stackoverflow.com/questions/12373800/3-digit-currency-code-to-currency-symbol",
-          "https://stackoverflow.com/questions/20233167/vin-number-validation-using-asp-net-mvc"
+          "https://www.instagram.com/bastian__sol/",
+          "https://www.facebook.com/bastian.solok/",
+          "https://id.linkedin.com/in/herly-bastian-ab15983b3",
+          "https://www.instagram.com/bastian_indonesia/",
+          "https://id.linkedin.com/in/bastian-juliandra-206a34371",
+          "https://www.linkedin.com/pub/dir/bastian/bastian/id-0-Indonesia",
+          "https://www.kompasiana.com/bastianbastian0949"
         ],
         "candidates": [
-          "asp.net",
-          "pt.stackoverflow.com",
-          "stackoverflow.com",
-          "www.npr.org",
-          "www.survivalistboards.com"
+          "id.linkedin.com",
+          "kompasiana.com",
+          "www.facebook.com",
+          "www.instagram.com",
+          "www.kompasiana.com",
+          "www.linkedin.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Himalaya/Himalaya.yaml": {
-        "checked_at": "2026-11-23 23:19 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "Himalaya",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://en.m.wikipedia.org/wiki/Himalayas",
-          "https://himalayausa.com/",
-          "https://www.himalaya.com/",
-          "https://www.britannica.com/place/Himalayas",
+          "https://en.wikipedia.org/wiki/Himalayas",
           "https://himalayas.app/jobs",
-          "https://himalayawellness.in/",
-          "https://store.himalayawellness.com/",
           "https://himalayas.app/",
-          "https://himalayausa.com/collections/all",
-          "https://en.m.wikipedia.org/wiki/Himalaya_Wellness_Company"
+          "https://himalayausa.com/",
+          "https://www.britannica.com/place/Himalayas",
+          "https://www.worldatlas.com/mountains/the-himalayas.html",
+          "https://himalayawellness.in/",
+          "https://www.himalaya.com/",
+          "https://es.wikipedia.org/wiki/Himalaya",
+          "https://www.youtube.com/watch?v=nXvnof8fTBc"
         ],
         "candidates": [
-          "en.m.wikipedia.org",
+          "en.wikipedia.org",
+          "es.wikipedia.org",
           "himalayas.app",
           "himalayausa.com",
           "himalayawellness.in",
-          "store.himalayawellness.com",
           "www.britannica.com",
-          "www.himalaya.com"
+          "www.himalaya.com",
+          "www.worldatlas.com",
+          "www.youtube.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "Hkgolden/Hkgolden.yaml": {
-        "checked_at": "2026-11-23 23:19 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "Hkgolden",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.marketwatch.com/",
-          "https://www.marketwatch.com/site/rss",
-          "https://www.marketwatch.com/story/the-stock-markets-best-forecasting-tool-says-returns-over-the-next-10-years-will-be-dismal-f94fcd87",
-          "https://www.marketwatch.com/markets/emerging-markets",
-          "https://www.marketwatch.com/market-data/asia",
-          "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-struggle-to-rally-chips-hynix-oil-up-fed-decision",
-          "https://www.marketwatch.com/market-data",
-          "https://www.marketwatch.com/investing/stock/cost",
-          "https://www.marketwatch.com/investing/stock/dg",
-          "https://www.marketwatch.com/markets/canada"
+          "https://www.hkgolden.com/",
+          "https://m.hkgolden.com/",
+          "https://forum.hkgolden.com/channel/CA/page/1",
+          "https://mdd.hkgolden.com/",
+          "https://forum.hkgolden.com/channel/BW/page/2",
+          "https://en.m.wikipedia.org/wiki/HKGolden",
+          "https://lihkg.com/",
+          "https://forumd.hkgolden.com/login.aspx",
+          "https://zh.m.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%AB%98%E7%99%BB%E8%A8%8E%E8%AB%96%E5%8D%80",
+          "https://www.hkgolden.hk/"
         ],
         "candidates": [
-          "www.marketwatch.com"
+          "en.m.wikipedia.org",
+          "forum.hkgolden.com",
+          "forumd.hkgolden.com",
+          "hkgolden.com",
+          "lihkg.com",
+          "m.hkgolden.com",
+          "mdd.hkgolden.com",
+          "www.hkgolden.com",
+          "www.hkgolden.hk",
+          "zh.m.wikipedia.org"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HoYoverse/HoYoverse.yaml": {
-        "checked_at": "2026-11-23 23:19 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HoYoverse",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.hoyoverse.com/",
           "https://account.hoyoverse.com/",
           "https://genshin.hoyoverse.com/en/",
+          "https://planet.hoyoverse.com/en-us/home",
           "https://www.hoyolab.com/home",
-          "https://en.wikipedia.org/wiki/MiHoYo",
+          "https://account.hoyoverse.com/?lan..",
           "https://genshin.hoyoverse.com/en/home",
-          "https://www.hoyoverse.com/en/"
+          "https://en.wikipedia.org/wiki/MiHoYo",
+          "https://hoyoplay.hoyoverse.com/",
+          "https://support.hoyoverse.com/hc/en-us"
         ],
         "candidates": [
           "account.hoyoverse.com",
           "content.community",
           "en.wikipedia.org",
           "genshin.hoyoverse.com",
+          "hoyoplay.hoyoverse.com",
+          "planet.hoyoverse.com",
+          "support.hoyoverse.com",
           "www.hoyolab.com",
           "www.hoyoverse.com"
         ],
@@ -176947,69 +176931,82 @@
         "ownership_evidence": []
       },
       "Hpplay/Hpplay.yaml": {
-        "checked_at": "2026-11-23 23:19 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "Hpplay",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://mb.nawcc.org/threads/chicago-school-of-watchmaking-course.26112/",
-          "https://mb.nawcc.org/threads/lonville-pocket-watch-help.75125/",
-          "https://mb.nawcc.org/threads/new-england-clock-company-info.55538/",
-          "https://mb.nawcc.org/categories/clocks.296/",
-          "https://mb.nawcc.org/wiki/Encyclopedia-Subjects/American-Pocket-Watches/Burlington-Watch-Co",
-          "https://mb.nawcc.org/forums/reverse-glass-and-dial-painting.40/",
-          "https://mb.nawcc.org/threads/breitling-watch-navigational-stop.104992/",
-          "https://mb.nawcc.org/threads/c-w-c-co-waltham-engraved-pocket-watch-from-1800s-need-more-info-please.99211/",
-          "https://mb.nawcc.org/threads/moebius-8000-watch-oil.54885/",
-          "https://mb.nawcc.org/threads/hermle-chime-problem.106831/"
+          "https://www.google.com/chrome/update/",
+          "https://support.google.com/chrome/answer/95414?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://www.google.co.uk/chrome/update/",
+          "https://support.google.com/chrome/answer/95346?hl=en&co=GENIE.Platform%3DDesktop",
+          "https://www.google.com/intl/en_uk/chrome/",
+          "https://www.pcmag.com/how-to/update-google-chrome",
+          "https://chromereleases.googleblog.com/"
         ],
         "candidates": [
-          "mb.nawcc.org"
+          "chromereleases.googleblog.com",
+          "support.google.com",
+          "www.google.co.uk",
+          "www.google.com",
+          "www.pcmag.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HuYa/HuYa.yaml": {
-        "checked_at": "2026-11-23 23:19 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HuYa",
         "status": "needs_ownership_evidence",
         "sources": [
-          "https://www.namepros.com/threads/buying-misspelled-one-word-dot-com.1405548/",
-          "https://www.namepros.com/threads/the-religious-discussion-thread.784335/page-47",
-          "https://www.namepros.com/threads/afternic-official-thread.1295231/page-378",
-          "https://www.namepros.com/articles/shanes-list-of-domains-at-auction-for-saturday-august-29th-2026.1397196/",
-          "https://www.namepros.com/articles/shanes-list-of-domains-at-auction-for-wednesday-august-26th-2026.1396838/",
-          "https://www.namepros.com/articles/shanes-list-of-domains-at-auction-for-monday-september-28th-2026.1400100/",
-          "https://www.namepros.com/parked/rexpron.com",
-          "https://www.namepros.com/threads/sold.1401333/",
-          "https://www.namepros.com/threads/is-domain-reselling-profitable-for-you.10648/page-2",
-          "https://www.namepros.com/articles/shanes-list-of-domains-at-auction-for-monday-august-17th-2026.1395884/"
+          "https://www.huya.com/",
+          "https://www.huya.com/g_ol",
+          "https://i.huya.com/",
+          "https://v.huya.com/",
+          "https://m.huya.com/e",
+          "https://www2.huya.com/g/0",
+          "https://www2.huya.com/download/",
+          "https://ir.huya.com/",
+          "https://m.v.huya.com/",
+          "https://gametool.huya.com/"
         ],
         "candidates": [
-          "rexpron.com",
-          "www.namepros.com"
+          "gametool.huya.com",
+          "huya.com",
+          "i.huya.com",
+          "ir.huya.com",
+          "m.huya.com",
+          "m.v.huya.com",
+          "v.huya.com",
+          "www.huya.com",
+          "www2.huya.com"
         ],
         "accepted": [],
         "ownership_evidence": []
       },
       "HuaShuTV/HuaShuTV.yaml": {
-        "checked_at": "2026-11-23 23:19 UTC",
+        "checked_at": "2026-12-12 05:00 UTC",
         "name": "HuaShuTV",
         "status": "needs_ownership_evidence",
         "sources": [
           "https://www.microsoft.com/en-us/",
-          "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification",
-          "https://support.microsoft.com/en-gb/edge/print-in-microsoft-edge",
-          "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
-          "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
-          "https://support.microsoft.com/en-gb/accounts-billing/",
-          "https://support.microsoft.com/en-gb/outlook/install-or-reinstall-classic-outlook-on-a-windows-pc",
-          "https://techcommunity.microsoft.com/event/techcommunitylive/microsoft-technical-takeoff-2026-windows--intune/4490614",
-          "https://support.microsoft.com/en-us/windows/deployment/install-upgrade/getting-ready-for-the-windows-11-upgrade",
-          "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms"
+          "https://www.microsoft.com/",
+          "https://account.microsoft.com/account",
+          "https://m365.cloud.microsoft/",
+          "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+          "https://myaccount.microsoft.com/",
+          "https://myaccount.microsoft.com/login",
+          "https://account.microsoft.com/account-checkup",
+          "https://support.microsoft.com/en-us/",
+          "https://security.microsoft.com/"
         ],
         "candidates": [
+          "account.microsoft.com",
+          "hotmail.com",
+          "m365.cloud.microsoft",
+          "myaccount.microsoft.com",
+          "outlook.com",
+          "security.microsoft.com",
           "support.microsoft.com",
-          "techcommunity.microsoft.com",
           "www.microsoft.com"
         ],
         "accepted": [],
